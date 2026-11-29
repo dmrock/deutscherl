@@ -1,0 +1,128 @@
+level: a1
+category: verbs
+order: 7
+sources:
+  - title: 'ÖIF-Einstufungsmatrix A1 modular: Präteritum (sein, haben) in Modul A1+, Perfekt in Modul A1++'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A1_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'telc Einfach gut A1, Grammatik: Präteritum von haben und sein (alle Formen; Vergangenheit von haben und sein meistens im Präteritum), Perfekt mit haben + Partizip II (ge-…-t/-et, ge-…-en, ohne ge- bei untrennbarem Präfix und -ieren)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a1/documents/pdf/Grammatik_Grammatik_A1.pdf
+  - title: 'Goethe-Institut, Deutsch online A1, Kapitel 14: Perfekt mit haben/sein + Partizip II, Satzklammer, Partizip ge-…-(e)t und ge-…-en, Hilfsverb in der Ja/Nein-Frage auf Position 1'
+    url: https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_14.pdf
+  - title: 'Goethe-Institut, Deutsch online A1, Kapitel 15: Partizip II ohne ge- bei Verben auf -ieren und bei untrennbaren Vorsilben (be-, ent-, er-, ver-)'
+    url: https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_15.pdf
+  - title: 'Ernst Klett Verlag, deutsch.kompetent: André Meinunger, Sick of Sick? (gesprochen meist Perfekt; sein, haben und Modalverben auch gesprochen sehr häufig im Präteritum)'
+    url: https://www2.klett.de/sixcms/media.php/229/350470_0097_Meinunger_Sick.pdf
+  - title: 'grammis (IDS Mannheim): Präteritum versus Präsensperfekt (gesprochene Sprache regional übergreifend eher Perfekt, geschriebene eher Präteritum)'
+    url: https://grammis.ids-mannheim.de/systematische-grammatik/1442
+  - title: 'Variantengrammatik des Standarddeutschen: Präteritum vs. Perfekt (geschriebener Standard im ganzen Sprachraum mehrheitlich Präteritum, in A-mitte und A-ost nur etwas mehr Perfekt; keine österreichische Besonderheit bei war/hatte)'
+    url: http://mediawiki.ids-mannheim.de/VarGra/index.php/Pr%C3%A4teritum_vs._Perfekt
+  - title: 'GfdS, Der Sprachdienst: Trennbare und nicht trennbare Verben (be-, er-, ver- untrennbar und unbetont; Partizip II ohne ge-)'
+    url: https://gfds.de/trennbare-und-nicht-trennbare-verben/
+  - title: 'Wiktionary: Flexion sein (Präteritum: war, warst, war, waren, wart, waren)'
+    url: https://de.wiktionary.org/wiki/Flexion:sein
+  - title: 'Wiktionary: Flexion haben (Präteritum: hatte, hattest, hatte, hatten, hattet, hatten)'
+    url: https://de.wiktionary.org/wiki/Flexion:haben
+  - title: 'DWDS: machen (hat gemacht)'
+    url: https://www.dwds.de/wb/machen
+  - title: 'Wiktionary: machen (Partizip II gemacht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/machen
+  - title: 'DWDS: kaufen (hat gekauft)'
+    url: https://www.dwds.de/wb/kaufen
+  - title: 'Wiktionary: kaufen (Partizip II gekauft, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/kaufen
+  - title: 'DWDS: spielen (hat gespielt)'
+    url: https://www.dwds.de/wb/spielen
+  - title: 'Wiktionary: spielen (Partizip II gespielt, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/spielen
+  - title: 'DWDS: arbeiten (hat gearbeitet)'
+    url: https://www.dwds.de/wb/arbeiten
+  - title: 'Wiktionary: arbeiten (Partizip II gearbeitet, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/arbeiten
+  - title: 'DWDS: warten (hat gewartet)'
+    url: https://www.dwds.de/wb/warten
+  - title: 'Wiktionary: warten (Partizip II gewartet, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/warten
+  - title: 'DWDS: kochen (hat gekocht)'
+    url: https://www.dwds.de/wb/kochen
+  - title: 'Wiktionary: kochen (Partizip II gekocht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/kochen
+  - title: 'DWDS: frühstücken (hat gefrühstückt)'
+    url: https://www.dwds.de/wb/fr%C3%BChst%C3%BCcken
+  - title: 'Wiktionary: frühstücken (Partizip II gefrühstückt, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/fr%C3%BChst%C3%BCcken
+  - title: 'DWDS: sehen (hat gesehen)'
+    url: https://www.dwds.de/wb/sehen
+  - title: 'Wiktionary: sehen (Partizip II gesehen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/sehen
+  - title: 'DWDS: trinken (hat getrunken)'
+    url: https://www.dwds.de/wb/trinken
+  - title: 'Wiktionary: trinken (Partizip II getrunken, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/trinken
+  - title: 'DWDS: essen (hat gegessen)'
+    url: https://www.dwds.de/wb/essen
+  - title: 'Wiktionary: essen (Partizip II gegessen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/essen
+  - title: 'DWDS: schreiben (hat geschrieben)'
+    url: https://www.dwds.de/wb/schreiben
+  - title: 'Wiktionary: schreiben (Partizip II geschrieben, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/schreiben
+  - title: 'DWDS: finden (hat gefunden)'
+    url: https://www.dwds.de/wb/finden
+  - title: 'Wiktionary: finden (Partizip II gefunden, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/finden
+  - title: 'DWDS: bringen (hat gebracht)'
+    url: https://www.dwds.de/wb/bringen
+  - title: 'Wiktionary: bringen (Partizip II gebracht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/bringen
+  - title: 'DWDS: denken (hat gedacht)'
+    url: https://www.dwds.de/wb/denken
+  - title: 'Wiktionary: denken (Partizip II gedacht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/denken
+  - title: 'DWDS: kennen (hat gekannt)'
+    url: https://www.dwds.de/wb/kennen
+  - title: 'Wiktionary: kennen (Partizip II gekannt, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/kennen
+  - title: 'DWDS: besuchen (hat besucht)'
+    url: https://www.dwds.de/wb/besuchen
+  - title: 'Wiktionary: besuchen (Partizip II besucht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/besuchen
+  - title: 'DWDS: erklären (hat erklärt)'
+    url: https://www.dwds.de/wb/erkl%C3%A4ren
+  - title: 'Wiktionary: erklären (Partizip II erklärt, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/erkl%C3%A4ren
+  - title: 'DWDS: verkaufen (hat verkauft)'
+    url: https://www.dwds.de/wb/verkaufen
+  - title: 'Wiktionary: verkaufen (Partizip II verkauft, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/verkaufen
+  - title: 'DWDS: bekommen (hat bekommen)'
+    url: https://www.dwds.de/wb/bekommen
+  - title: 'Wiktionary: bekommen (Partizip II bekommen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/bekommen
+  - title: 'DWDS: vergessen (hat vergessen)'
+    url: https://www.dwds.de/wb/vergessen
+  - title: 'Wiktionary: vergessen (Partizip II vergessen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/vergessen
+  - title: 'DWDS: verstehen (hat verstanden)'
+    url: https://www.dwds.de/wb/verstehen
+  - title: 'Wiktionary: verstehen (Partizip II verstanden, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/verstehen
+  - title: 'DWDS: telefonieren (hat telefoniert)'
+    url: https://www.dwds.de/wb/telefonieren
+  - title: 'Wiktionary: telefonieren (Partizip II telefoniert, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/telefonieren
+  - title: 'DWDS: studieren (hat studiert)'
+    url: https://www.dwds.de/wb/studieren
+  - title: 'Wiktionary: studieren (Partizip II studiert, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/studieren
+  - title: 'DWDS: reparieren (hat repariert)'
+    url: https://www.dwds.de/wb/reparieren
+  - title: 'Wiktionary: reparieren (Partizip II repariert, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/reparieren
+  - title: 'DWDS: reden (hat geredet; -et nach Stamm auf -d)'
+    url: https://www.dwds.de/wb/reden
+  - title: 'Wiktionary: reden (Partizip II geredet)'
+    url: https://de.wiktionary.org/wiki/reden
+  - title: 'DWDS: baden (hat gebadet; -et nach Stamm auf -d)'
+    url: https://www.dwds.de/wb/baden
+  - title: 'Wiktionary: baden (Partizip II gebadet)'
+    url: https://de.wiktionary.org/wiki/baden

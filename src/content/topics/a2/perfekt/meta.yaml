@@ -1,6 +1,7 @@
 level: a2
 category: verbs
 order: 1
+buildsOn: [a1/vergangenheit]
 sources:
   - title: 'Duden Sprachratgeber: Perfektbildung mit „haben“ oder „sein“'
     url: https://www.duden.de/sprachwissen/sprachratgeber/Perfektbildung-mit-haben-oder-sein
