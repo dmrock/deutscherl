@@ -67,7 +67,7 @@ test.describe('links to topics at other levels', () => {
   });
 
   test('a topic without links has no box', async ({ page }) => {
-    await page.goto(PATH);
+    await page.goto('/a2/lassen/');
     await expect(page.locator('[data-level-links]')).toHaveCount(0);
   });
 });

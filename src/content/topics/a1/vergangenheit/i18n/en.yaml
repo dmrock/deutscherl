@@ -1,0 +1,104 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: At the weekend I was in Salzburg.
+  e2: I took a lot of photos.
+  e3: I was very tired yesterday.
+  e4: We were in Vienna last week.
+  e5: Where were you on Saturday?
+  e6: You weren't at the German class yesterday.
+  e7: The food was very good.
+  e8: My parents were in Croatia in the summer.
+  e9: I had a headache yesterday.
+  e10: We had visitors at the weekend.
+  e11: It was your birthday yesterday, wasn't it?
+  e12: You were lucky with the weather.
+  e13: My son had a temperature last week.
+  e14: On Monday the children had no school.
+  e15: On Saturday we played football for a long time.
+  e16: My husband cooked dinner today.
+  e17: What did you do at the weekend?
+  e18: Have you had breakfast yet?
+  e19: I bought bread at the supermarket.
+  e20: The children played in the park.
+  e21: She worked until eight o'clock yesterday.
+  e22: We waited half an hour for the bus.
+  e23: Have you seen the film yet?
+  e24: I've drunk too much coffee today.
+  e25: He wrote me a long message.
+  e26: I've brought you a coffee.
+  e27: On Sunday we visited my grandma.
+  e28: I didn't understand the question.
+  e29: Yesterday I was on the phone with my sister for a long time.
+  e30: My brother studied medicine in Vienna.
+
+choice:
+  c1:
+    why: 'The sentence is about the past (*gestern*), so *sein* becomes *war*. With *ich* the form is *war*, with no ending. *hatte* is the past of *haben* and does not fit *zu Hause*.'
+  c2:
+    why: 'Where someone was goes with *sein*. With *du* the form is *warst*; *wart* goes with *ihr*.'
+  c3:
+    why: 'Where someone was goes with *sein*. With *ihr* the form is *wart*. In a yes/no question it comes first.'
+  c4:
+    why: 'Time is something you have: *Zeit haben*. So the past is *hatte*. With *ich* the form is *hatte*, with no ending; *hattet* goes with *ihr*.'
+  c5:
+    why: 'Being tired goes with *sein*: *müde sein*. *Die Kinder* is plural (*sie*), so the form is *waren*.'
+  c6:
+    why: 'In German you have your birthday: *Geburtstag haben*. So the past is *hatte*. With *du* the form is *hattest*.'
+  c7:
+    why: 'The Perfekt uses a form of *haben* in position 2, as in the present tense. With *wir* the form is *haben*.'
+  c8:
+    why: 'In a yes/no question, the form of *haben* comes first. With *ihr* the form is *habt*.'
+  c9:
+    why: '*Paul* is *er*, so the form of *haben* is *hat*.'
+  c10:
+    why: '*kaufen* is regular: *ge-* + the stem *kauf* + *-t* gives *gekauft*. The participle goes at the end, not the infinitive or the present form.'
+  c11:
+    why: 'The stem *arbeit* ends in *-t*, so the ending is *-et*, as in *er arbeitet*: *gearbeitet*.'
+  c12:
+    why: '*sehen* is irregular, so its participle ends in *-en*, not *-t*: *gesehen*. The *ie* of *er sieht* belongs to the present tense.'
+  c13:
+    why: '*trinken* is irregular: the participle ends in *-en*, and the *i* changes to *u*: *getrunken*.'
+  c14:
+    why: '*essen* is irregular. Its participle is *gegessen*, with an extra *g* in the middle.'
+  c15:
+    why: '*besuchen* starts with *be-*, so there is no *ge-*. It is regular, so it ends in *-t*: *besucht*.'
+  c16:
+    why: '*verstehen* starts with *ver-*, so there is no *ge-*. It is irregular, so it ends in *-en*, and the stem changes: *verstanden*.'
+  c17:
+    why: '*vergessen* starts with *ver-*, so there is no *ge-*. Its participle looks exactly like the infinitive: *vergessen*.'
+  c18:
+    why: 'Verbs ending in *-ieren* have no *ge-* and end in *-t*: *telefoniert*.'
+
+wordOrder:
+  w1:
+    translation: On Saturday we worked in the garden.
+    why: 'The time phrase *am Samstag* is in position 1, so *haben* comes next, then the subject *wir*. The participle *gearbeitet* goes to the very end.'
+  w2:
+    translation: Yesterday I bought bread.
+    why: '*gestern* is in position 1, so *habe* comes second and *ich* after it. The object *Brot* goes in the middle and *gekauft* at the end.'
+  w3:
+    translation: What did you cook yesterday evening?
+    why: 'The question word *was* comes first, then *hast*, then the subject *du*. The participle *gekocht* is at the end.'
+  w4:
+    translation: Did you get my message?
+    why: 'In a yes/no question, *hast* comes first and the subject *du* second. The participle *bekommen* (no *ge-*) stays at the end.'
+  w5:
+    translation: On Sunday we visited our grandparents.
+    why: '*am Sonntag* is in position 1, then *haben* and *wir*. The object *unsere Großeltern* goes in the middle, and *besucht* (no *ge-*) at the end.'
+  w6:
+    translation: I didn't understand the word.
+    why: '*habe* is in position 2 and the participle *verstanden* at the end. *nicht* goes just before the participle.'
+  w7:
+    translation: My sister studied music in Graz.
+    why: '*hat* is in position 2 and *studiert* at the end. *in Graz* and *Musik* go in the middle, in either order.'
+  w8:
+    translation: How long did you wait for the bus?
+    why: 'The question word *wie lange* comes first, then *habt* and *ihr*. *auf den Bus* goes in the middle and *gewartet* at the end.'
+  w9:
+    translation: Where were you yesterday evening?
+    why: '*war* has one part only. The question word *wo* comes first, then *warst*, then the subject *du*.'
+  w10:
+    translation: Last week we had a lot of work.
+    why: '*letzte Woche* is in position 1, so *hatten* comes second and the subject *wir* after it.'

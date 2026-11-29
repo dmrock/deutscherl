@@ -1,0 +1,192 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks war and hatte, or the form of haben and the past participle of the Perfekt.
+
+examples:
+  # Talking about the past
+  - id: e1
+    de: 'Am Wochenende **war** ich in Salzburg.'
+  - id: e2
+    de: 'Ich **habe** viele Fotos **gemacht**.'
+  # war: one example per cell of the forms table
+  - id: e3
+    de: 'Ich **war** gestern sehr müde.'
+  - id: e4
+    de: 'Wir **waren** letzte Woche in Wien.'
+  - id: e5
+    de: 'Wo **warst** du am Samstag?'
+  - id: e6
+    de: 'Ihr **wart** gestern nicht im Deutschkurs.'
+  - id: e7
+    de: 'Das Essen **war** sehr gut.'
+  - id: e8
+    de: 'Meine Eltern **waren** im Sommer in Kroatien.'
+  # hatte: one example per cell of the forms table
+  - id: e9
+    de: 'Ich **hatte** gestern Kopfschmerzen.'
+  - id: e10
+    de: 'Wir **hatten** am Wochenende Besuch.'
+  - id: e11
+    de: 'Du **hattest** gestern Geburtstag, oder?'
+  - id: e12
+    de: 'Ihr **hattet** Glück mit dem Wetter.'
+  - id: e13
+    de: 'Mein Sohn **hatte** letzte Woche Fieber.'
+  - id: e14
+    de: 'Am Montag **hatten** die Kinder keine Schule.'
+  # The Perfekt with haben
+  - id: e15
+    de: 'Am Samstag **haben** wir lange Fußball **gespielt**.'
+  - id: e16
+    de: 'Mein Mann **hat** heute das Abendessen **gekocht**.'
+  - id: e17
+    de: 'Was **habt** ihr am Wochenende **gemacht**?'
+  - id: e18
+    de: '**Hast** du schon **gefrühstückt**?'
+  # Regular verbs: ge-…-t
+  - id: e19
+    de: 'Ich **habe** im Supermarkt Brot **gekauft**.'
+  - id: e20
+    de: 'Die Kinder **haben** im Park **gespielt**.'
+  - id: e21
+    de: 'Sie **hat** gestern bis acht Uhr **gearbeitet**.'
+  - id: e22
+    de: 'Wir **haben** eine halbe Stunde auf den Bus **gewartet**.'
+  # Irregular verbs: ge-…-en, and the mixed verbs
+  - id: e23
+    de: '**Hast** du den Film schon **gesehen**?'
+  - id: e24
+    de: 'Ich **habe** heute zu viel Kaffee **getrunken**.'
+  - id: e25
+    de: 'Er **hat** mir eine lange Nachricht **geschrieben**.'
+  - id: e26
+    de: 'Ich **habe** dir einen Kaffee **gebracht**.'
+  # No ge-: be-, er-, ver- and -ieren
+  - id: e27
+    de: 'Am Sonntag **haben** wir meine Oma **besucht**.'
+  - id: e28
+    de: 'Ich **habe** die Frage nicht **verstanden**.'
+  - id: e29
+    de: 'Ich **habe** gestern lange mit meiner Schwester **telefoniert**.'
+  - id: e30
+    de: 'Mein Bruder **hat** in Wien Medizin **studiert**.'
+
+choice:
+  # war and hatte
+  - id: c1
+    text: Gestern ___ ich den ganzen Tag zu Hause.
+    answer: war
+    options: [war, warst, hatte, hattest]
+  - id: c2
+    text: Wo ___ du am Wochenende?
+    answer: warst
+    options: [warst, wart, war, hattest]
+  - id: c3
+    text: ___ ihr gestern im Kino?
+    answer: Wart
+    options: [Wart, Waren, Warst, Hattet]
+  - id: c4
+    text: Ich ___ letzte Woche keine Zeit.
+    answer: hatte
+    options: [hatte, hattet, war, wart]
+  - id: c5
+    text: Die Kinder ___ gestern sehr müde.
+    answer: waren
+    options: [waren, wart, hatten, hattet]
+  - id: c6
+    text: ___ du gestern Geburtstag?
+    answer: Hattest
+    options: [Hattest, Hatte, Warst, War]
+  # The form of haben
+  - id: c7
+    text: Wir ___ gestern zusammen gekocht.
+    answer: haben
+    options: [haben, habt, hat, hast]
+  - id: c8
+    text: ___ ihr schon gegessen?
+    answer: Habt
+    options: [Habt, Haben, Hat, Hast]
+  - id: c9
+    text: Paul ___ mir eine Postkarte geschrieben.
+    answer: hat
+    options: [hat, hast, haben, habt]
+  # The past participle
+  - id: c10
+    text: Ich habe heute Brot ___.
+    answer: gekauft
+    options: [gekauft, gekaufen, kauft, kaufen]
+  - id: c11
+    text: Wir haben drei Stunden ___.
+    answer: gearbeitet
+    options: [gearbeitet, gearbeit, arbeitet, gearbeiten]
+  - id: c12
+    text: Hast du meine Nachricht schon ___?
+    answer: gesehen
+    options: [gesehen, gesieht, geseht, sehen]
+  - id: c13
+    text: Wir haben zum Frühstück Tee ___.
+    answer: getrunken
+    options: [getrunken, getrinkt, getrinken, trinkt]
+  - id: c14
+    text: Wir haben im Restaurant Schnitzel ___.
+    answer: gegessen
+    options: [gegessen, geessen, gegesst, essen]
+  - id: c15
+    text: Letzte Woche haben wir Freunde in Graz ___.
+    answer: besucht
+    options: [besucht, gebesucht, besuchen, gebesuchen]
+  - id: c16
+    text: Entschuldigung, ich habe Sie nicht ___.
+    answer: verstanden
+    options: [verstanden, geverstanden, verstehen, versteht]
+  - id: c17
+    text: Ich habe meine Schlüssel zu Hause ___.
+    answer: vergessen
+    options: [vergessen, gevergessen, vergesst, vergisst]
+  - id: c18
+    text: Hast du heute schon mit deiner Mutter ___?
+    answer: telefoniert
+    options: [telefoniert, getelefoniert, telefonieren, getelefonieren]
+
+wordOrder:
+  - id: w1
+    parts: [am Samstag, haben, wir, im Garten, gearbeitet]
+    fixed: true
+    punctuation: '.'
+  - id: w2
+    parts: [gestern, habe, ich, Brot, gekauft]
+    fixed: true
+    punctuation: '.'
+  - id: w3
+    parts: [was, hast, du, gestern Abend, gekocht]
+    fixed: true
+    punctuation: '?'
+  - id: w4
+    parts: [hast, du, meine Nachricht, bekommen]
+    fixed: true
+    punctuation: '?'
+  - id: w5
+    parts: [am Sonntag, haben, wir, unsere Großeltern, besucht]
+    fixed: true
+    punctuation: '.'
+  - id: w6
+    parts: [ich, habe, das Wort, nicht, verstanden]
+    fixed: true
+    punctuation: '.'
+  - id: w7
+    parts: [meine Schwester, hat, in Graz, Musik, studiert]
+    fixed: true
+    accept:
+      - [meine Schwester, hat, Musik, in Graz, studiert]
+    punctuation: '.'
+  - id: w8
+    parts: [wie lange, habt, ihr, auf den Bus, gewartet]
+    fixed: true
+    punctuation: '?'
+  - id: w9
+    parts: [wo, warst, du, gestern Abend]
+    fixed: true
+    punctuation: '?'
+  - id: w10
+    parts: [letzte Woche, hatten, wir, viel Arbeit]
+    fixed: true
+    punctuation: '.'
