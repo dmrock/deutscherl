@@ -89,6 +89,8 @@ choice:
     why: '*Ticket* comes from English and takes *-s*: *die Tickets*.'
   c31:
     why: '*Leute* (people) exists only in the plural, and it already ends in *-e*: *viele Leute*.'
+  c32:
+    why: 'Nouns that end in *-chen* never change in the plural: *fünf Mädchen*.'
 
 austrianNotes:
   at1: There's room for two cars in our garage.

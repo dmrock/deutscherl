@@ -177,7 +177,7 @@ choice:
   - id: c28
     text: Vor dem Haus stehen zwei ___.
     answer: Autos
-    options: [Autos, Auto, Autoen, Auten]
+    options: [Autos, Auto, Autoen, Autoe]
   - id: c29
     text: Bitte macht jetzt eure ___ aus.
     answer: Handys
@@ -191,6 +191,11 @@ choice:
     text: Wie viele ___ kommen zu deiner Party?
     answer: Leute
     options: [Leute, Leutes, Leuter, Leutere]
+  # -chen
+  - id: c32
+    text: In der Gruppe sind fünf ___ und drei Jungen.
+    answer: Mädchen
+    options: [Mädchen, Madchen, Mädchene, Mädchenen]
 
 austrianNotes:
   - id: at1
