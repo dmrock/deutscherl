@@ -4,13 +4,13 @@ order: 3
 sources:
   - title: 'ÖIF: Einstufungsmatrix A1 modular (Grammatik Modul A1: Nomen im Singular und Plural)'
     url: https://www.integrationsfonds.at/fileadmin/user_upload/A1_OEIF-Einstufungsmatrix_modular.pdf
-  - title: 'telc: Einfach gut A1, Grammatikanhang (5 Pluralformen: -e, -(e)n, -s, -er + Umlaut, ohne Endung + Umlaut)'
+  - title: 'telc: Einfach gut A1, Grammatikanhang (5 Pluralformen: -e, -(e)n, -s, -er + Umlaut, ohne Endung + Umlaut; Dativ Plural mit den: mit den Bussen, bei den Ärzten)'
     url: https://www.telc.net/ebook/demo/einfach-gut-digital/a1/documents/pdf/Grammatik_Grammatik_A1.pdf
   - title: 'grammis (IDS Mannheim): Numerusflexion (Feminina vorwiegend -(e)n, Maskulina und Neutra vorwiegend -e; Umlaut bei -er grundsätzlich; -s ohne Umlaut; keine Endung bei -el, -er, -en, -chen, sofern kein n-Plural; -n bei Nomina auf -e; fast alle Nomina auf unbetonten Vollvokal mit -s, Ausnahme Firma; Maskulina und Neutra auf -(e)n als markierte Variante)'
     url: https://grammis.ids-mannheim.de/kontrastive-grammatik/3606
   - title: 'grammis (IDS Mannheim): Nomen, Pluraltypen (-er bei vielen Neutra und einigen Maskulina, Umlaut wo immer möglich; Feminina mit Umlaut und -e wie Hände; -s bei Wörtern auf Vokal außer Schwa; die meisten Maskulina und Neutra -e)'
     url: https://grammis.ids-mannheim.de/systematische-grammatik/273
-  - title: 'Universität Wien, Naletilić: Plural der Substantive des Deutschen (nach Duden-Grammatik und Helbig/Buscha: fünf Pluralendungen; -(e)n immer ohne Umlaut; Feminina auf -el, -er mit -n; Umlaut nur bei -e, -er und ohne Endung; meisten Maskulina und Neutra auf -el, -en, -er ohne Endung; -s bei Endvokal außer e, aber einsilbige Wörter und Firmen anders, Feminina auf -ei mit -n; -n beim Auslaut -e mit wenigen Ausnahmen; -s bei vielen Fremdwörtern wie Hotels; Eltern, Geschwister nur im Plural)'
+  - title: 'Universität Wien, Naletilić: Plural der Substantive des Deutschen (nach Duden-Grammatik und Helbig/Buscha: fünf Pluralendungen; -(e)n immer ohne Umlaut; Feminina auf -el, -er mit -n; Umlaut nur bei -e, -er und ohne Endung; meisten Maskulina und Neutra auf -el, -en, -er ohne Endung; -s bei Endvokal außer e, aber einsilbige Wörter und Firmen anders, Feminina auf -ei mit -n; -n beim Auslaut -e mit wenigen Ausnahmen; -s bei vielen Fremdwörtern wie Hotels; Eltern, Geschwister nur im Plural; Dativ Plural: den Kindern, den Frauen)'
     url: https://wishare.univie.ac.at/fileadmin/user_upload/p_wishare/Phaenomenbeschreibung_Plural_der_Substantive_des_Deutschen.pdf
   - title: 'Goethe-Institut: Goethe-Zertifikat A1 Wortliste (Plural nach dem Nomen: der Tisch, -e; der Zug, -ü, e; der Lehrer, –; A1-Wörter der Mensch, -en; der Student, -en)'
     url: https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf
@@ -32,7 +32,7 @@ sources:
     url: https://www.dwds.de/wb/Bett
   - title: 'Duden and DWDS: Mensch (Menschen), Student (Studenten)'
     url: https://www.dwds.de/wb/Student
-  - title: 'Duden and DWDS: Fenster, Zimmer, Lehrer, Schlüssel, Kuchen, Mädchen (Plural ohne Endung); Vater (Väter), Bruder (Brüder), Apfel (Äpfel), Garten (Gärten)'
+  - title: 'Duden and DWDS: Fenster, Zimmer, Lehrer, Koffer, Schlüssel, Kuchen, Mädchen (Plural ohne Endung); Vater (Väter), Bruder (Brüder), Apfel (Äpfel), Garten (Gärten)'
     url: https://www.dwds.de/wb/Vater
   - title: 'Duden and DWDS: Foto, Hotel, Auto, Kino, Oma, Handy, Ticket (Plural auf -s)'
     url: https://www.dwds.de/wb/Foto

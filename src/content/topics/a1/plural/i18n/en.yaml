@@ -38,7 +38,7 @@ choice:
   c5:
     why: '*Kartoffel* is feminine and ends in *-el*, so it takes *-n*: *die Kartoffeln*.'
   c6:
-    why: '*Tochter* is an exception. It gets only an umlaut and no ending: *die Töchter*. *Töchtern* is only for the dative, as in *mit den Töchtern*.'
+    why: '*Tochter* is an exception. It gets only an umlaut and no ending: *die Töchter*.'
   c7:
     why: '*Stadt* is one of the short feminine nouns that take *-e* and an umlaut: *die Städte*.'
   c8:
@@ -64,7 +64,7 @@ choice:
   c18:
     why: '*Haus* is a short neuter noun with *-er*. With *-er*, *au* always becomes *äu*: *die Häuser*.'
   c19:
-    why: '*Glas* is a short neuter noun with *-er*. With *-er*, the *a* always becomes *ä*: *die Gläser*. *Gläsern* is only for the dative, as in *aus den Gläsern*.'
+    why: '*Glas* is a short neuter noun with *-er*. With *-er*, the *a* always becomes *ä*: *die Gläser*.'
   c20:
     why: '*Auge* is neuter, but it ends in *-e*, so it takes *-n*: *die Augen*.'
   c21:
@@ -72,7 +72,7 @@ choice:
   c22:
     why: '*Lehrer* is masculine and ends in *-er*, so the plural has no ending: *die Lehrer*. Only *die* and the verb *haben* show the plural.'
   c23:
-    why: '*Zimmer* is neuter and ends in *-er*, so the plural has no ending: *drei Zimmer*.'
+    why: '*Koffer* is masculine and ends in *-er*, so the plural has no ending and no umlaut: *zwei Koffer*.'
   c24:
     why: '*Schlüssel* is masculine and ends in *-el*, so the plural has no ending: *die Schlüssel*. *sind* and *sie* show the plural.'
   c25:
@@ -84,11 +84,11 @@ choice:
   c28:
     why: '*Auto* ends in *-o*, so it takes *-s*: *die Autos*.'
   c29:
-    why: '*Handy* ends in *-y* and takes *-s*: *die Handys*. German keeps the *y*, unlike English *-ies*.'
+    why: '*Handy* ends in *-y* and takes *-s*: *die Handys*.'
   c30:
     why: '*Ticket* comes from English and takes *-s*: *die Tickets*.'
   c31:
-    why: '*Leute* (people) exists only in the plural, and it already ends in *-e*: *viele Leute*. *Leuten* is only for the dative, as in *mit den Leuten*.'
+    why: '*Leute* (people) exists only in the plural, and it already ends in *-e*: *viele Leute*.'
 
 austrianNotes:
   at1: There's room for two cars in our garage.

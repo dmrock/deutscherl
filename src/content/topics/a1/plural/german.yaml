@@ -84,61 +84,61 @@ choice:
   - id: c6
     text: Herr und Frau Berger haben drei ___.
     answer: Töchter
-    options: [Töchter, Tochter, Tochtern, Töchtern]
+    options: [Töchter, Tochter, Tochtern, Töchtere]
   - id: c7
     text: Salzburg und Innsbruck sind schöne ___.
     answer: Städte
-    options: [Städte, Stadte, Städten, Stadten]
+    options: [Städte, Stadte, Städts, Stadten]
   - id: c8
     text: Wasch dir bitte vor dem Essen die ___!
     answer: Hände
-    options: [Hände, Hande, Händen, Handen]
+    options: [Hände, Hande, Händer, Hander]
   - id: c9
     text: Im Winter sind die ___ lang und kalt.
     answer: Nächte
-    options: [Nächte, Nachte, Nächten, Nachten]
+    options: [Nächte, Nachte, Nächter, Nachter]
   # Masculine and neuter: -e
   - id: c10
     text: Der Kurs dauert fünf ___.
     answer: Tage
-    options: [Tage, Täge, Tagen, Täger]
+    options: [Tage, Täge, Tager, Täger]
   - id: c11
     text: Wir brauchen noch zwei ___ für die Gäste.
     answer: Stühle
-    options: [Stühle, Stuhle, Stühlen, Stuhlen]
+    options: [Stühle, Stühler, Stuhler, Stühls]
   - id: c12
     text: Die ___ nach Graz fahren jede Stunde.
     answer: Züge
-    options: [Züge, Zuge, Zügen, Zugen]
+    options: [Züge, Zugen, Züger, Zügs]
   - id: c13
     text: In dieser Praxis arbeiten drei ___.
     answer: Ärzte
-    options: [Ärzte, Arzte, Ärzten, Arzten]
+    options: [Ärzte, Ärzter, Arzter, Ärzts]
   - id: c14
     text: Das Auto ist schon zwölf ___ alt.
     answer: Jahre
-    options: [Jahre, Jähre, Jahrer, Jahren]
+    options: [Jahre, Jahrer, Jährer, Jährs]
   # -er with an umlaut
   - id: c15
     text: Die ___ sitzen im Café und lesen Zeitung.
     answer: Männer
-    options: [Männer, Manner, Männe, Manne]
+    options: [Männer, Männen, Männs, Mannern]
   - id: c16
     text: Unsere ___ sind fünf und acht Jahre alt.
     answer: Kinder
-    options: [Kinder, Kinde, Kinden, Kinds]
+    options: [Kinder, Kinden, Kindere, Kinderen]
   - id: c17
     text: Auf dem Tisch liegen drei ___.
     answer: Bücher
-    options: [Bücher, Bucher, Büche, Buche]
+    options: [Bücher, Büchere, Büchs, Buchern]
   - id: c18
     text: In unserer Straße sind alle ___ neu.
     answer: Häuser
-    options: [Häuser, Hauser, Häuse, Hause]
+    options: [Häuser, Häuse, Häusen, Hausern]
   - id: c19
     text: Bringst du bitte die ___ in die Küche?
     answer: Gläser
-    options: [Gläser, Gläsern, Glase, Gläse]
+    options: [Gläser, Gläse, Gläsen, Glas]
   # Nouns ending in -e, and -en without -e
   - id: c20
     text: Meine Schwester hat blaue ___.
@@ -147,32 +147,32 @@ choice:
   - id: c21
     text: Das Hotelzimmer hat zwei ___.
     answer: Betten
-    options: [Betten, Bett, Better, Bettes]
+    options: [Betten, Bett, Better, Bettern]
   # No ending
   - id: c22
     text: Die ___ haben heute eine Besprechung.
     answer: Lehrer
-    options: [Lehrer, Lehrern, Lehrers, Lehrere]
+    options: [Lehrer, Lehrere, Lehreren, Lehrerer]
   - id: c23
-    text: Die Wohnung hat drei ___.
-    answer: Zimmer
-    options: [Zimmer, Zimmern, Zimmers, Zimmere]
+    text: Wir nehmen nur zwei ___ mit.
+    answer: Koffer
+    options: [Koffer, Köffer, Kofferen, Köffere]
   - id: c24
     text: Wo sind denn meine ___? Ich finde sie nicht.
     answer: Schlüssel
-    options: [Schlüssel, Schlüsseln, Schlüssels, Schlüssele]
+    options: [Schlüssel, Schlüsselen, Schlüsseler, Schlussel]
   - id: c25
     text: Am Sonntag spielen die ___ mit den Kindern Fußball.
     answer: Väter
-    options: [Väter, Vater, Vätern, Vatern]
+    options: [Väter, Vater, Vätere, Vatere]
   - id: c26
     text: Ich habe zwei ___, aber keine Schwester.
     answer: Brüder
-    options: [Brüder, Bruder, Brüdern, Brudern]
+    options: [Brüder, Bruder, Brüdere, Brudere]
   - id: c27
     text: Die ___ im Garten sind schon reif.
     answer: Äpfel
-    options: [Äpfel, Apfel, Äpfeln, Apfeln]
+    options: [Äpfel, Apfel, Äpfelen, Apfelen]
   # -s
   - id: c28
     text: Vor dem Haus stehen zwei ___.
@@ -181,7 +181,7 @@ choice:
   - id: c29
     text: Bitte macht jetzt eure ___ aus.
     answer: Handys
-    options: [Handys, Handies, Handyen, Handy]
+    options: [Handys, Handye, Handyen, Handy]
   - id: c30
     text: Ich kaufe zwei ___ für das Konzert.
     answer: Tickets
@@ -190,7 +190,7 @@ choice:
   - id: c31
     text: Wie viele ___ kommen zu deiner Party?
     answer: Leute
-    options: [Leute, Leuten, Leutes, Leuter]
+    options: [Leute, Leutes, Leuter, Leutere]
 
 austrianNotes:
   - id: at1
