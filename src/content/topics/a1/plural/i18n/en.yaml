@@ -1,0 +1,96 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: The window is open.
+  e2: The windows are open.
+  e3: I need two more bottles of water.
+  e4: There are two bakeries on our street.
+  e5: Lena is going to the cinema with her friends.
+  e6: The potatoes will be ready in a minute.
+  e7: I have two daughters.
+  e8: We spent three nights in Graz.
+  e9: We're staying in Salzburg for three days.
+  e10: The trains are very full today.
+  e11: The loaves are still warm.
+  e12: My children already go to school.
+  e13: Austria and Switzerland are beautiful countries.
+  e14: My colleagues are from Poland.
+  e15: Please close your eyes.
+  e16: The rooms in the hotel are big.
+  e17: The girls are playing volleyball.
+  e18: My brothers live in Linz.
+  e19: A kilo of apples, please.
+  e20: Look, the photos from the holiday!
+  e21: There are lots of hotels in the old town.
+  e22: My parents live in Innsbruck.
+  e23: There are lots of people here in summer.
+
+choice:
+  c1:
+    why: '*Schwester* is feminine and ends in *-er*. Feminine nouns in *-er* take *-n*: *die Schwestern*.'
+  c2:
+    why: '*Wohnung* is feminine. Feminine nouns mostly take *-en*: *die Wohnungen*.'
+  c3:
+    why: '*Frau* is feminine and does not end in *-e*, so it takes *-en*: *die Frauen*.'
+  c4:
+    why: 'Nouns for women that end in *-in* take *-nen*, so the *n* is doubled: *die Lehrerinnen*.'
+  c5:
+    why: '*Kartoffel* is feminine and ends in *-el*, so it takes *-n*: *die Kartoffeln*.'
+  c6:
+    why: '*Tochter* is an exception. It gets only an umlaut and no ending: *die Töchter*.'
+  c7:
+    why: '*Stadt* is one of the short feminine nouns that take *-e* and an umlaut: *die Städte*.'
+  c8:
+    why: '*Hand* is one of the short feminine nouns that take *-e* and an umlaut: *die Hände*.'
+  c9:
+    why: '*Nacht* is one of the short feminine nouns that take *-e* and an umlaut: *die Nächte*.'
+  c10:
+    why: '*Tag* is masculine and takes *-e* without an umlaut: *die Tage*.'
+  c11:
+    why: '*Stuhl* is masculine and takes *-e*. Like many masculine nouns, it also gets an umlaut: *die Stühle*.'
+  c12:
+    why: '*Zug* is masculine and takes *-e* and an umlaut: *die Züge*.'
+  c13:
+    why: '*Arzt* is masculine and takes *-e* and an umlaut: *die Ärzte*.'
+  c14:
+    why: '*Jahr* is neuter and takes *-e* without an umlaut: *die Jahre*.'
+  c15:
+    why: '*Mann* is one of the few masculine nouns with *-er*. With *-er*, the *a* always becomes *ä*: *die Männer*.'
+  c16:
+    why: '*Kind* is neuter and takes *-er*: *die Kinder*. Its vowel is *i*, so there is no umlaut.'
+  c17:
+    why: '*Buch* is a short neuter noun with *-er*. With *-er*, the *u* always becomes *ü*: *die Bücher*.'
+  c18:
+    why: '*Haus* is a short neuter noun with *-er*. With *-er*, *au* always becomes *äu*: *die Häuser*.'
+  c19:
+    why: '*Glas* is a short neuter noun with *-er*. With *-er*, the *a* always becomes *ä*: *die Gläser*.'
+  c20:
+    why: '*Auge* is neuter, but it ends in *-e*, so it takes *-n*: *die Augen*.'
+  c21:
+    why: '*Bett* is neuter, but it takes *-en*, not *-e*: *die Betten*. Learn this plural with the noun.'
+  c22:
+    why: '*Lehrer* is masculine and ends in *-er*, so the plural has no ending: *die Lehrer*. Only *die* and the verb *haben* show the plural.'
+  c23:
+    why: '*Koffer* is masculine and ends in *-er*, so the plural has no ending and no umlaut: *zwei Koffer*.'
+  c24:
+    why: '*Schlüssel* is masculine and ends in *-el*, so the plural has no ending: *die Schlüssel*. *sind* and *sie* show the plural.'
+  c25:
+    why: '*Vater* ends in *-er*, so it takes no ending, but it gets an umlaut: *die Väter*.'
+  c26:
+    why: '*Bruder* ends in *-er*, so it takes no ending, but it gets an umlaut: *zwei Brüder*.'
+  c27:
+    why: '*Apfel* ends in *-el*, so it takes no ending, but it gets an umlaut: *die Äpfel*.'
+  c28:
+    why: '*Auto* ends in *-o*, so it takes *-s*: *die Autos*.'
+  c29:
+    why: '*Handy* ends in *-y* and takes *-s*: *die Handys*.'
+  c30:
+    why: '*Ticket* comes from English and takes *-s*: *die Tickets*.'
+  c31:
+    why: '*Leute* (people) exists only in the plural, and it already ends in *-e*: *viele Leute*.'
+  c32:
+    why: 'Nouns that end in *-chen* never change in the plural: *fünf Mädchen*.'
+
+austrianNotes:
+  at1: There's room for two cars in our garage.
