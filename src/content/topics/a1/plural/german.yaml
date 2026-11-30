@@ -1,0 +1,197 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the plural nouns that the page highlights.
+
+examples:
+  # The plural takes die; the article and the verb show the plural
+  - id: e1
+    de: '**Das Fenster** ist offen.'
+  - id: e2
+    de: '**Die Fenster** sind offen.'
+  # Feminine: mostly -(e)n
+  - id: e3
+    de: 'Ich brauche noch zwei **Flaschen** Wasser.'
+  - id: e4
+    de: 'In unserer Straße gibt es zwei **Bäckereien**.'
+  - id: e5
+    de: 'Lena geht mit ihren **Freundinnen** ins Kino.'
+  - id: e6
+    de: 'Die **Kartoffeln** sind gleich fertig.'
+  # Feminine exceptions
+  - id: e7
+    de: 'Ich habe zwei **Töchter**.'
+  - id: e8
+    de: 'Wir waren drei **Nächte** in Graz.'
+  # Masculine and neuter: -e
+  - id: e9
+    de: 'Wir bleiben drei **Tage** in Salzburg.'
+  - id: e10
+    de: 'Die **Züge** sind heute sehr voll.'
+  - id: e11
+    de: 'Die **Brote** sind noch warm.'
+  # -er with an umlaut
+  - id: e12
+    de: 'Meine **Kinder** gehen schon in die Schule.'
+  - id: e13
+    de: 'Österreich und die Schweiz sind schöne **Länder**.'
+  # Nouns ending in -e: -n
+  - id: e14
+    de: 'Meine **Kollegen** kommen aus Polen.'
+  - id: e15
+    de: 'Mach bitte die **Augen** zu.'
+  # No ending: -er, -el, -en, -chen
+  - id: e16
+    de: 'Die **Zimmer** im Hotel sind groß.'
+  - id: e17
+    de: 'Die **Mädchen** spielen Volleyball.'
+  - id: e18
+    de: 'Meine **Brüder** wohnen in Linz.'
+  - id: e19
+    de: 'Ein Kilo **Äpfel**, bitte.'
+  # -s
+  - id: e20
+    de: 'Schau mal, die **Fotos** aus dem Urlaub!'
+  - id: e21
+    de: 'In der Altstadt gibt es viele **Hotels**.'
+  # Nouns only in the plural
+  - id: e22
+    de: 'Meine **Eltern** wohnen in Innsbruck.'
+  - id: e23
+    de: 'Im Sommer sind hier viele **Leute**.'
+
+choice:
+  # Feminine: -(e)n
+  - id: c1
+    text: Meine ___ studieren beide in Wien.
+    answer: Schwestern
+    options: [Schwestern, Schwester, Schwesters, Schwesteren]
+  - id: c2
+    text: In unserem Haus gibt es zwölf ___.
+    answer: Wohnungen
+    options: [Wohnungen, Wohnung, Wohnunge, Wohnungs]
+  - id: c3
+    text: Die ___ dort sind meine Kolleginnen.
+    answer: Frauen
+    options: [Frauen, Frau, Fraue, Fraus]
+  - id: c4
+    text: An unserer Schule arbeiten fünf ___.
+    answer: Lehrerinnen
+    options: [Lehrerinnen, Lehrerinen, Lehrerin, Lehrerins]
+  - id: c5
+    text: Die ___ sind schon fertig.
+    answer: Kartoffeln
+    options: [Kartoffeln, Kartoffel, Kartoffels, Kartoffelen]
+  # Feminine exceptions
+  - id: c6
+    text: Herr und Frau Berger haben drei ___.
+    answer: Töchter
+    options: [Töchter, Tochter, Tochtern, Töchtern]
+  - id: c7
+    text: Salzburg und Innsbruck sind schöne ___.
+    answer: Städte
+    options: [Städte, Stadte, Städten, Stadten]
+  - id: c8
+    text: Wasch dir bitte vor dem Essen die ___!
+    answer: Hände
+    options: [Hände, Hande, Händen, Handen]
+  - id: c9
+    text: Im Winter sind die ___ lang und kalt.
+    answer: Nächte
+    options: [Nächte, Nachte, Nächten, Nachten]
+  # Masculine and neuter: -e
+  - id: c10
+    text: Der Kurs dauert fünf ___.
+    answer: Tage
+    options: [Tage, Täge, Tagen, Täger]
+  - id: c11
+    text: Wir brauchen noch zwei ___ für die Gäste.
+    answer: Stühle
+    options: [Stühle, Stuhle, Stühlen, Stuhlen]
+  - id: c12
+    text: Die ___ nach Graz fahren jede Stunde.
+    answer: Züge
+    options: [Züge, Zuge, Zügen, Zugen]
+  - id: c13
+    text: In dieser Praxis arbeiten drei ___.
+    answer: Ärzte
+    options: [Ärzte, Arzte, Ärzten, Arzten]
+  - id: c14
+    text: Das Auto ist schon zwölf ___ alt.
+    answer: Jahre
+    options: [Jahre, Jähre, Jahrer, Jahren]
+  # -er with an umlaut
+  - id: c15
+    text: Die ___ sitzen im Café und lesen Zeitung.
+    answer: Männer
+    options: [Männer, Manner, Männe, Manne]
+  - id: c16
+    text: Unsere ___ sind fünf und acht Jahre alt.
+    answer: Kinder
+    options: [Kinder, Kinde, Kinden, Kinds]
+  - id: c17
+    text: Auf dem Tisch liegen drei ___.
+    answer: Bücher
+    options: [Bücher, Bucher, Büche, Buche]
+  - id: c18
+    text: In unserer Straße sind alle ___ neu.
+    answer: Häuser
+    options: [Häuser, Hauser, Häuse, Hause]
+  - id: c19
+    text: Bringst du bitte die ___ in die Küche?
+    answer: Gläser
+    options: [Gläser, Gläsern, Glase, Gläse]
+  # Nouns ending in -e, and -en without -e
+  - id: c20
+    text: Meine Schwester hat blaue ___.
+    answer: Augen
+    options: [Augen, Auge, Auger, Äuger]
+  - id: c21
+    text: Das Hotelzimmer hat zwei ___.
+    answer: Betten
+    options: [Betten, Bett, Better, Bettes]
+  # No ending
+  - id: c22
+    text: Die ___ haben heute eine Besprechung.
+    answer: Lehrer
+    options: [Lehrer, Lehrern, Lehrers, Lehrere]
+  - id: c23
+    text: Die Wohnung hat drei ___.
+    answer: Zimmer
+    options: [Zimmer, Zimmern, Zimmers, Zimmere]
+  - id: c24
+    text: Wo sind denn meine ___? Ich finde sie nicht.
+    answer: Schlüssel
+    options: [Schlüssel, Schlüsseln, Schlüssels, Schlüssele]
+  - id: c25
+    text: Am Sonntag spielen die ___ mit den Kindern Fußball.
+    answer: Väter
+    options: [Väter, Vater, Vätern, Vatern]
+  - id: c26
+    text: Ich habe zwei ___, aber keine Schwester.
+    answer: Brüder
+    options: [Brüder, Bruder, Brüdern, Brudern]
+  - id: c27
+    text: Die ___ im Garten sind schon reif.
+    answer: Äpfel
+    options: [Äpfel, Apfel, Äpfeln, Apfeln]
+  # -s
+  - id: c28
+    text: Vor dem Haus stehen zwei ___.
+    answer: Autos
+    options: [Autos, Auto, Autoen, Auten]
+  - id: c29
+    text: Bitte macht jetzt eure ___ aus.
+    answer: Handys
+    options: [Handys, Handies, Handyen, Handy]
+  - id: c30
+    text: Ich kaufe zwei ___ für das Konzert.
+    answer: Tickets
+    options: [Tickets, Tickete, Ticketen, Ticket]
+  # Nouns only in the plural
+  - id: c31
+    text: Wie viele ___ kommen zu deiner Party?
+    answer: Leute
+    options: [Leute, Leuten, Leutes, Leuter]
+
+austrianNotes:
+  - id: at1
+    de: 'In unserer Garage haben zwei **Wägen** Platz.'

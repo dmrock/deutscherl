@@ -1,0 +1,16 @@
+# Review state of this topic. Managed by scripts/review.ts (pnpm review:*); do not edit by hand.
+
+base:
+  status: draft
+  contentHash: sha256:dbca95257faae63d
+  verifiedBy: null
+  verifiedAt: null
+  history: []
+translations:
+  ru:
+    status: draft
+    contentHash: sha256:a8511351c2948430
+    basedOn: sha256:dbca95257faae63d
+    reviewedBy: null
+    reviewedAt: null
+    history: []
