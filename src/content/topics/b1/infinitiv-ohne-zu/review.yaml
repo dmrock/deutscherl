@@ -2,15 +2,15 @@
 
 base:
   status: draft
-  contentHash: sha256:3c8db0fbf1266ba7
+  contentHash: sha256:5ecc4f20cd8595be
   verifiedBy: null
   verifiedAt: null
   history: []
 translations:
   ru:
     status: draft
-    contentHash: sha256:74f5bbac23ea6e97
-    basedOn: sha256:3c8db0fbf1266ba7
+    contentHash: sha256:625ed35fb033fdab
+    basedOn: sha256:5ecc4f20cd8595be
     reviewedBy: null
     reviewedAt: null
     history: []
