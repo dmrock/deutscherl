@@ -6,18 +6,17 @@ examples:
   e2: I'm having my bike repaired.
   e3: On Saturday we're going swimming with the children.
   e4: Are you coming out to eat with us tonight?
-  e5: Are you coming to visit us at the weekend?
-  e6: Do you feel like going dancing tonight?
-  e7: Please stay seated.
-  e8: On Sundays I like to stay in bed for a long time.
-  e9: I can hear the children laughing in the garden.
-  e10: I see him running to the bus every morning.
-  e11: My son is learning to swim at the moment.
-  e12: I've learned to be patient.
-  e13: I'll help you tidy up.
-  e14: Can you help me carry the boxes down to the basement?
-  e15: Tomorrow is a public holiday. I don't have to get up early.
-  e16: You only have to press the button.
+  e5: Do you feel like going dancing tonight?
+  e6: Please stay seated.
+  e7: On Sundays I like to stay in bed for a long time.
+  e8: I can hear the children laughing in the garden.
+  e9: I see him running to the bus every morning.
+  e10: My son is learning to swim at the moment.
+  e11: I've learned to be patient.
+  e12: I'll help you tidy up.
+  e13: Can you help me carry the boxes down to the basement?
+  e14: Tomorrow is a public holiday. I don't have to get up early.
+  e15: You only have to press the button.
 
 choice:
   c1:

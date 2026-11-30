@@ -12,36 +12,33 @@ examples:
     de: 'Am Samstag **gehen** wir mit den Kindern **schwimmen**.'
   - id: e4
     de: '**Gehst** du heute Abend mit uns **essen**?'
-  # kommen + infinitive
-  - id: e5
-    de: '**Kommst** du uns am Wochenende **besuchen**?'
   # zu goes before gehen
-  - id: e6
+  - id: e5
     de: 'Hast du Lust, heute Abend **tanzen zu gehen**?'
   # bleiben + sitzen / stehen / liegen
-  - id: e7
+  - id: e6
     de: 'Bitte **bleiben** Sie **sitzen**.'
-  - id: e8
+  - id: e7
     de: 'Am Sonntag **bleibe** ich gern lange im Bett **liegen**.'
   # sehen and hören + person + infinitive
-  - id: e9
+  - id: e8
     de: 'Ich **höre** die Kinder im Garten **lachen**.'
-  - id: e10
+  - id: e9
     de: 'Ich **sehe** ihn jeden Morgen zum Bus **laufen**.'
   # lernen
-  - id: e11
+  - id: e10
     de: 'Mein Sohn **lernt** gerade **schwimmen**.'
-  - id: e12
+  - id: e11
     de: 'Ich habe **gelernt**, geduldig **zu sein**.'
   # helfen
-  - id: e13
+  - id: e12
     de: 'Ich **helfe** dir **aufräumen**.'
-  - id: e14
+  - id: e13
     de: 'Kannst du mir **helfen**, die Kisten in den Keller **zu tragen**?'
   # nicht brauchen / nur brauchen + zu
-  - id: e15
+  - id: e14
     de: 'Morgen ist Feiertag. Ich **brauche** nicht früh **aufzustehen**.'
-  - id: e16
+  - id: e15
     de: 'Du **brauchst** nur auf den Knopf **zu drücken**.'
 
 choice:
