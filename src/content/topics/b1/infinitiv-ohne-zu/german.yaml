@@ -1,0 +1,180 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the verb that decides about zu and the infinitive that goes with it.
+
+examples:
+  # Recap: modal verbs and lassen
+  - id: e1
+    de: '**Kannst** du mich morgen vom Bahnhof **abholen**?'
+  - id: e2
+    de: 'Ich **lasse** mein Fahrrad **reparieren**.'
+  # gehen + infinitive
+  - id: e3
+    de: 'Am Samstag **gehen** wir mit den Kindern **schwimmen**.'
+  - id: e4
+    de: '**Gehst** du heute Abend mit uns **essen**?'
+  # zu goes before gehen
+  - id: e5
+    de: 'Hast du Lust, heute Abend **tanzen zu gehen**?'
+  # bleiben + sitzen / stehen / liegen
+  - id: e6
+    de: 'Bitte **bleiben** Sie **sitzen**.'
+  - id: e7
+    de: 'Am Sonntag **bleibe** ich gern lange im Bett **liegen**.'
+  # sehen and hören + person + infinitive
+  - id: e8
+    de: 'Ich **höre** die Kinder im Garten **lachen**.'
+  - id: e9
+    de: 'Ich **sehe** ihn jeden Morgen zum Bus **laufen**.'
+  # lernen
+  - id: e10
+    de: 'Mein Sohn **lernt** gerade **schwimmen**.'
+  - id: e11
+    de: 'Ich habe **gelernt**, geduldig **zu sein**.'
+  # helfen
+  - id: e12
+    de: 'Ich **helfe** dir **aufräumen**.'
+  - id: e13
+    de: 'Kannst du mir **helfen**, die Kisten in den Keller **zu tragen**?'
+  # nicht brauchen / nur brauchen + zu
+  - id: e14
+    de: 'Morgen ist Feiertag. Ich **brauche** nicht früh **aufzustehen**.'
+  - id: e15
+    de: 'Du **brauchst** nur auf den Knopf **zu drücken**.'
+
+choice:
+  # gehen
+  - id: c1
+    text: Ich gehe heute Nachmittag ___.
+    answer: einkaufen
+    options: [einkaufen, einzukaufen, kaufe ein, eingekauft]
+  - id: c2
+    text: Gehst du am Samstag mit uns ___?
+    answer: tanzen
+    options: [tanzen, zu tanzen, tanzt, getanzt]
+  - id: c3
+    text: Kinder, geht bitte ___! Es ist schon neun Uhr.
+    answer: schlafen
+    options: [schlafen, zu schlafen, schlaft, geschlafen]
+  # bleiben
+  - id: c4
+    text: Nach dem Essen bleibt Opa immer lange am Tisch ___.
+    answer: sitzen
+    options: [sitzen, zu sitzen, sitzt, gesessen]
+  - id: c5
+    text: Heute ist Sonntag. Ich bleibe einfach im Bett ___.
+    answer: liegen
+    options: [liegen, zu liegen, liege, gelegen]
+  - id: c6
+    text: Warum bleibst du an der Tür ___? Komm doch rein!
+    answer: stehen
+    options: [stehen, zu stehen, stehst, gestanden]
+  # sehen and hören
+  - id: c7
+    text: Ich höre meinen Nachbarn jeden Abend Klavier ___.
+    answer: spielen
+    options: [spielen, zu spielen, spielt, gespielt]
+  - id: c8
+    text: Hörst du das Baby ___?
+    answer: weinen
+    options: [weinen, zu weinen, weint, geweint]
+  - id: c9
+    text: Vom Balkon sehen wir die Sonne über dem See ___.
+    answer: untergehen
+    options: [untergehen, unterzugehen, geht unter, untergegangen]
+  - id: c10
+    text: Das ist mein Bruder. Ich höre ___ im Bad singen.
+    answer: ihn
+    options: [ihn, er, ihm, ihnen]
+  # Recap: modal verbs, werden, lassen
+  - id: c11
+    text: Wir müssen den Hund morgen um sieben ___.
+    answer: abholen
+    options: [abholen, abzuholen, zu abholen, holen ab]
+  - id: c12
+    text: Ich werde dich morgen früh ___.
+    answer: anrufen
+    options: [anrufen, anzurufen, zu anrufen, rufe an]
+  - id: c13
+    text: Ich lasse mir beim Friseur die Haare ___.
+    answer: schneiden
+    options: [schneiden, zu schneiden, schneide, geschnitten]
+  # With zu
+  - id: c14
+    text: Ich habe keine Lust, heute ___.
+    answer: einkaufen zu gehen
+    options: [einkaufen zu gehen, zu einkaufen gehen, einkaufen gehen, einzukaufen gehen]
+  - id: c15
+    text: Hast du Zeit, mit mir spazieren ___?
+    answer: zu gehen
+    options: [zu gehen, gehen, gehen zu, gegangen]
+  - id: c16
+    text: Ich habe gestern versucht, dich ___.
+    answer: anzurufen
+    options: [anzurufen, anrufen, zu anrufen, rufe an]
+  # brauchen
+  - id: c17
+    text: Du ___ heute nicht zu kochen. Wir gehen essen.
+    answer: brauchst
+    options: [brauchst, musst, darfst, sollst]
+  - id: c18
+    text: Sie ___ das Formular nur noch zu unterschreiben.
+    answer: brauchen
+    options: [brauchen, müssen, können, sollen]
+  - id: c19
+    text: Morgen ist Sonntag. Ich brauche nicht früh ___.
+    answer: aufzustehen
+    options: [aufzustehen, zu aufstehen, aufstehe, stehe auf]
+  - id: c20
+    text: Wir brauchen nur noch das Licht ___, dann können wir gehen.
+    answer: auszumachen
+    options: [auszumachen, zu ausmachen, machen aus, ausgemacht]
+
+wordOrder:
+  - id: w1
+    parts: [nach der Arbeit, gehe, ich, noch schnell, einkaufen]
+    fixed: true
+    punctuation: '.'
+  - id: w2
+    parts: [wann, gehen, wir, mal wieder, tanzen]
+    fixed: true
+    punctuation: '?'
+  - id: w3
+    parts: [ich, höre, die Kinder, im Garten, spielen]
+    fixed: true
+    accept:
+      - [ich, höre, im Garten, die Kinder, spielen]
+    punctuation: '.'
+  - id: w4
+    parts: [siehst, du, die Frau, da drüben, winken]
+    fixed: true
+    accept:
+      - [siehst, du, da drüben, die Frau, winken]
+    punctuation: '?'
+  - id: w5
+    parts: [nach dem Film, bleiben, wir, noch kurz, sitzen]
+    fixed: true
+    punctuation: '.'
+  - id: w6
+    parts: [warum, bleibst, du, plötzlich, stehen]
+    fixed: true
+    punctuation: '?'
+  - id: w7
+    parts: [morgen, brauchst, du, nicht, ins Büro, zu, kommen]
+    fixed: true
+    punctuation: '.'
+  - id: w8
+    parts: [ihr, braucht, nur, kurz, zu, warten]
+    fixed: true
+    punctuation: '.'
+  - id: w9
+    parts: [meine Tochter, lernt, gerade, Fahrrad, fahren]
+    fixed: true
+    punctuation: '.'
+  - id: w10
+    parts: ['ich habe keine Lust,', heute, schwimmen, zu, gehen]
+    fixed: true
+    punctuation: '.'
+  - id: w11
+    parts: [darf, ich, heute, etwas früher, gehen]
+    fixed: true
+    punctuation: '?'
