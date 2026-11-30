@@ -1,0 +1,69 @@
+level: b1
+category: sentences
+order: 3
+buildsOn: [a1/modalverben, a2/lassen]
+sources:
+  - title: 'Lingolia: Infinitiv (ohne zu nach Modalverben, lassen, Wahrnehmungsverben wie sehen und hören, Bewegungsverben wie gehen und kommen, bleiben im Sinn von die Lage nicht verändern; lernen, helfen, lehren mit oder ohne zu: ohne zu, wenn der Infinitiv gleich folgt, mit zu, wenn er ergänzt wird)'
+    url: https://deutsch.lingolia.com/de/grammatik/verben/infinitiv
+  - title: 'grammis (IDS Mannheim): Modalverben im Verbalkomplex (müssen, sollen, dürfen, mögen/möchte-, wollen, können mit reinem Infinitiv)'
+    url: https://grammis.ids-mannheim.de/systematische-grammatik/1543
+  - title: 'Duden: werden (Hilfsverb: Futur mit werden + Infinitiv)'
+    url: https://www.duden.de/rechtschreibung/werden_Hilfsverb
+  - title: 'DWDS: lassen (lassen + Akkusativ + Infinitiv ohne zu: einen Voranschlag machen lassen)'
+    url: https://www.dwds.de/wb/lassen
+  - title: 'Duden: gehen (schwimmen, tanzen, einkaufen, essen gehen; baden gehen, essen gehen, schlafen gehen getrennt geschrieben)'
+    url: https://www.duden.de/rechtschreibung/gehen
+  - title: 'DWDS: gehen (baden, schlafen, tanzen, einkaufen gehen; wir hörten die Tür gehen)'
+    url: https://www.dwds.de/wb/gehen
+  - title: 'DWDS: kommen (umgangssprachlich: jmdn. besuchen, abholen, begrüßen kommen)'
+    url: https://www.dwds.de/wb/kommen
+  - title: 'DWDS: bleiben (hängen, kleben, sitzen, stehen, liegen, stecken bleiben)'
+    url: https://www.dwds.de/wb/bleiben
+  - title: 'Duden: sitzen bleiben (in wörtlicher Bedeutung getrennt: ich will jetzt hier sitzen bleiben)'
+    url: https://www.duden.de/rechtschreibung/sitzen_bleiben
+  - title: 'Duden: stehen bleiben (in wörtlicher Bedeutung getrennt: sie ist einfach dort stehen geblieben)'
+    url: https://www.duden.de/rechtschreibung/stehen_bleiben
+  - title: 'Duden: liegen bleiben (sie ist im Bett liegen geblieben)'
+    url: https://www.duden.de/rechtschreibung/liegen_bleiben
+  - title: 'DWDS: sitzen bleiben (in wörtlicher Bedeutung nach § 34 (4) ausschließlich getrennt)'
+    url: https://www.dwds.de/wb/sitzen%20bleiben
+  - title: 'DWDS: stehen bleiben (anhalten; in wörtlicher Bedeutung ausschließlich getrennt)'
+    url: https://www.dwds.de/wb/stehen%20bleiben
+  - title: 'DWDS: liegen bleiben (nicht aufstehen; in wörtlicher Bedeutung ausschließlich getrennt)'
+    url: https://www.dwds.de/wb/liegen%20bleiben
+  - title: 'DWDS: sehen (er sah ihn um die Ecke laufen)'
+    url: https://www.dwds.de/wb/sehen
+  - title: 'Duden: sehen (ich habe sie davonlaufen sehen)'
+    url: https://www.duden.de/rechtschreibung/sehen
+  - title: 'DWDS: hören (ich höre sie schreien, sprechen)'
+    url: https://www.dwds.de/wb/h%C3%B6ren
+  - title: 'Duden: hören (ich habe ihn kommen hören)'
+    url: https://www.duden.de/rechtschreibung/hoeren
+  - title: 'grammis (IDS Mannheim): AcI-Konstruktionen mit Wahrnehmungsverben (man hört den Nachbar die Treppe hinaufsteigen)'
+    url: https://grammis.ids-mannheim.de/korpusgrammatik/6302
+  - title: 'DWDS: lernen (Schlittschuh laufen, Klavier spielen, Auto fahren lernen; ich habe gelernt, vorsichtig zu sein)'
+    url: https://www.dwds.de/wb/lernen
+  - title: 'Duden: lernen (schwimmen, kochen lernen; sie lernte die Maschine bedienen / sie lernte, die Maschine zu bedienen; du hast nicht gelernt zu warten)'
+    url: https://www.duden.de/rechtschreibung/lernen
+  - title: 'Duden: Fahrrad (Fahrrad fahren getrennt geschrieben)'
+    url: https://www.duden.de/rechtschreibung/Fahrrad
+  - title: 'DWDS: helfen (ohne zu, wenn der Infinitiv allein folgt: sie hilft aufräumen; meist mit zu, wenn der Infinitiv um mehrere Satzglieder erweitert ist)'
+    url: https://www.dwds.de/wb/helfen
+  - title: 'Duden: helfen (er hilft ihm aufräumen; sie half ihm, das Gepäck zu verstauen)'
+    url: https://www.duden.de/rechtschreibung/helfen
+  - title: 'Duden: kennenlernen (Sie kennenzulernen oder kennen zu lernen: zu vor dem letzten Verb)'
+    url: https://www.duden.de/rechtschreibung/kennenlernen
+  - title: 'DWDS: kennenlernen (Sie kennenzulernen, kennen zu lernen)'
+    url: https://www.dwds.de/wb/kennenlernen
+  - title: 'Duden: brauchen (müssen, mit Infinitiv mit zu, verneint oder eingeschränkt; umgangssprachlich auch ohne zu: braucht heute nicht arbeiten)'
+    url: https://www.duden.de/rechtschreibung/brauchen
+  - title: 'DWDS: brauchen (nicht brauchen + zu; umgangssprachlich ohne zu; nur brauchen + zu: du brauchst es nur zu sagen)'
+    url: https://www.dwds.de/wb/brauchen
+  - title: 'grammis (IDS Mannheim): brauchen im System der Modalverben (geschrieben in der Regel mit zu, vor allem gesprochen auch ohne zu)'
+    url: https://grammis.ids-mannheim.de/systematische-grammatik/1558
+  - title: 'Variantengrammatik des Standarddeutschen: brauchen + Infinitiv (zu-Infinitiv überall mehrheitlich; reiner Infinitiv in A, D, STIR, BELG)'
+    url: https://mediawiki.ids-mannheim.de/VarGra/index.php?title=Brauchen_%2B_Infinitiv
+  - title: 'Hueber, Menschen B1: Grammatikübersicht (L16 nicht/nur brauchen + Infinitiv mit zu; L07 zu vor dem letzten Verb: frei laufen zu lassen)'
+    url: https://legacy.hueber.de/media/36/msn-b1-grammatik-uebersicht.pdf
+  - title: 'Hueber, Schritte 5/6: Grammatikübersicht (7.4.2 nicht brauchen, nur brauchen mit Infinitiv mit zu; zu vor dem letzten Verb: kennen zu lernen)'
+    url: https://lc.hkbu.edu.hk/sall/german/doc/schritte5-6-grammatik.pdf

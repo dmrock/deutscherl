@@ -1,0 +1,97 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: Can you pick me up from the station tomorrow?
+  e2: I'm having my bike repaired.
+  e3: On Saturday we're going swimming with the children.
+  e4: Are you coming out to eat with us tonight?
+  e5: Are you coming to visit us at the weekend?
+  e6: Do you feel like going dancing tonight?
+  e7: Please stay seated.
+  e8: On Sundays I like to stay in bed for a long time.
+  e9: I can hear the children laughing in the garden.
+  e10: I see him running to the bus every morning.
+  e11: My son is learning to swim at the moment.
+  e12: I've learned to be patient.
+  e13: I'll help you tidy up.
+  e14: Can you help me carry the boxes down to the basement?
+  e15: Tomorrow is a public holiday. I don't have to get up early.
+  e16: You only have to press the button.
+
+choice:
+  c1:
+    why: 'After *gehen*, the infinitive has no *zu*, and the separable verb stays in one piece: *ich gehe einkaufen*.'
+  c2:
+    why: 'After *gehen*, the infinitive has no *zu*: *mit uns tanzen gehen*. The infinitive never changes with the person, so *tanzt* does not fit.'
+  c3:
+    why: '*schlafen gehen* means "to go to bed". After *gehen*, the infinitive has no *zu*.'
+  c4:
+    why: '*sitzen bleiben* means "to stay seated". After *bleiben*, the infinitive has no *zu*.'
+  c5:
+    why: '*liegen bleiben* means "to stay lying down". After *bleiben*, the infinitive has no *zu*.'
+  c6:
+    why: '*stehen bleiben* means "to stay standing" or "to stop". After *bleiben*, the infinitive has no *zu*.'
+  c7:
+    why: 'After *hören*, the person (*meinen Nachbarn*) comes first, then the infinitive at the end without *zu*: *Klavier spielen*.'
+  c8:
+    why: 'After *hören*, the infinitive has no *zu*: *ich höre das Baby weinen*.'
+  c9:
+    why: 'After *sehen*, the infinitive has no *zu*, and the separable verb *untergehen* stays in one piece at the end.'
+  c10:
+    why: 'The person you hear is in the accusative: *ich höre ihn singen*. *er* is the nominative, *ihm* and *ihnen* are dative forms.'
+  c11:
+    why: 'After the modal verb *müssen*, the infinitive has no *zu*, and the separable verb *abholen* stays in one piece.'
+  c12:
+    why: 'The future tense is *werden* + infinitive without *zu*: *ich werde dich anrufen*.'
+  c13:
+    why: 'After *lassen*, the infinitive has no *zu*: *ich lasse mir die Haare schneiden* (I''m having my hair cut).'
+  c14:
+    why: 'After *Lust haben*, you need *zu*. With *einkaufen gehen*, *zu* goes right before the last verb, *gehen*: *einkaufen zu gehen*.'
+  c15:
+    why: 'After *Zeit haben*, you need *zu*. With *spazieren gehen*, *zu* goes right before *gehen*: *spazieren zu gehen*.'
+  c16:
+    why: '*versuchen* takes *zu* + infinitive. *anrufen* is separable, so *zu* goes in the middle: *anzurufen*.'
+  c17:
+    why: 'The sentence already has *zu kochen*, so only *brauchen* fits: *du brauchst nicht zu kochen* (you don''t have to cook). Modal verbs like *müssen* never take *zu*.'
+  c18:
+    why: '*nur brauchen* + *zu* means "only have to": *Sie brauchen das Formular nur noch zu unterschreiben*. Modal verbs like *müssen* or *können* never take *zu*.'
+  c19:
+    why: 'After *nicht brauchen*, written German uses *zu*. *aufstehen* is separable, so *zu* goes in the middle: *aufzustehen*.'
+  c20:
+    why: 'After *nur brauchen*, written German uses *zu*. *ausmachen* is separable, so *zu* goes in the middle: *auszumachen*.'
+
+wordOrder:
+  w1:
+    translation: After work I'm quickly going to do some shopping.
+    why: '*nach der Arbeit* is in position 1, so *gehe* comes second, then *ich*. *einkaufen* goes to the end in one piece, without *zu*.'
+  w2:
+    translation: When are we going dancing again?
+    why: 'The question word *wann* is in position 1, so *gehen* comes second, then *wir*. The infinitive *tanzen* goes to the end, without *zu*.'
+  w3:
+    translation: I can hear the children playing in the garden.
+    why: 'After *höre* come the children you hear and the place, in either order. The infinitive *spielen* goes to the end, without *zu*.'
+  w4:
+    translation: Can you see the woman over there waving?
+    why: 'After *siehst du* come the person you see, *die Frau*, and the place, in either order. The infinitive *winken* goes to the end, without *zu*.'
+  w5:
+    translation: After the film we stay in our seats for a moment.
+    why: '*nach dem Film* is in position 1, so *bleiben* comes second, then *wir*. The infinitive *sitzen* goes to the end, without *zu*.'
+  w6:
+    translation: Why are you suddenly stopping?
+    why: 'The question word *warum* is in position 1, so *bleibst* comes second, then *du*. *stehen bleiben* means "to stop", and *stehen* goes to the end.'
+  w7:
+    translation: You don't have to come to the office tomorrow.
+    why: '*nicht brauchen* takes *zu* + infinitive. *zu kommen* goes to the very end, and *nicht* comes before *ins Büro*.'
+  w8:
+    translation: You only have to wait a moment.
+    why: '*nur brauchen* takes *zu* + infinitive. *nur kurz* comes after *braucht*, and *zu warten* goes to the end.'
+  w9:
+    translation: My daughter is learning to ride a bike at the moment.
+    why: 'After *lernen*, a short infinitive part like *Fahrrad fahren* goes without *zu*, at the end.'
+  w10:
+    translation: I don't feel like going swimming today.
+    why: 'After *Lust haben*, you need *zu*. With *schwimmen gehen*, *zu* goes right before the last verb, *gehen*.'
+  w11:
+    translation: May I leave a little earlier today?
+    why: 'A yes/no question starts with the modal verb *darf*, then *ich*. The infinitive *gehen* goes to the end, without *zu*.'
