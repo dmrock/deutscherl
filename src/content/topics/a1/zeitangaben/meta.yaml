@@ -1,0 +1,48 @@
+level: a1
+category: cases
+order: 3
+sources:
+  - title: 'ÖIF: A1-Einstufungsmatrix modular (Modul A1+: temporale und lokale Präpositionen mit Dativ; Themen: Uhrzeit, Tagesablauf, Zahlen)'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A1_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'telc: Einfach gut A1, Grammatik (Datum und Ordinalzahlen: Zahlen unter 20 + -te, ab 20 + -ste; der erste, der dritte, der siebte; Heute ist der fünfte März; Am fünfzehnten August)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a1/documents/pdf/Grammatik_Grammatik_A1.pdf
+  - title: 'Goethe-Institut: Goethe-Zertifikat A1: Start Deutsch 1, Prüfungsziele und Testbeschreibung (am Morgen/am Dienstag, im Sommer/im Februar, nach dem Essen, um halb sieben/um 18.30 Uhr, von Dienstag bis Donnerstag, vor dem Konzert; Uhrzeit offiziell und informell; Ordinalzahlen und Datum; Der Termin war vor einer Stunde)'
+    url: https://www.goethe.de/pro/relaunch/prf/de/Pruefungsziele_Testbeschreibung_A1_SD1.pdf
+  - title: 'Duden: DaF-Lerngrammatik, Zahlwörter (Ordnungszahlen erste, dritte, siebte, achte, zwanzigste; Der Wievielte ist heute?; am dreizehnten April; Uhrzeit formell (Bahnhofsdurchsage, Radio) und informell (Alltag, Freunde, Familie): halb vier, Viertel nach/vor, fünf nach neun; regional viertel zehn, drei viertel zehn)'
+    url: https://cdn.duden.de/public_files/2019-08/Duden-DaF-Lerngrammatik.pdf
+  - title: 'Duden: Uhr (Wie viel Uhr ist es?; es ist 6:30 Uhr, gesprochen sechs Uhr dreißig; es ist ein Uhr, aber es ist eins)'
+    url: https://www.duden.de/rechtschreibung/Uhr
+  - title: 'DWDS: Uhr (wie viel Uhr ist es?; um sechs Uhr)'
+    url: https://www.dwds.de/wb/Uhr
+  - title: 'DWDS: halb (es ist halb zwölf Uhr = elf Uhr dreißig; um halb zwei)'
+    url: https://www.dwds.de/wb/halb
+  - title: 'DWDS: Viertel (es ist Viertel nach, vor zehn)'
+    url: https://www.dwds.de/wb/Viertel
+  - title: 'DWDS: vor (mit Dativ, zeitlich: vor dem Essen; vor einem Jahr, vor drei Tagen, vor vier Wochen; fünf Minuten vor sieben)'
+    url: https://www.dwds.de/wb/vor
+  - title: 'DWDS: nach (mit Dativ, zeitlich: nach dem Essen; zehn Minuten nach zwölf)'
+    url: https://www.dwds.de/wb/nach
+  - title: 'DWDS: bis (von acht bis fünf Uhr; vom ersten bis fünfzehnten Juli; bis zum zehnten Mai)'
+    url: https://www.dwds.de/wb/bis
+  - title: 'DWDS: Abend (am Abend; heute Abend)'
+    url: https://www.dwds.de/wb/Abend
+  - title: 'Duden: Nacht (in der Nacht; heute Nacht)'
+    url: https://www.duden.de/rechtschreibung/Nacht
+  - title: 'DWDS: Nacht (in der Nacht)'
+    url: https://www.dwds.de/wb/Nacht
+  - title: 'Hueber: Schritte plus 1, Österreichmaterialien, Uhrzeiten (viertel zehn = 9:15, drei viertel zehn = 9:45, nur gesprochen)'
+    url: https://edit.hueber.de/media/36/srp1-oe-L5-uhrzeiten.pdf
+  - title: 'Duden: viertel (landschaftlich: um viertel acht, um drei viertel acht = Viertel nach sieben, Viertel vor acht)'
+    url: https://www.duden.de/rechtschreibung/viertel
+  - title: 'DWDS: dreiviertel (dreiviertel eins österreichisch, süddeutsch; viertel eins ostösterreichisch, kärntnerisch, ostdeutsch; Viertel nach westdeutsch, österreichisch)'
+    url: https://www.dwds.de/wb/dreiviertel
+  - title: 'Duden: Früh (süddeutsch, österreichisch: in der Früh = am Morgen)'
+    url: https://www.duden.de/rechtschreibung/Frueh
+  - title: 'DWDS: Frühe (in der Frühe = am Morgen, süddeutsch, österreichisch)'
+    url: https://www.dwds.de/wb/Fr%C3%BChe
+  - title: 'Atlas zur deutschen Alltagssprache (Universitäten Salzburg und Liège): Uhrzeit 10.15 (viertel elf in Ostösterreich und Kärnten und in einem Band durch Deutschland; viertel nach zehn in Westösterreich; viertel über zehn in Österreich)'
+    url: https://www.atlas-alltagssprache.de/runde-7/f11e/
+  - title: 'Cornelsen: Der Einstieg, Vorkurs Deutsch als Fremdsprache (2008), Wie spät ist es? (Zeit offiziell und umgangssprachlich: vierzehn Uhr fünfundvierzig = Viertel vor drei, neun Uhr dreißig = halb zehn; ein Uhr = um eins)'
+    url: https://cls.nus.edu.sg/nusthai/data/course_path/406.pdf
+  - title: 'Duden Learnattack: Schülerlexikon Deutsch, Ordinalzahl (Endung -te oder -ste; Ausnahmen der erste, der dritte, der sieb(en)te, der achte)'
+    url: https://www.lernhelfer.de/index.php/schuelerlexikon/deutsch/artikel/ordinalzahl

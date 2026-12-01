@@ -1,0 +1,185 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the time phrase the page talks about.
+
+examples:
+  # Wann?
+  - id: e1
+    de: '**Wann** beginnt der Kurs? – **Am Montag um neun Uhr**.'
+  - id: e2
+    de: 'Wir fahren **im Sommer** nach Kärnten.'
+  # Clock time: everyday and official
+  - id: e3
+    de: 'Wie spät ist es? – Es ist **halb acht**.'
+  - id: e4
+    de: 'Der Zug nach Salzburg fährt **um 18:42 Uhr**.'
+  - id: e5
+    de: 'Ich stehe jeden Tag **um Viertel nach sechs** auf.'
+  - id: e6
+    de: 'Wir treffen uns **um Viertel vor acht** am Bahnhof.'
+  - id: e7
+    de: 'Es ist schon **zehn nach neun**!'
+  - id: e8
+    de: 'Der Supermarkt macht **um halb sieben** zu.'
+  # ein Uhr, but eins
+  - id: e9
+    de: 'Wir essen **um eins** zu Mittag.'
+  # am: days and parts of the day; in der Nacht
+  - id: e10
+    de: '**Am Freitag** gehen wir ins Kino.'
+  - id: e11
+    de: '**Am Wochenende** schlafe ich lange.'
+  - id: e12
+    de: '**Am Morgen** trinke ich nur Tee.'
+  - id: e13
+    de: 'Ich lerne **am Abend** Deutsch.'
+  - id: e14
+    de: '**Am Vormittag** bin ich im Büro, **am Nachmittag** zu Hause.'
+  - id: e15
+    de: 'Mein Bruder arbeitet oft **in der Nacht**.'
+  # im: months and seasons
+  - id: e16
+    de: '**Im Mai** hat meine Mutter Geburtstag.'
+  - id: e17
+    de: '**Im Winter** fahren wir oft Ski.'
+  # Dates: der dritte, am dritten
+  - id: e18
+    de: 'Der Wievielte ist heute? – Heute ist **der dritte Mai**.'
+  - id: e19
+    de: 'Wann hast du Geburtstag? – **Am zwanzigsten Juli**.'
+  - id: e20
+    de: 'Die Ferien beginnen **am 1. Juli**.'
+  - id: e21
+    de: 'Wir heiraten **am 8. August**.'
+  # von … bis
+  - id: e22
+    de: 'Ich arbeite **von Montag bis Freitag**.'
+  - id: e23
+    de: 'Die Bibliothek ist **von neun bis achtzehn Uhr** geöffnet.'
+  - id: e24
+    de: 'Das Museum ist **vom 1. bis zum 15. August** geschlossen.'
+  # vor and nach: before and after
+  - id: e25
+    de: 'Wasch dir bitte **vor dem Essen** die Hände.'
+  - id: e26
+    de: '**Nach der Arbeit** gehe ich einkaufen.'
+  # vor: ago
+  - id: e27
+    de: 'Anna hat **vor einer Stunde** angerufen.'
+  - id: e28
+    de: '**Vor zwei Jahren** war ich zum ersten Mal in Wien.'
+
+choice:
+  - id: c1
+    text: Der Film beginnt ___ acht Uhr.
+    answer: um
+    options: [um, am, im, in]
+  - id: c2
+    text: ___ Dienstag habe ich einen Termin beim Arzt.
+    answer: Am
+    options: [Am, Um, Im, An]
+  - id: c3
+    text: ___ August ist es hier sehr heiß.
+    answer: Im
+    options: [Im, Am, Um, In]
+  - id: c4
+    text: ___ Abend sehe ich oft fern.
+    answer: Am
+    options: [Am, Im, Um, In der]
+  - id: c5
+    text: Ich wache oft ___ Nacht auf.
+    answer: in der
+    options: [in der, am, im, an der]
+  - id: c6
+    text: Es ist 7:30. Es ist ___.
+    answer: halb acht
+    options: [halb acht, halb sieben, Viertel nach sieben, Viertel vor acht]
+  - id: c7
+    text: Es ist 9:15. Es ist ___.
+    answer: Viertel nach neun
+    options: [Viertel nach neun, Viertel vor neun, Viertel nach zehn, halb zehn]
+  - id: c8
+    text: Es ist 10:45. Es ist ___.
+    answer: Viertel vor elf
+    options: [Viertel vor elf, Viertel nach elf, Viertel vor zehn, halb elf]
+  - id: c9
+    text: Es ist 20:10. Es ist ___.
+    answer: zehn nach acht
+    options: [zehn nach acht, zehn vor acht, zehn nach neun, zehn vor neun]
+  - id: c10
+    text: Heute ist der ___ Mai.
+    answer: dritte
+    options: [dritte, dritten, dreite, dreiten]
+  - id: c11
+    text: Ich habe am ___ Juni Geburtstag.
+    answer: ersten
+    options: [ersten, erste, einten, einte]
+  - id: c12
+    text: Wir fliegen am ___ August nach Spanien.
+    answer: zwanzigsten
+    options: [zwanzigsten, zwanzigste, zwanzigten, zwanzigte]
+  - id: c13
+    text: Meine Eltern kommen am ___ März zu Besuch.
+    answer: achten
+    options: [achten, achtten, achte, achtte]
+  - id: c14
+    text: Wann ist das Fest? – ___ 12. Juni.
+    answer: Am
+    options: [Am, Im, Um, In]
+  - id: c15
+    text: Vor ___ Frühstück gehe ich joggen.
+    answer: dem
+    options: [dem, das, den, der]
+  - id: c16
+    text: Nach ___ Schule spielen die Kinder im Park.
+    answer: der
+    options: [der, die, dem, den]
+  - id: c17
+    text: Ich war vor zwei ___ in Italien.
+    answer: Jahren
+    options: [Jahren, Jahre, Jahr, Jahres]
+  - id: c18
+    text: Lena hat ___ einer Stunde angerufen, aber ich war nicht zu Hause.
+    answer: vor
+    options: [vor, seit, in, um]
+  - id: c19
+    text: Das Geschäft ist von Montag ___ Samstag geöffnet.
+    answer: bis
+    options: [bis, zu, nach, an]
+  - id: c20
+    text: Der Bus kommt ___ Viertel nach sechs.
+    answer: um
+    options: [um, am, im, an]
+  - id: c21
+    text: Wir gehen ___ Wochenende wandern.
+    answer: am
+    options: [am, im, um, in]
+  - id: c22
+    text: ___ Frühling blühen die Blumen.
+    answer: Im
+    options: [Im, Am, Um, In]
+  - id: c23
+    text: Die Praxis ist nur ___ Vormittag geöffnet.
+    answer: am
+    options: [am, im, um, in der]
+  - id: c24
+    text: Der Deutschkurs endet um ___.
+    answer: eins
+    options: [eins, ein, einen, einem]
+  - id: c25
+    text: Es ist 7:50, also zehn ___ acht.
+    answer: vor
+    options: [vor, nach, um, bis]
+  - id: c26
+    text: Es ist 13:30. Es ist ___.
+    answer: halb zwei
+    options: [halb zwei, halb eins, halb vierzehn, halb dreizehn]
+  - id: c27
+    text: Der Wievielte ist heute? – Heute ist ___ zweite Oktober.
+    answer: der
+    options: [der, am, den, dem]
+
+austrianNotes:
+  - id: at1
+    de: 'Der Kurs beginnt um **viertel neun**.'
+  - id: at2
+    de: 'Ich trinke **in der Früh** immer einen Kaffee.'

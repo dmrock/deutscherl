@@ -1,0 +1,92 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: When does the course start? – On Monday at nine o'clock.
+  e2: We're going to Carinthia in the summer.
+  e3: What time is it? – It's half past seven.
+  e4: The train to Salzburg leaves at 18:42 (6:42 pm).
+  e5: I get up at a quarter past six every day.
+  e6: We're meeting at a quarter to eight at the station.
+  e7: It's already ten past nine!
+  e8: The supermarket closes at half past six.
+  e9: We have lunch at one.
+  e10: On Friday we're going to the cinema.
+  e11: At the weekend I sleep in.
+  e12: In the morning I only drink tea.
+  e13: I study German in the evening.
+  e14: In the morning I'm at the office, in the afternoon at home.
+  e15: My brother often works at night.
+  e16: My mother's birthday is in May.
+  e17: In winter we often go skiing.
+  e18: What's the date today? – Today is the third of May.
+  e19: When is your birthday? – On the twentieth of July.
+  e20: The holidays start on the 1st of July.
+  e21: We're getting married on the 8th of August.
+  e22: I work from Monday to Friday.
+  e23: The library is open from nine am to six pm.
+  e24: The museum is closed from the 1st to the 15th of August.
+  e25: Please wash your hands before you eat.
+  e26: After work I go shopping.
+  e27: Anna called an hour ago.
+  e28: Two years ago I was in Vienna for the first time.
+
+choice:
+  c1:
+    why: 'For a clock time, use *um*: *um acht Uhr*. *am* is for days, *im* for months and seasons.'
+  c2:
+    why: 'Days of the week take *am*: *am Dienstag*. *an* alone is not enough; the short form *am* (*an dem*) is the one you need.'
+  c3:
+    why: 'Months take *im*: *im August*. German needs the article here, so *in August* is wrong.'
+  c4:
+    why: 'Parts of the day take *am*: *am Abend*. *der Abend* is masculine, so *in der Abend* is wrong too.'
+  c5:
+    why: 'The night is the exception among the parts of the day: *in der Nacht*, not *am* or *im*.'
+  c6:
+    why: '*halb* looks ahead to the next hour: 7:30 is *halb acht*, half an hour before eight. *halb sieben* would be 6:30.'
+  c7:
+    why: '9:15 is a quarter past nine: *Viertel nach neun*. *Viertel vor neun* would be 8:45.'
+  c8:
+    why: '10:45 is a quarter to eleven: *Viertel vor elf*. *halb elf* would be 10:30.'
+  c9:
+    why: 'Everyday time uses 12 hours, so 20:10 is ten past eight: *zehn nach acht*. *vor* would mean "to".'
+  c10:
+    why: '3 is irregular: *dritte*, not *dreite*. After *der*, the ordinal ends in -e: *der dritte Mai*.'
+  c11:
+    why: '1 is irregular: *erste*. After *am*, the ordinal ends in -en: *am ersten Juni*.'
+  c12:
+    why: 'From 20 on, the ordinal adds -ste: *zwanzigste*. After *am*, it ends in -en: *am zwanzigsten August*.'
+  c13:
+    why: '8 is irregular: *acht* only adds -e, not -te. After *am*, the ordinal ends in -en: *am achten März*.'
+  c14:
+    why: 'The answer to *Wann?* with a date takes *am*: *am 12. Juni*, read *am zwölften Juni*.'
+  c15:
+    why: 'After *vor* comes the dative. *das Frühstück* is neuter, so it is *vor dem Frühstück*.'
+  c16:
+    why: 'After *nach* comes the dative. *die Schule* is feminine, so it is *nach der Schule*. *die* would be the accusative.'
+  c17:
+    why: '*vor* + a length of time means "ago" and takes the dative. In the dative plural, the noun gets an extra -n: *vor zwei Jahren*.'
+  c18:
+    why: 'She called an hour ago, so you need *vor*. *seit* is for something that is still going on, *in* is for the future, and *um* is for clock times.'
+  c19:
+    why: '"From … to" is *von … bis*: *von Montag bis Samstag*.'
+  c20:
+    why: 'For a clock time, use *um*, also with *Viertel* and *halb*: *um Viertel nach sechs*.'
+  c21:
+    why: '*das Wochenende* takes *am*, like the days of the week: *am Wochenende*.'
+  c22:
+    why: 'Seasons take *im*: *im Frühling*. German needs the article here, so *in Frühling* is wrong.'
+  c23:
+    why: 'Parts of the day take *am*: *am Vormittag*. *der Vormittag* is masculine, so *in der Vormittag* is wrong too.'
+  c24:
+    why: 'Without *Uhr*, one o''clock is *eins*: *um eins*. With *Uhr*, it is *um ein Uhr*.'
+  c25:
+    why: '7:50 is ten minutes before eight, so it is *zehn vor acht*. *zehn nach acht* would be 8:10.'
+  c26:
+    why: 'Everyday time uses 12 hours, and *halb* looks ahead to the next hour: 13:30 is *halb zwei*. Do not combine *halb* with 13 or 14.'
+  c27:
+    why: 'To say what the date is, use *der* and an ordinal ending in -e: *der zweite Oktober*. *am* is for when something happens.'
+
+austrianNotes:
+  at1: The course starts at a quarter past eight.
+  at2: I always drink a coffee in the morning.
