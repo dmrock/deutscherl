@@ -1,0 +1,30 @@
+level: a1
+category: nouns
+order: 4
+sources:
+  - title: 'ÖIF: A1 Einstufungsmatrix modular (Fragewort welch- und Demonstrativartikel dies-)'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A1_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'telc: Einfach gut A1, Grammatik (welcher und dieser im Nominativ und Akkusativ, mit und ohne Nomen)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a1/documents/pdf/Grammatik_Grammatik_A1.pdf
+  - title: 'Goethe-Institut: Grammatik, Artikel (dieser, welcher, jener, jeder werden wie der bestimmte Artikel dekliniert)'
+    url: https://www.goethe.de/ins/de/de/m/prf/grm.html
+  - title: 'Grimm Grammar (University of Texas at Austin): der-words (endings like der, die, das; dieser → diesen, diese, dieses, diese)'
+    url: https://www.coerll.utexas.edu/gg/gr/det_02.html
+  - title: 'Duden: dieser (Demonstrativpronomen, mit Nomen und selbstständig; weist auf etwas in der Nähe hin: dieser Platz [hier])'
+    url: https://www.duden.de/rechtschreibung/dieser
+  - title: 'DWDS: dieser (adjektivisch und substantivisch; welches Kleid gefällt dir? Dieses da)'
+    url: https://www.dwds.de/wb/dieser
+  - title: 'Duden: welcher (Interrogativpronomen, fragt nach einem Einzelnen aus einer Gruppe: welcher Mantel gehört dir?)'
+    url: https://www.duden.de/rechtschreibung/welcher_Interrogativpronomen
+  - title: 'DWDS: welcher (adjektivisch und substantivisch; aus einer bekannten Menge: Welchen denn?)'
+    url: https://www.dwds.de/wb/welcher
+  - title: 'Duden: was (Interrogativpronomen, fragt nach etwas; steht ohne Nomen)'
+    url: https://www.duden.de/rechtschreibung/was_Interrogativpronomen
+  - title: 'DWDS: was (in Fragesätzen ohne Nomen; mit Nomen nur als was für [ein])'
+    url: https://www.dwds.de/wb/was
+  - title: 'Wiktionary: dieser (Deklination: dieser, diesen, diese, dieses)'
+    url: https://de.wiktionary.org/wiki/dieser
+  - title: 'Duden: Joghurt (der oder, besonders österreichisch und schweizerisch, das)'
+    url: https://www.duden.de/rechtschreibung/Joghurt
+  - title: 'DWDS: Joghurt (Maskulinum besonders D; Neutrum besonders A, CH)'
+    url: https://www.dwds.de/wb/Joghurt

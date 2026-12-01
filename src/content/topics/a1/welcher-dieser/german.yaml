@@ -1,0 +1,175 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the forms of welch- and dies- that the page highlights.
+
+examples:
+  # Which one? This one.
+  - id: e1
+    de: '**Welcher** Bus fährt zum Bahnhof?'
+  - id: e2
+    de: '**Dieser** Bus hier fährt zum Bahnhof.'
+  # Endings: nominative | accusative, masculine twice, then feminine, neuter, plural
+  - id: e3
+    de: '**Dieser** Tisch ist noch frei.'
+  - id: e4
+    de: 'Wir nehmen **diesen** Tisch.'
+  - id: e5
+    de: '**Welcher** Zug fährt nach Graz?'
+  - id: e6
+    de: '**Welchen** Film möchtest du sehen?'
+  - id: e7
+    de: '**Welche** Jacke gehört dir?'
+  - id: e8
+    de: 'Ich kaufe **diese** Jacke.'
+  - id: e9
+    de: '**Dieses** Zimmer ist sehr hell.'
+  - id: e10
+    de: '**Welches** Zimmer nehmt ihr?'
+  - id: e11
+    de: '**Diese** Schuhe sind zu klein.'
+  - id: e12
+    de: '**Welche** Schuhe nimmst du?'
+  # Without a noun
+  - id: e13
+    de: 'Welcher Schlüssel ist für die Haustür? – **Dieser** hier.'
+  - id: e14
+    de: 'Kannst du mir bitte den Kuli geben? – **Welchen**?'
+  - id: e15
+    de: 'Welche Tasche nimmst du? – **Diese** da.'
+  - id: e16
+    de: 'Welches Brot möchten Sie? – **Dieses** hier, bitte.'
+  # welch- or was
+  - id: e17
+    de: '**Was** möchtest du trinken?'
+  - id: e18
+    de: '**Welchen** Tee möchtest du? Wir haben Pfefferminztee und Kamillentee.'
+  - id: e19
+    de: '**Welche** Farbe hat dein Fahrrad?'
+  - id: e20
+    de: '**Welche** Sprachen sprichst du?'
+
+choice:
+  # Nominative
+  - id: c1
+    text: ___ Kuchen ist mit Schokolade?
+    answer: Welcher
+    options: [Welcher, Welchen, Welches, Welche]
+  - id: c2
+    text: ___ Straße ist das?
+    answer: Welche
+    options: [Welche, Welcher, Welches, Welchen]
+  - id: c3
+    text: ___ Fahrrad ist deins?
+    answer: Welches
+    options: [Welches, Welcher, Welchen, Welche]
+  - id: c4
+    text: ___ Pullover ist sehr warm.
+    answer: Dieser
+    options: [Dieser, Diesen, Dieses, Diese]
+  - id: c5
+    text: ___ Wohnung ist leider zu teuer.
+    answer: Diese
+    options: [Diese, Dieser, Dieses, Diesen]
+  - id: c6
+    text: ___ Hotel liegt direkt am See.
+    answer: Dieses
+    options: [Dieses, Dieser, Diesen, Diese]
+  - id: c7
+    text: ___ Stühle sind sehr bequem.
+    answer: Diese
+    options: [Diese, Dieser, Dieses, Diesen]
+  - id: c8
+    text: ___ Busse fahren zum Flughafen?
+    answer: Welche
+    options: [Welche, Welcher, Welches, Welchen]
+  # Accusative
+  - id: c9
+    text: Ich nehme ___ Mantel.
+    answer: diesen
+    options: [diesen, dieser, dieses, diese]
+  - id: c10
+    text: ___ Saft kaufen wir?
+    answer: Welchen
+    options: [Welchen, Welcher, Welches, Welche]
+  - id: c11
+    text: Kennst du ___ Mann dort?
+    answer: diesen
+    options: [diesen, dieser, dieses, diese]
+  - id: c12
+    text: ___ Zug nehmt ihr morgen?
+    answer: Welchen
+    options: [Welchen, Welcher, Welches, Welche]
+  - id: c13
+    text: Ich kaufe ___ Lampe.
+    answer: diese
+    options: [diese, diesen, dieser, dieses]
+  - id: c14
+    text: ___ Buch liest du gerade?
+    answer: Welches
+    options: [Welches, Welchen, Welcher, Welche]
+  - id: c15
+    text: Wir kaufen ___ Auto.
+    answer: dieses
+    options: [dieses, diesen, dieser, diese]
+  - id: c16
+    text: ___ Äpfel nimmst du?
+    answer: Welche
+    options: [Welche, Welchen, Welcher, Welches]
+  - id: c17
+    text: Nimm doch ___ Stuhl hier!
+    answer: diesen
+    options: [diesen, dieser, dieses, diese]
+  - id: c18
+    text: ___ Jacke nimmst du mit?
+    answer: Welche
+    options: [Welche, Welchen, Welcher, Welches]
+  # Subject or object
+  - id: c19
+    text: Hält ___ Zug in Linz?
+    answer: dieser
+    options: [dieser, diesen, dieses, diese]
+  - id: c20
+    text: Wohin fährt ___ Bus?
+    answer: dieser
+    options: [dieser, diesen, dieses, diese]
+  - id: c21
+    text: ___ Bus nimmst du?
+    answer: Welchen
+    options: [Welchen, Welcher, Welches, Welche]
+  - id: c22
+    text: ___ Rock gefällt dir?
+    answer: Welcher
+    options: [Welcher, Welchen, Welches, Welche]
+  - id: c23
+    text: Wie findest du ___ Rock?
+    answer: diesen
+    options: [diesen, dieser, dieses, diese]
+  # Without a noun
+  - id: c24
+    text: Welcher Platz ist noch frei? – ___ hier ist frei.
+    answer: Dieser
+    options: [Dieser, Diesen, Dieses, Diese]
+  - id: c25
+    text: Welchen Kuchen möchtest du? – ___ da. Der sieht gut aus.
+    answer: Diesen
+    options: [Diesen, Dieser, Dieses, Diese]
+  - id: c26
+    text: Welches Kleid ziehst du heute an? – ___ hier.
+    answer: Dieses
+    options: [Dieses, Dieser, Diesen, Diese]
+  - id: c27
+    text: Gibst du mir bitte den Löffel? – ___?
+    answer: Welchen
+    options: [Welchen, Welcher, Welches, Welche]
+  # welch- or was
+  - id: c28
+    text: ___ trinkst du? – Einen Tee, bitte.
+    answer: Was
+    options: [Was, Wen, Welchen, Welches]
+  - id: c29
+    text: ___ Farbe magst du?
+    answer: Welche
+    options: [Welche, Was, Welcher, Welches]
+
+austrianNotes:
+  - id: at1
+    de: '**Welches Joghurt** nimmst du?'
