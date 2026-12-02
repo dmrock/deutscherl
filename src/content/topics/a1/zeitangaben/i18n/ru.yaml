@@ -79,7 +79,7 @@ choice:
   c23:
     why: 'С частями суток используют *am*: *am Vormittag*. *der Vormittag* мужского рода, поэтому и *in der Vormittag* — ошибка.'
   c24:
-    why: 'Без *Uhr* час (1:00) — это *eins*: *um eins*. Со словом *Uhr* — *um ein Uhr*.'
+    why: 'Без *Uhr* час (1:00) — это *eins*: *um eins*. Со словом *Uhr* — *ein Uhr*, поэтому *eins Uhr* и *eine Uhr* — ошибка.'
   c25:
     why: '7:50 — это десять минут до восьми, поэтому *zehn vor acht*. *zehn nach acht* — это 8:10.'
   c26:

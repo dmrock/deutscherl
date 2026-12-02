@@ -162,9 +162,9 @@ choice:
     answer: am
     options: [am, im, um, in der]
   - id: c24
-    text: Der Deutschkurs endet um ___.
-    answer: eins
-    options: [eins, ein, einen, einem]
+    text: Der Deutschkurs endet ___.
+    answer: um eins
+    options: [um eins, um ein, um eins Uhr, um eine Uhr]
   - id: c25
     text: Es ist 7:50, also zehn ___ acht.
     answer: vor

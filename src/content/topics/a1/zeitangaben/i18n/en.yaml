@@ -79,7 +79,7 @@ choice:
   c23:
     why: 'Parts of the day take *am*: *am Vormittag*. *der Vormittag* is masculine, so *in der Vormittag* is wrong too.'
   c24:
-    why: 'Without *Uhr*, one o''clock is *eins*: *um eins*. With *Uhr*, it is *um ein Uhr*.'
+    why: 'Without *Uhr*, one o''clock is *eins*: *um eins*. With *Uhr*, it is *ein Uhr*, so *eins Uhr* and *eine Uhr* are wrong.'
   c25:
     why: '7:50 is ten minutes before eight, so it is *zehn vor acht*. *zehn nach acht* would be 8:10.'
   c26:

@@ -26,6 +26,18 @@ sources:
     url: https://www.dwds.de/wb/bis
   - title: 'DWDS: Abend (am Abend; heute Abend)'
     url: https://www.dwds.de/wb/Abend
+  - title: 'DWDS: Wochenende (am Wochenende fahren; am (kommenden) Wochenende)'
+    url: https://www.dwds.de/wb/Wochenende
+  - title: 'Duden: Wochenende (am Wochenende gehen wir schwimmen)'
+    url: https://www.duden.de/rechtschreibung/Wochenende
+  - title: 'DWDS: Vormittag (am frühen, späten Vormittag; haben am Vormittag keine Zeit)'
+    url: https://www.dwds.de/wb/Vormittag
+  - title: 'Duden: Vormittag (am nächsten, späten Vormittag; eines Tages am Vormittag)'
+    url: https://www.duden.de/rechtschreibung/Vormittag
+  - title: 'DWDS: Nachmittag (am (späten) Nachmittag)'
+    url: https://www.dwds.de/wb/Nachmittag
+  - title: 'Duden: Nachmittag (er kommt [spät] am Nachmittag)'
+    url: https://www.duden.de/rechtschreibung/Nachmittag
   - title: 'Duden: Nacht (in der Nacht; heute Nacht)'
     url: https://www.duden.de/rechtschreibung/Nacht
   - title: 'DWDS: Nacht (in der Nacht)'
