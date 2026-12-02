@@ -2,7 +2,7 @@
 
 base:
   status: draft
-  contentHash: sha256:769dc0932b61a39d
+  contentHash: sha256:3fd9061665c0a20e
   verifiedBy: null
   verifiedAt: null
   history: []

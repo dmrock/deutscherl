@@ -4,12 +4,24 @@ order: 3
 sources:
   - title: 'ÖIF: A1-Einstufungsmatrix modular (Modul A1+: temporale und lokale Präpositionen mit Dativ; Themen: Uhrzeit, Tagesablauf, Zahlen)'
     url: https://www.integrationsfonds.at/fileadmin/user_upload/A1_OEIF-Einstufungsmatrix_modular.pdf
-  - title: 'telc: Einfach gut A1, Grammatik (Datum und Ordinalzahlen: Zahlen unter 20 + -te, ab 20 + -ste; der erste, der dritte, der siebte; Heute ist der fünfte März; Am fünfzehnten August)'
+  - title: 'telc: Einfach gut A1, Grammatik (Datum und Ordinalzahlen: Zahlen unter 20 + -te, ab 20 + -ste; der erste, der dritte, der siebte; Heute ist der fünfte März; Am fünfzehnten August; Dativ Plural mit -n: den Kindern, bei den Ärzten)'
     url: https://www.telc.net/ebook/demo/einfach-gut-digital/a1/documents/pdf/Grammatik_Grammatik_A1.pdf
   - title: 'Goethe-Institut: Goethe-Zertifikat A1: Start Deutsch 1, Prüfungsziele und Testbeschreibung (am Morgen/am Dienstag, im Sommer/im Februar, nach dem Essen, um halb sieben/um 18.30 Uhr, von Dienstag bis Donnerstag, vor dem Konzert; Uhrzeit offiziell und informell; Ordinalzahlen und Datum; Der Termin war vor einer Stunde)'
     url: https://www.goethe.de/pro/relaunch/prf/de/Pruefungsziele_Testbeschreibung_A1_SD1.pdf
   - title: 'Duden: DaF-Lerngrammatik, Zahlwörter (Ordnungszahlen erste, dritte, siebte, achte, zwanzigste; Der Wievielte ist heute?; am dreizehnten April; Uhrzeit formell (Bahnhofsdurchsage, Radio) und informell (Alltag, Freunde, Familie): halb vier, Viertel nach/vor, fünf nach neun; regional viertel zehn, drei viertel zehn)'
     url: https://cdn.duden.de/public_files/2019-08/Duden-DaF-Lerngrammatik.pdf
+  - title: 'Duke University, Ingeborg Walther: Expressing time, overview (am Montag; am Morgen, am Vormittag, am Nachmittag, am Abend; exception in der Nacht; im Mai, im September; im Herbst, im Winter; um 16 Uhr; vor einer Woche, vor zwei Jahren = ago)'
+    url: https://people.duke.edu/~waltheri/Grammar%20Overviews/time.html
+  - title: 'Grimm Grammar (University of Texas at Austin): dative plural -n, not after plurals in -n (den Eltern)'
+    url: https://www.coerll.utexas.edu/gg/pr/cas_07.html
+  - title: 'DWDS: Mai (im Mai)'
+    url: https://www.dwds.de/wb/Mai
+  - title: 'DWDS: Sommer (im Sommer fahren wir an die See)'
+    url: https://www.dwds.de/wb/Sommer
+  - title: 'Duden: Morgen (am frühen, späten Morgen; am Morgen früh)'
+    url: https://www.duden.de/rechtschreibung/Morgen_Tageszeit
+  - title: 'Duden: Abend (am Abend; am frühen, späten Abend)'
+    url: https://www.duden.de/rechtschreibung/Abend
   - title: 'Duden: Uhr (Wie viel Uhr ist es?; es ist 6:30 Uhr, gesprochen sechs Uhr dreißig; es ist ein Uhr, aber es ist eins)'
     url: https://www.duden.de/rechtschreibung/Uhr
   - title: 'DWDS: Uhr (wie viel Uhr ist es?; um sechs Uhr)'
@@ -50,6 +62,8 @@ sources:
     url: https://www.dwds.de/wb/dreiviertel
   - title: 'Duden: Früh (süddeutsch, österreichisch: in der Früh = am Morgen)'
     url: https://www.duden.de/rechtschreibung/Frueh
+  - title: 'Wiktionary: Früh (Beginn des Tages, Morgen; besonders in Österreich; In der Früh kommt Norbert nur schwer in Gang)'
+    url: https://de.wiktionary.org/wiki/Fr%C3%BCh
   - title: 'DWDS: Frühe (in der Frühe = am Morgen, süddeutsch, österreichisch)'
     url: https://www.dwds.de/wb/Fr%C3%BChe
   - title: 'Atlas zur deutschen Alltagssprache (Universitäten Salzburg und Liège): Uhrzeit 10.15 (viertel elf in Ostösterreich und Kärnten und in einem Band durch Deutschland; viertel nach zehn in Westösterreich; viertel über zehn in Österreich)'
