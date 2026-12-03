@@ -79,9 +79,9 @@ choice:
   c27:
     why: 'The short question means "which spoon should I give you?". *Löffel* is masculine and the object, so it is *welchen*.'
   c28:
-    why: 'There is no group to choose from, and the answer can be anything, so the question word is *was*. *welch-* asks for one of several things you know. *wen* asks only for people.'
+    why: 'The answer is something you do, not one thing from a group, so the question word is *was*. *welch-* always goes with a noun or stands for one, and no noun fits here. *wen* asks only for people.'
   c29:
-    why: 'A colour is one of several you know, and *Farbe* is a noun right after the question word, so it is *welch-*. *Farbe* is feminine: *welche Farbe*. *was* does not go right before a noun.'
+    why: 'The question asks which one from the group of colours, and *Farbe* is the noun that goes with the question word, so it is *welch-*. *Farbe* is feminine: *welche Farbe*. *was* does not go right before a noun.'
 
 austrianNotes:
   at1: Which yoghurt are you having?

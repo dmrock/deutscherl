@@ -162,9 +162,9 @@ choice:
     options: [Welchen, Welcher, Welches, Welche]
   # welch- or was
   - id: c28
-    text: ___ trinkst du? – Einen Tee, bitte.
+    text: ___ machst du heute Abend? – Ich gehe ins Kino.
     answer: Was
-    options: [Was, Wen, Welchen, Welches]
+    options: [Was, Wen, Welches, Welchen]
   - id: c29
     text: ___ Farbe magst du?
     answer: Welche
