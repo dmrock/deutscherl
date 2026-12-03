@@ -1,0 +1,87 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: Which bus goes to the station?
+  e2: This bus here goes to the station.
+  e3: This table is still free.
+  e4: We'll take this table.
+  e5: Which train goes to Graz?
+  e6: Which film would you like to see?
+  e7: Which jacket is yours?
+  e8: I'm buying this jacket.
+  e9: This room is very bright.
+  e10: Which room are you taking?
+  e11: These shoes are too small.
+  e12: Which shoes are you taking?
+  e13: Which key is for the front door? – This one here.
+  e14: Can you pass me the pen, please? – Which one?
+  e15: Which bag are you taking? – That one there.
+  e16: Which bread would you like? – This one here, please.
+  e17: What would you like to drink?
+  e18: Which tea would you like? We have peppermint and camomile.
+  e19: What colour is your bike?
+  e20: Which languages do you speak?
+
+choice:
+  c1:
+    why: '*Kuchen* is masculine (*der Kuchen*), and it is the subject of *ist*. *der* gives *welcher*.'
+  c2:
+    why: '*Straße* is feminine (*die Straße*). *die* gives the ending *-e*: *welche Straße*.'
+  c3:
+    why: '*Fahrrad* is neuter (*das Fahrrad*). *das* gives the ending *-es*: *welches Fahrrad*.'
+  c4:
+    why: '*Pullover* is masculine (*der Pullover*), and it is the subject of *ist*. *der* gives *dieser*. *diesen* is only for the masculine object.'
+  c5:
+    why: '*Wohnung* is feminine (*die Wohnung*), so the form is *diese Wohnung*.'
+  c6:
+    why: '*Hotel* is neuter (*das Hotel*). *das* gives the ending *-es*: *dieses Hotel*.'
+  c7:
+    why: '*sind* shows that *Stühle* is plural. The plural takes *-e*, like *die*: *diese Stühle*.'
+  c8:
+    why: '*fahren* shows that *Busse* is plural. The plural takes *-e*, like *die*: *welche Busse*.'
+  c9:
+    why: '*Mantel* (coat) is masculine, and it is what I take, so it is the direct object. *den* gives *diesen*.'
+  c10:
+    why: '*Saft* (juice) is masculine, and it is what *wir* buy, so it is the object, even though it comes first: *welchen Saft*.'
+  c11:
+    why: '*Mann* is masculine, and he is the person *du* knows, so he is the direct object: *diesen Mann*.'
+  c12:
+    why: 'The subject is *ihr*, so *Zug* is the object of *nehmen*. Masculine object: *welchen Zug*.'
+  c13:
+    why: '*Lampe* is feminine (*die Lampe*). Feminine forms do not change in the accusative, so it stays *diese Lampe*.'
+  c14:
+    why: '*Buch* is neuter (*das Buch*). Neuter forms do not change in the accusative, so it stays *welches Buch*. Only the masculine takes *-en*.'
+  c15:
+    why: '*Auto* is neuter (*das Auto*). Neuter forms do not change in the accusative: *dieses Auto*.'
+  c16:
+    why: '*Äpfel* is plural. The plural does not change in the accusative: *welche Äpfel*. *Apfel* is masculine, but that matters only in the singular.'
+  c17:
+    why: '*Stuhl* is masculine, and it is what you should take, so it is the object: *diesen Stuhl*.'
+  c18:
+    why: '*Jacke* is feminine (*die Jacke*). Feminine forms do not change in the accusative, so it stays *welche Jacke*.'
+  c19:
+    why: 'The train is the subject: it is the train that stops. The subject stays in the nominative, even after the verb: *dieser Zug*.'
+  c20:
+    why: 'The bus is the subject: it is the bus that goes. There is no other subject in the sentence, so it is *dieser Bus*, not *diesen*.'
+  c21:
+    why: 'The subject is *du*, so *Bus* is the object of *nehmen*. Masculine object: *welchen Bus*.'
+  c22:
+    why: 'With *gefallen*, the thing you like is the subject, and the person is *dir* (dative). So *Rock* is the subject: *welcher Rock*.'
+  c23:
+    why: 'The subject is *du*, and *Rock* (skirt) is what you think about, the object of *finden*. Masculine object: *diesen Rock*.'
+  c24:
+    why: 'The noun left out is *Platz* (masculine), and it is the subject of *ist*: *dieser Platz ist frei*. So the form is *dieser*.'
+  c25:
+    why: 'The noun left out is *Kuchen* (masculine), and it is the object of *möchten*, as in the question. So the answer is *diesen*. *der* in the next sentence is the subject of a new sentence.'
+  c26:
+    why: 'The noun left out is *Kleid* (neuter, *das Kleid*), and you put on one dress, so it is singular. Neuter does not change in the accusative: *dieses*.'
+  c27:
+    why: 'The short question means "which spoon should I give you?". *Löffel* is masculine and the object, so it is *welchen*.'
+  c28:
+    why: 'The answer is something you do, not one thing from a group, so the question word is *was*. *welch-* always goes with a noun or stands for one, and no noun fits here. *wen* asks only for people.'
+  c29:
+    why: 'The question asks which one from the group of colours, and *Farbe* is the noun that goes with the question word, so it is *welch-*. *Farbe* is feminine: *welche Farbe*. *was* does not go right before a noun.'
+
+austrianNotes:
+  at1: Which yoghurt are you having?
