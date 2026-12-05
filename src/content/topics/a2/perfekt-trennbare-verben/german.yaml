@@ -1,0 +1,189 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the form of haben or sein and the past participle.
+
+examples:
+  # One word again
+  - id: e1
+    de: 'Ich **habe** heute schon **eingekauft**.'
+  - id: e2
+    de: 'Meine Mutter **hat** mich gestern **angerufen**.'
+  # Regular verbs: prefix + ge- + stem + -t
+  - id: e3
+    de: 'Wir **haben** am Samstag die Wohnung **aufgeräumt**.'
+  - id: e4
+    de: 'Wer **hat** die Kinder vom Kindergarten **abgeholt**?'
+  - id: e5
+    de: 'Um wie viel Uhr **hast** du mit der Arbeit **aufgehört**?'
+  - id: e6
+    de: 'Es war heiß, also **habe** ich das Fenster **aufgemacht**.'
+  # Irregular verbs: prefix + ge- + stem + -en
+  - id: e7
+    de: 'Mein Deutschkurs **hat** im September **angefangen**.'
+  - id: e8
+    de: 'Wir **haben** viele Freunde zu unserer Party **eingeladen**.'
+  - id: e9
+    de: '**Hast** du gestern Abend **ferngesehen**?'
+  - id: e10
+    de: 'Ich **habe** meinen Regenschirm nicht **mitgenommen**.'
+  # haben or sein
+  - id: e11
+    de: 'Das Baby **ist** sofort **eingeschlafen**.'
+  - id: e12
+    de: 'Wir **sind** am Westbahnhof **ausgestiegen**.'
+  # Stressed prefix or be- / ver-: one example per cell of the table
+  - id: e13
+    de: 'Am Sonntag **bin** ich erst um zehn **aufgestanden**.'
+  - id: e14
+    de: 'Entschuldigung, ich **habe** Ihren Namen nicht **verstanden**.'
+  - id: e15
+    de: 'Wann **seid** ihr in Graz **angekommen**?'
+  - id: e16
+    de: 'Mein Sohn **hat** in Mathe eine gute Note **bekommen**.'
+  # Mixed verbs
+  - id: e17
+    de: 'Der Kellner **hat** uns die Rechnung **gebracht**.'
+  - id: e18
+    de: 'Ich **habe** oft an dich **gedacht**.'
+  - id: e19
+    de: 'Wir **haben** uns schon als Kinder **gekannt**.'
+  - id: e20
+    de: '**Hast** du das **gewusst**?'
+  - id: e21
+    de: 'Lisa **hat** einen Kuchen **mitgebracht**.'
+
+choice:
+  # Regular separable verbs
+  - id: c1
+    text: Ich habe schon für das ganze Wochenende ___.
+    answer: eingekauft
+    options: [eingekauft, geeinkauft, eingekaufen, geeinkaufen]
+  - id: c2
+    text: Die Wohnung ist wieder sauber. Wir haben ___.
+    answer: aufgeräumt
+    options: [aufgeräumt, geaufräumt, aufgeräumen, geaufräumen]
+  - id: c3
+    text: Mein Vater hat mich vom Bahnhof ___.
+    answer: abgeholt
+    options: [abgeholt, geabholt, abgeholen, abholen]
+  - id: c4
+    text: Der Supermarkt hat schon ___.
+    answer: zugemacht
+    options: [zugemacht, gezumacht, zugemachen, zumachen]
+  # Irregular separable verbs
+  - id: c5
+    text: Hast du deine Oma schon ___?
+    answer: angerufen
+    options: [angerufen, geanrufen, angeruft, geanruft]
+  - id: c6
+    text: Das Konzert hat erst um neun Uhr ___.
+    answer: angefangen
+    options: [angefangen, geanfangen, angefangt, geanfangt]
+  - id: c7
+    text: Wir haben unsere Nachbarn zum Grillen ___.
+    answer: eingeladen
+    options: [eingeladen, geeinladen, eingelädt, einladen]
+  - id: c8
+    text: Ich habe gestern Abend zwei Stunden ___.
+    answer: ferngesehen
+    options: [ferngesehen, gefernsehen, ferngeseht, ferngesieht]
+  - id: c9
+    text: Warum bist du so früh ___?
+    answer: aufgestanden
+    options: [aufgestanden, geaufstanden, aufgesteht, geaufsteht]
+  # haben or sein with a separable verb
+  - id: c10
+    text: Unser Zug ___ pünktlich angekommen.
+    answer: ist
+    options: [ist, hat, sind, haben]
+  - id: c11
+    text: Ihr ___ an der falschen Haltestelle ausgestiegen.
+    answer: seid
+    options: [seid, habt, sind, haben]
+  # be- and ver-: no ge-
+  - id: c12
+    text: Wir haben unser altes Auto ___.
+    answer: verkauft
+    options: [verkauft, vergekauft, geverkauft, verkaufen]
+  - id: c13
+    text: Hast du alles ___?
+    answer: verstanden
+    options: [verstanden, vergestanden, geverstanden, verstehen]
+  - id: c14
+    text: Wir haben noch keine Antwort ___.
+    answer: bekommen
+    options: [bekommen, begekommen, gebekommen, bekommt]
+  - id: c15
+    text: Gestern habe ich meinen Freund im Krankenhaus ___.
+    answer: besucht
+    options: [besucht, begesucht, gebesucht, besuchen]
+  # Mixed verbs
+  - id: c16
+    text: Der Postbote hat ein Paket für dich ___.
+    answer: gebracht
+    options: [gebracht, gebringt, gebrungen, gebringen]
+  - id: c17
+    text: Daran habe ich nicht ___.
+    answer: gedacht
+    options: [gedacht, gedenkt, gedunken, gedachen]
+  - id: c18
+    text: Ich habe niemanden auf der Party ___.
+    answer: gekannt
+    options: [gekannt, gekennt, gekannen, gekennen]
+  - id: c19
+    text: Woher hast du das ___?
+    answer: gewusst
+    options: [gewusst, gewisst, geweißt, gewussen]
+  - id: c20
+    text: Ich habe dir etwas aus Italien ___.
+    answer: mitgebracht
+    options: [mitgebracht, gemitbracht, mitgebringt, mitgebrungen]
+
+wordOrder:
+  - id: w1
+    parts: [ich, habe, dich, gestern, angerufen]
+    fixed: true
+    punctuation: '.'
+  - id: w2
+    parts: [am Freitag, haben, wir, für die Party, eingekauft]
+    fixed: true
+    punctuation: '.'
+  - id: w3
+    parts: [wann, bist, du, gestern Abend, eingeschlafen]
+    fixed: true
+    punctuation: '?'
+  - id: w4
+    parts: [hast, du, das Fenster, zugemacht]
+    fixed: true
+    punctuation: '?'
+  - id: w5
+    parts: [der Film, hat, schon, angefangen]
+    fixed: true
+    punctuation: '.'
+  - id: w6
+    parts: [heute, hat, meine Tochter, ihr Zimmer, aufgeräumt]
+    fixed: true
+    punctuation: '.'
+  - id: w7
+    parts: [mein Bruder, hat, mich, nicht, abgeholt]
+    fixed: true
+    punctuation: '.'
+  - id: w8
+    parts: [was, hast, du, mitgebracht]
+    fixed: true
+    punctuation: '?'
+  - id: w9
+    parts: [meine Eltern, sind, gut, angekommen]
+    fixed: true
+    punctuation: '.'
+  - id: w10
+    parts: [das, habe, ich, nicht, gewusst]
+    fixed: true
+    punctuation: '.'
+  - id: w11
+    parts: [die Kinder, haben, den ganzen Abend, ferngesehen]
+    fixed: true
+    punctuation: '.'
+  - id: w12
+    parts: [um sieben Uhr, sind, wir, in den Bus, eingestiegen]
+    fixed: true
+    punctuation: '.'

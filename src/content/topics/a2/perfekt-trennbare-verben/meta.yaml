@@ -1,0 +1,165 @@
+level: a2
+category: verbs
+order: 3
+buildsOn: [a1/vergangenheit, a1/trennbare-verben]
+sources:
+  - title: 'telc Einfach gut A2, Grammatik: Perfekt der trennbaren Verben (anfangen → angefangen, abschließen → abgeschlossen, anbieten → angeboten); Perfekt ohne ge- bei untrennbarem Präfix'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a2/documents/pdf/Grammatik_Grammatik_A2.pdf
+  - title: 'DVV A2-Deutschkurs, Themen und Grammatik, Lektion 5: Perfekt Mischverben, Perfekt trennbare Verben, Perfekt untrennbare Präfixverben'
+    url: https://deutsch.vhs-lernportal.de/wws/bin/4007530-4015506-2-dvv_grammatiklisten_a2.pdf
+  - title: 'Goethe-Zertifikat A2, Prüfungsziele und Testbeschreibung, Inventar Grammatik: Perfekt aller Verben der Wortliste (nur A2)'
+    url: https://www.goethe.de/pro/relaunch/prf/de/Pruefungsziele_Testbeschreibung_A2_SD2.pdf
+  - title: 'ÖIF-Einstufungsmatrix A2 modular: Verben im Perfekt gesamt'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A2_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'Grimm Grammar (University of Texas at Austin): Das Perfekt, trennbare Verben (ge- between the separable prefix and the stem; the participle follows the simple verb: regular -t, irregular -en)'
+    url: https://coerll.utexas.edu/gg/gr/vcp_07.html
+  - title: 'Grimm Grammar (University of Texas at Austin): Das Perfekt, gemischte Verben (ge- and -t like regular verbs, stem vowel and possibly consonant change like irregular verbs: gebracht, gedacht, gekannt, gewusst; mitgebracht)'
+    url: https://coerll.utexas.edu/gg/gr/vcp_05.html
+  - title: 'GfdS, Der Sprachdienst: Trennbare und nicht trennbare Verben (separable particles stressed; be-, ver- unstressed, no ge- in the participle)'
+    url: https://gfds.de/trennbare-und-nicht-trennbare-verben/
+  - title: 'Duden Sprachratgeber: Perfektbildung mit „haben“ oder „sein“ (sein for intransitive verbs of a change of state and for movement with a direction)'
+    url: https://www.duden.de/sprachwissen/sprachratgeber/Perfektbildung-mit-haben-oder-sein
+  - title: 'Duden: ankommen (stress on an-)'
+    url: https://www.duden.de/rechtschreibung/ankommen
+  - title: 'DWDS: fangen (hat gefangen)'
+    url: https://www.dwds.de/wb/fangen
+  - title: 'Wiktionary: fangen (Partizip II gefangen)'
+    url: https://de.wiktionary.org/wiki/fangen
+  - title: 'DWDS: laden (lädt, hat geladen)'
+    url: https://www.dwds.de/wb/laden
+  - title: 'Wiktionary: laden (Partizip II geladen)'
+    url: https://de.wiktionary.org/wiki/laden
+  - title: 'DWDS: sehen (sieht, hat gesehen)'
+    url: https://www.dwds.de/wb/sehen
+  - title: 'Wiktionary: sehen (Partizip II gesehen)'
+    url: https://de.wiktionary.org/wiki/sehen
+  - title: 'DWDS: machen (hat gemacht)'
+    url: https://www.dwds.de/wb/machen
+  - title: 'Wiktionary: machen (Partizip II gemacht)'
+    url: https://de.wiktionary.org/wiki/machen
+  - title: 'DWDS: räumen (hat geräumt)'
+    url: https://www.dwds.de/wb/r%C3%A4umen
+  - title: 'Wiktionary: räumen (Partizip II geräumt)'
+    url: https://de.wiktionary.org/wiki/r%C3%A4umen
+  - title: 'DWDS: holen (hat geholt)'
+    url: https://www.dwds.de/wb/holen
+  - title: 'Wiktionary: holen (Partizip II geholt)'
+    url: https://de.wiktionary.org/wiki/holen
+  - title: 'DWDS: einkaufen (hat eingekauft)'
+    url: https://www.dwds.de/wb/einkaufen
+  - title: 'Wiktionary: einkaufen (Partizip II eingekauft, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/einkaufen
+  - title: 'DWDS: kaufen (hat gekauft)'
+    url: https://www.dwds.de/wb/kaufen
+  - title: 'Wiktionary: kaufen (Partizip II gekauft)'
+    url: https://de.wiktionary.org/wiki/kaufen
+  - title: 'DWDS: anrufen (hat angerufen)'
+    url: https://www.dwds.de/wb/anrufen
+  - title: 'Wiktionary: anrufen (Partizip II angerufen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/anrufen
+  - title: 'DWDS: rufen (hat gerufen)'
+    url: https://www.dwds.de/wb/rufen
+  - title: 'Wiktionary: rufen (Partizip II gerufen)'
+    url: https://de.wiktionary.org/wiki/rufen
+  - title: 'DWDS: aufräumen (hat aufgeräumt)'
+    url: https://www.dwds.de/wb/aufr%C3%A4umen
+  - title: 'Wiktionary: aufräumen (Partizip II aufgeräumt, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/aufr%C3%A4umen
+  - title: 'DWDS: abholen (hat abgeholt)'
+    url: https://www.dwds.de/wb/abholen
+  - title: 'Wiktionary: abholen (Partizip II abgeholt, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/abholen
+  - title: 'DWDS: aufhören (hat aufgehört)'
+    url: https://www.dwds.de/wb/aufh%C3%B6ren
+  - title: 'Wiktionary: aufhören (Partizip II aufgehört, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/aufh%C3%B6ren
+  - title: 'DWDS: aufmachen (hat aufgemacht)'
+    url: https://www.dwds.de/wb/aufmachen
+  - title: 'Wiktionary: aufmachen (Partizip II aufgemacht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/aufmachen
+  - title: 'DWDS: zumachen (hat zugemacht; also: a shop closes)'
+    url: https://www.dwds.de/wb/zumachen
+  - title: 'Wiktionary: zumachen (Partizip II zugemacht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/zumachen
+  - title: 'Duden: zumachen (hat zugemacht; wann machen die Geschäfte zu?)'
+    url: https://www.duden.de/rechtschreibung/zumachen
+  - title: 'DWDS: anfangen (hat angefangen)'
+    url: https://www.dwds.de/wb/anfangen
+  - title: 'Wiktionary: anfangen (Partizip II angefangen; Hilfsverb haben, sein only in northwest German everyday speech)'
+    url: https://de.wiktionary.org/wiki/anfangen
+  - title: 'DWDS: einladen (lädt ein, hat eingeladen)'
+    url: https://www.dwds.de/wb/einladen
+  - title: 'Wiktionary: einladen (Partizip II eingeladen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/einladen
+  - title: 'DWDS: fernsehen (hat ferngesehen)'
+    url: https://www.dwds.de/wb/fernsehen
+  - title: 'Wiktionary: fernsehen (Partizip II ferngesehen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/fernsehen
+  - title: 'DWDS: mitnehmen (hat mitgenommen)'
+    url: https://www.dwds.de/wb/mitnehmen
+  - title: 'Wiktionary: mitnehmen (Partizip II mitgenommen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/mitnehmen
+  - title: 'DWDS: stehen (hat gestanden)'
+    url: https://www.dwds.de/wb/stehen
+  - title: 'Wiktionary: stehen (Partizip II gestanden)'
+    url: https://de.wiktionary.org/wiki/stehen
+  - title: 'DWDS: aufstehen (steht auf, ist aufgestanden)'
+    url: https://www.dwds.de/wb/aufstehen
+  - title: 'Wiktionary: aufstehen (Partizip II aufgestanden, Hilfsverb sein; haben only in other meanings)'
+    url: https://de.wiktionary.org/wiki/aufstehen
+  - title: 'DWDS: schlafen (hat geschlafen)'
+    url: https://www.dwds.de/wb/schlafen
+  - title: 'Wiktionary: schlafen (Partizip II geschlafen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/schlafen
+  - title: 'DWDS: einschlafen (ist eingeschlafen)'
+    url: https://www.dwds.de/wb/einschlafen
+  - title: 'Wiktionary: einschlafen (Partizip II eingeschlafen, Hilfsverb sein)'
+    url: https://de.wiktionary.org/wiki/einschlafen
+  - title: 'DWDS: aussteigen (ist ausgestiegen)'
+    url: https://www.dwds.de/wb/aussteigen
+  - title: 'Wiktionary: aussteigen (Partizip II ausgestiegen, Hilfsverb sein)'
+    url: https://de.wiktionary.org/wiki/aussteigen
+  - title: 'DWDS: einsteigen (ist eingestiegen)'
+    url: https://www.dwds.de/wb/einsteigen
+  - title: 'Wiktionary: einsteigen (Partizip II eingestiegen, Hilfsverb sein)'
+    url: https://de.wiktionary.org/wiki/einsteigen
+  - title: 'DWDS: ankommen (ist angekommen; stress on an-)'
+    url: https://www.dwds.de/wb/ankommen
+  - title: 'Wiktionary: ankommen (Partizip II angekommen, Hilfsverb sein)'
+    url: https://de.wiktionary.org/wiki/ankommen
+  - title: 'DWDS: verstehen (hat verstanden)'
+    url: https://www.dwds.de/wb/verstehen
+  - title: 'Wiktionary: verstehen (Partizip II verstanden, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/verstehen
+  - title: 'DWDS: bekommen (erhalten: hat bekommen; be- unstressed)'
+    url: https://www.dwds.de/wb/bekommen
+  - title: 'Wiktionary: bekommen (Partizip II bekommen, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/bekommen
+  - title: 'DWDS: verkaufen (hat verkauft; ver- unstressed)'
+    url: https://www.dwds.de/wb/verkaufen
+  - title: 'Wiktionary: verkaufen (Partizip II verkauft, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/verkaufen
+  - title: 'DWDS: besuchen (hat besucht)'
+    url: https://www.dwds.de/wb/besuchen
+  - title: 'Wiktionary: besuchen (Partizip II besucht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/besuchen
+  - title: 'DWDS: bringen (brachte, hat gebracht)'
+    url: https://www.dwds.de/wb/bringen
+  - title: 'Wiktionary: bringen (Partizip II gebracht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/bringen
+  - title: 'DWDS: denken (dachte, hat gedacht)'
+    url: https://www.dwds.de/wb/denken
+  - title: 'Wiktionary: denken (Partizip II gedacht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/denken
+  - title: 'DWDS: kennen (kannte, hat gekannt)'
+    url: https://www.dwds.de/wb/kennen
+  - title: 'Wiktionary: kennen (Partizip II gekannt, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/kennen
+  - title: 'DWDS: wissen (wusste, hat gewusst)'
+    url: https://www.dwds.de/wb/wissen
+  - title: 'Wiktionary: wissen (Partizip II gewusst, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/wissen
+  - title: 'DWDS: mitbringen (hat mitgebracht)'
+    url: https://www.dwds.de/wb/mitbringen
+  - title: 'Wiktionary: mitbringen (Partizip II mitgebracht, Hilfsverb haben)'
+    url: https://de.wiktionary.org/wiki/mitbringen

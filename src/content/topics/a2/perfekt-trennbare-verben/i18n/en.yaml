@@ -1,0 +1,105 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: I've already done the shopping today.
+  e2: My mother called me yesterday.
+  e3: On Saturday we tidied the flat.
+  e4: Who picked the children up from nursery school?
+  e5: What time did you finish work?
+  e6: It was hot, so I opened the window.
+  e7: My German class started in September.
+  e8: We invited a lot of friends to our party.
+  e9: Did you watch TV last night?
+  e10: I didn't take my umbrella.
+  e11: The baby fell asleep right away.
+  e12: We got off at the Westbahnhof.
+  e13: On Sunday I didn't get up until ten.
+  e14: Sorry, I didn't catch your name.
+  e15: When did you arrive in Graz?
+  e16: My son got a good mark in maths.
+  e17: The waiter brought us the bill.
+  e18: I often thought of you.
+  e19: We already knew each other as children.
+  e20: Did you know that?
+  e21: Lisa brought a cake.
+
+choice:
+  c1:
+    why: '*einkaufen* comes from *kaufen*, which is regular: *gekauft*. Put the prefix *ein* in front: *eingekauft*. *ge-* goes in the middle, not at the start.'
+  c2:
+    why: '*räumen* is regular, so the participle ends in *-t*: *geräumt*. With the prefix: *aufgeräumt*. *ge-* goes after *auf*, not before it.'
+  c3:
+    why: '*holen* is regular: *geholt*. With the prefix *ab* in front: *abgeholt*. *geabholt* puts *ge-* in the wrong place, and the infinitive *abholen* is not a participle.'
+  c4:
+    why: '*machen* is regular: *gemacht*. With the prefix *zu*: *zugemacht*. *ge-* goes between the prefix and the verb.'
+  c5:
+    why: '*rufen* is irregular: *gerufen*. So *anrufen* becomes *angerufen*, with *ge-* after *an* and the ending *-en*.'
+  c6:
+    why: '*fangen* is irregular: *gefangen*. So *anfangen* becomes *angefangen*. It ends in *-en*, and *ge-* goes after *an*.'
+  c7:
+    why: '*laden* is irregular: *geladen*. So *einladen* becomes *eingeladen*. *er lädt* has an *ä*, but the participle keeps the *a* of the infinitive.'
+  c8:
+    why: '*sehen* is irregular: *gesehen*. So *fernsehen* becomes *ferngesehen*. *er sieht* has *ie*, but the participle keeps the *e* of the infinitive.'
+  c9:
+    why: '*stehen* is irregular: *gestanden*. So *aufstehen* becomes *aufgestanden*, with the same stem *stand* and the ending *-en*.'
+  c10:
+    why: '*ankommen* means you reach a place, so the Perfekt uses *sein*. *Unser Zug* is *er*, so the form is *ist*.'
+  c11:
+    why: '*aussteigen* means you leave the train or bus, a movement to another place, so the Perfekt uses *sein*. With *ihr* the form is *seid*; *sind* goes with *wir* and *sie*.'
+  c12:
+    why: '*ver-* is not a separable prefix, so the participle has no *ge-*, neither in the middle nor at the start: *verkauft*.'
+  c13:
+    why: '*verstehen* has *ver-*, so there is no *ge-*. Compare *aufstehen*, *aufgestanden*: only a separable prefix takes *ge-* in the middle.'
+  c14:
+    why: '*bekommen* has *be-*, so there is no *ge-*. Its participle looks exactly like the infinitive: *bekommen*. Compare *ankommen*, *angekommen*.'
+  c15:
+    why: '*besuchen* has *be-*, so there is no *ge-*. It is regular, so it ends in *-t*: *besucht*.'
+  c16:
+    why: '*bringen* is a mixed verb: the vowel changes to *a*, and the ending is *-t*: *gebracht*.'
+  c17:
+    why: '*denken* is a mixed verb: the vowel changes to *a*, and the ending is *-t*: *gedacht*. It does not follow *trinken*, *getrunken*.'
+  c18:
+    why: '*kennen* is a mixed verb: the vowel changes to *a*, and the ending is *-t*: *gekannt*.'
+  c19:
+    why: '*wissen* is a mixed verb: the vowel changes to *u*, and the ending is *-t*: *gewusst*.'
+  c20:
+    why: '*bringen* gives *gebracht*. Put the prefix *mit* in front: *mitgebracht*. The prefix comes first, then *ge-*.'
+
+wordOrder:
+  w1:
+    translation: I called you yesterday.
+    why: '*habe* is in position 2, and the participle *angerufen* goes to the very end as one word. *dich* and *gestern* go in the middle.'
+  w2:
+    translation: On Friday we did the shopping for the party.
+    why: '*am Freitag* is in position 1, so *haben* comes next, then *wir*. *für die Party* goes in the middle, and *eingekauft* goes to the end.'
+  w3:
+    translation: When did you fall asleep last night?
+    why: 'After *wann*, the verb *bist* comes second, then *du*. *gestern Abend* goes in the middle, and the participle *eingeschlafen* goes to the end.'
+  w4:
+    translation: Did you close the window?
+    why: 'A yes/no question starts with *hast*, then *du*. The participle *zugemacht* goes to the end as one word.'
+  w5:
+    translation: The film has already started.
+    why: '*hat* is in position 2, and *angefangen* goes to the end. *schon* goes in the middle.'
+  w6:
+    translation: Today my daughter tidied her room.
+    why: '*heute* is in position 1, so *hat* comes second, then *meine Tochter*. The object *ihr Zimmer* goes in the middle, and *aufgeräumt* goes to the end.'
+  w7:
+    translation: My brother didn't pick me up.
+    why: '*hat* is in position 2 and *abgeholt* at the end. The pronoun *mich* comes early, and *nicht* comes right before the participle.'
+  w8:
+    translation: What did you bring?
+    why: 'After *was*, the verb *hast* comes second, then *du*. The participle *mitgebracht* goes to the end.'
+  w9:
+    translation: My parents arrived safely.
+    why: '*ankommen* uses *sein*, so *sind* is in position 2. The participle *angekommen* goes to the end.'
+  w10:
+    translation: I didn't know that.
+    why: '*das* is in position 1, so *habe* comes second, then *ich*. *nicht* comes before the participle *gewusst* at the end.'
+  w11:
+    translation: The children watched TV all evening.
+    why: '*haben* is in position 2. *den ganzen Abend* goes in the middle, and *ferngesehen* goes to the end as one word.'
+  w12:
+    translation: At seven o'clock we got on the bus.
+    why: 'The time is in position 1, so *sind* comes second, then *wir*. *in den Bus* goes in the middle, and *eingestiegen* goes to the end.'
