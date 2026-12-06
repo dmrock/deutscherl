@@ -10,7 +10,7 @@ examples:
     de: 'Als Kind **wollte** ich Pilot **werden**.'
   # konnte: one example per cell of the forms table
   - id: e3
-    de: 'Ich **konnte** am Abend lange nicht **einschlafen**.'
+    de: 'Ich **konnte** gestern Nacht lange nicht **einschlafen**.'
   - id: e4
     de: 'Im Urlaub **konnten** wir jeden Tag **schwimmen**.'
   - id: e5
