@@ -1,0 +1,188 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the modal verb in the Präteritum and the infinitive at the end.
+# In the last two examples it marks weil or dass and the two verbs at the end of the clause.
+
+examples:
+  # Modal verbs in the past
+  - id: e1
+    de: 'Gestern **musste** ich lange **arbeiten**.'
+  - id: e2
+    de: 'Als Kind **wollte** ich Pilot **werden**.'
+  # konnte: one example per cell of the forms table
+  - id: e3
+    de: 'Ich **konnte** gestern Nacht lange nicht **einschlafen**.'
+  - id: e4
+    de: 'Im Urlaub **konnten** wir jeden Tag **schwimmen**.'
+  - id: e5
+    de: '**Konntest** du gestern gut **schlafen**?'
+  - id: e6
+    de: '**Konntet** ihr den Weg leicht **finden**?'
+  - id: e7
+    de: 'Meine Oma **konnte** sehr gut **tanzen**.'
+  - id: e8
+    de: 'Am Wochenende **konnten** die Kinder nicht draußen **spielen**.'
+  # musste
+  - id: e9
+    de: 'Letzte Woche **musste** ich zum Zahnarzt **gehen**.'
+  - id: e10
+    de: 'Gestern war Feiertag. Ich **musste** nicht **arbeiten**.'
+  # durfte
+  - id: e11
+    de: 'Früher **durfte** man in Restaurants **rauchen**.'
+  - id: e12
+    de: 'Als Kind **durfte** ich nicht lange **fernsehen**.'
+  # wollte
+  - id: e13
+    de: 'Wir **wollten** am Sonntag **wandern**, aber es hat geregnet.'
+  - id: e14
+    de: '**Wolltest** du mich gestern **anrufen**?'
+  # sollte
+  - id: e15
+    de: 'Ich **sollte** um acht im Büro **sein**, aber der Bus hatte Verspätung.'
+  - id: e16
+    de: 'Meine Mutter hat angerufen. Ich **sollte** Brot **mitbringen**, aber ich habe es vergessen.'
+  # möchten in the past: wollte
+  - id: e17
+    de: 'Ich **wollte** eigentlich einen Kaffee, aber die Maschine war kaputt.'
+  - id: e18
+    de: 'Wir **wollten** im Sommer nach Kärnten **fahren**.'
+  # Questions
+  - id: e19
+    de: 'Was **wolltest** du mir gestern **sagen**?'
+  - id: e20
+    de: '**Durftest** du als Kind allein in die Stadt **fahren**?'
+  # weil and dass clauses
+  - id: e21
+    de: 'Ich war nicht im Kurs, **weil** ich **arbeiten musste**.'
+  - id: e22
+    de: 'Tut mir leid, **dass** ich gestern nicht **anrufen konnte**.'
+
+choice:
+  # Forms
+  - id: c1
+    text: Gestern ___ ich leider nicht zum Kurs kommen.
+    answer: konnte
+    options: [konnte, konntest, kann, kannst]
+  - id: c2
+    text: Mein Bruder ___ als Kind sehr gut zeichnen.
+    answer: konnte
+    options: [konnte, konnten, konntest, konntet]
+  - id: c3
+    text: Letztes Wochenende ___ die Kinder krank im Bett bleiben.
+    answer: mussten
+    options: [mussten, musstet, musste, müssen]
+  - id: c4
+    text: ___ du letzten Samstag arbeiten?
+    answer: Musstest
+    options: [Musstest, Musste, Musstet, Mussten]
+  - id: c5
+    text: Als Kind ___ ich keine Cola trinken. Das war bei uns zu Hause verboten.
+    answer: durfte
+    options: [durfte, durftest, darf, darfst]
+  - id: c6
+    text: ___ ihr gestern lange aufbleiben?
+    answer: Durftet
+    options: [Durftet, Durften, Durftest, Dürft]
+  - id: c7
+    text: Letzten Sommer ___ meine Eltern nach Italien fahren.
+    answer: wollten
+    options: [wollten, wolltet, wollte, wollen]
+  - id: c8
+    text: Was ___ du gestern von mir?
+    answer: wolltest
+    options: [wolltest, wollte, wolltet, willst]
+  - id: c9
+    text: Ihr ___ doch um acht hier sein. Warum seid ihr so spät gekommen?
+    answer: solltet
+    options: [solltet, sollten, solltest, sollte]
+  - id: c10
+    text: Paul ___ als Kind nie Süßigkeiten essen.
+    answer: durfte
+    options: [durfte, durftet, durften, durftest]
+  # No umlaut
+  - id: c11
+    text: Letztes Jahr ___ ich noch kein Deutsch sprechen.
+    answer: konnte
+    options: [konnte, könnte, konntest, könntest]
+  - id: c12
+    text: Letzten Winter ___ ich jeden Tag um sechs aufstehen.
+    answer: musste
+    options: [musste, müsste, musstest, müsstest]
+  # möchten in the past: wollte
+  - id: c13
+    text: Gestern ___ ich ins Kino gehen, aber ich hatte keine Zeit.
+    answer: wollte
+    options: [wollte, möchte, wolltest, möchtest]
+  - id: c14
+    text: Wir ___ letzte Woche einen Tisch reservieren, aber das Restaurant war voll.
+    answer: wollten
+    options: [wollten, möchten, wolltet, möchtet]
+  # Meaning
+  - id: c15
+    text: Das Museum war gratis. Wir ___ nichts bezahlen.
+    answer: mussten
+    options: [mussten, musstet, musste, durftet]
+  - id: c16
+    text: 'Das war mein eigener Wunsch: Ich ___ Ärztin werden.'
+    answer: wollte
+    options: [wollte, wolltest, sollte, solltest]
+  - id: c17
+    text: 'Mein Chef wollte das so: Ich ___ den Bericht bis Freitag schreiben.'
+    answer: sollte
+    options: [sollte, solltest, wollte, wolltest]
+  - id: c18
+    text: Früher ___ man im Zug rauchen.
+    answer: durfte
+    options: [durfte, durften, darf, dürfen]
+
+wordOrder:
+  - id: w1
+    parts: [gestern, musste, ich, lange, arbeiten]
+    fixed: true
+    punctuation: '.'
+  - id: w2
+    parts: [als Kind, wollte, ich, Pilotin, werden]
+    fixed: true
+    punctuation: '.'
+  - id: w3
+    parts: [konntest, du, gestern, gut, schlafen]
+    fixed: true
+    punctuation: '?'
+  - id: w4
+    parts: [was, wolltest, du, mir, sagen]
+    fixed: true
+    punctuation: '?'
+  - id: w5
+    parts: [letzte Woche, mussten, wir, eine neue Waschmaschine, kaufen]
+    fixed: true
+    punctuation: '.'
+  - id: w6
+    parts: [im Kurs, durften, wir, kein Englisch, sprechen]
+    fixed: true
+    punctuation: '.'
+  - id: w7
+    parts: [wann, solltest, du, beim Arzt, sein]
+    fixed: true
+    punctuation: '?'
+  - id: w8
+    parts: [ich, wollte, gestern, ins Kino, gehen]
+    fixed: true
+    punctuation: '.'
+  - id: w9
+    parts: [durftet, ihr, euren Hund, ins Hotel, mitnehmen]
+    fixed: true
+    punctuation: '?'
+  - id: w10
+    parts: [meine Schwester, konnte, mit vier Jahren, schon, lesen]
+    fixed: true
+    accept:
+      - [meine Schwester, konnte, schon, mit vier Jahren, lesen]
+    punctuation: '.'
+  - id: w11
+    parts: ['ich bin zu Hause geblieben,', weil, ich, für die Prüfung, lernen, musste]
+    fixed: true
+    punctuation: '.'
+  - id: w12
+    parts: ['es tut mir leid,', dass, ich, nicht, kommen, konnte]
+    fixed: true
+    punctuation: '.'

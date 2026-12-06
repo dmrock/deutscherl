@@ -1,0 +1,102 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: Yesterday I had to work late.
+  e2: As a child I wanted to be a pilot.
+  e3: Last night I couldn't get to sleep for a long time.
+  e4: On holiday we could swim every day.
+  e5: Did you sleep well last night?
+  e6: Did you find the way easily?
+  e7: My grandma was a really good dancer.
+  e8: At the weekend the children couldn't play outside.
+  e9: Last week I had to go to the dentist.
+  e10: Yesterday was a public holiday. I didn't have to work.
+  e11: In the past you were allowed to smoke in restaurants.
+  e12: As a child I wasn't allowed to watch TV for long.
+  e13: We wanted to go hiking on Sunday, but it rained.
+  e14: Did you want to call me yesterday?
+  e15: I was supposed to be at the office at eight, but the bus was late.
+  e16: My mother called. I was supposed to bring bread, but I forgot.
+  e17: I actually wanted a coffee, but the machine was broken.
+  e18: We wanted to go to Carinthia in the summer.
+  e19: What did you want to tell me yesterday?
+  e20: Were you allowed to go into town on your own as a child?
+  e21: I wasn't in class because I had to work.
+  e22: Sorry I couldn't call yesterday.
+
+choice:
+  c1:
+    why: '*gestern* puts the sentence in the past, so *können* becomes *konnte*. With *ich* there is no extra ending. *kann* and *kannst* are present forms.'
+  c2:
+    why: '*mein Bruder* is *er*, and *er* has the same form as *ich*: *er konnte*. *konnten* is the form for *wir* and *sie*, *konntest* for *du*, *konntet* for *ihr*.'
+  c3:
+    why: '*die Kinder* are several people (*sie*), so the past form ends in *-n*: *sie mussten*. *müssen* is the present form and does not fit *letztes Wochenende*.'
+  c4:
+    why: 'With *du*, the past form takes *-st*: *musstest*. A yes/no question starts with the modal verb.'
+  c5:
+    why: '*das war* shows that the sentence is about the past, so *dürfen* becomes *durfte*, with no umlaut. *darf* and *darfst* are present forms.'
+  c6:
+    why: 'With *ihr*, the past form takes *-t*: *durftet*. *dürft* is the present form and does not fit *gestern*.'
+  c7:
+    why: '*meine Eltern* are several people (*sie*), so the form is *wollten*. *wollen* is the present form and does not fit *letzten Sommer*.'
+  c8:
+    why: 'With *du*, the past of *wollen* is *wolltest*. *willst* is the present form and does not fit *gestern*.'
+  c9:
+    why: 'With *ihr*, the past form takes *-t*: *ihr solltet*. *sollten* is the form for *wir* and *sie*, *solltest* for *du*, *sollte* for *ich* and *er*.'
+  c10:
+    why: '*Paul* is *er*, and *er* has the same form as *ich*: *er durfte*. *durftet* is the form for *ihr*, *durften* for *wir* and *sie*, *durftest* for *du*.'
+  c11:
+    why: 'The past of *können* has no umlaut: *ich konnte*. *könnte* with *ö* means "could" or "might" for something possible, not "was able to". *konntest* is the form for *du*.'
+  c12:
+    why: 'The past of *müssen* has no umlaut: *ich musste*. *müsste* with *ü* is a different form and does not describe the past. *musstest* is the form for *du*.'
+  c13:
+    why: '*möchten* has no past form of its own. For a past wish, use *wollte*. With *ich* there is no extra ending; *wolltest* is the form for *du*.'
+  c14:
+    why: 'The sentence is about last week, so *möchten* does not fit. For a past wish, use *wollten*, the form for *wir*. *wolltet* is the form for *ihr*.'
+  c15:
+    why: 'The museum was free, so paying was not necessary: *wir mussten nichts bezahlen*. *musstet* is the form for *ihr*, *musste* for *ich* and *er*. *durftet* is a form for *ihr*, and *nicht dürfen* would mean paying was not allowed.'
+  c16:
+    why: 'It was your own wish, so you use *wollen*: *ich wollte*. *sollte* would mean someone else wanted it. *wolltest* and *solltest* are forms for *du*.'
+  c17:
+    why: 'Your boss wanted it, not you, so you use *sollen*: *ich sollte*. *wollte* would mean it was your own wish. *solltest* and *wolltest* are forms for *du*.'
+  c18:
+    why: '*man* takes the same form as *er*: *man durfte*. *früher* (in the past) needs the past form, so *darf* does not fit. *durften* and *dürfen* are forms for *wir* and *sie*.'
+
+wordOrder:
+  w1:
+    translation: Yesterday I had to work late.
+    why: '*gestern* is in position 1, so *musste* comes second, then *ich*. The infinitive *arbeiten* goes to the end.'
+  w2:
+    translation: As a child I wanted to be a pilot.
+    why: '*als Kind* is in position 1, so *wollte* comes second, then *ich*. The infinitive *werden* goes to the end.'
+  w3:
+    translation: Did you sleep well last night?
+    why: 'A yes/no question starts with the modal verb *konntest*, then *du*. The infinitive *schlafen* goes to the end.'
+  w4:
+    translation: What did you want to tell me?
+    why: 'The question word *was* comes first, then the modal verb *wolltest* and *du*. The infinitive *sagen* goes to the end.'
+  w5:
+    translation: Last week we had to buy a new washing machine.
+    why: '*letzte Woche* is in position 1, so *mussten* comes second, then *wir*. The infinitive *kaufen* goes to the end.'
+  w6:
+    translation: We weren't allowed to speak English in class.
+    why: '*im Kurs* is in position 1, so *durften* comes second, then *wir*. The infinitive *sprechen* goes to the end.'
+  w7:
+    translation: When were you supposed to be at the doctor's?
+    why: 'The question word *wann* comes first, then the modal verb *solltest* and *du*. The infinitive *sein* goes to the end.'
+  w8:
+    translation: I wanted to go to the cinema yesterday.
+    why: '*ich* is in position 1 and *wollte* second. *gestern* comes before the place, and the infinitive *gehen* goes to the end.'
+  w9:
+    translation: Were you allowed to take your dog to the hotel?
+    why: 'A yes/no question starts with the modal verb *durftet*, then *ihr*. The separable verb *mitnehmen* stays together at the end, as an infinitive.'
+  w10:
+    translation: My sister could already read at the age of four.
+    why: '*konnte* is in position 2 and the infinitive *lesen* at the end. *schon* can stand before or after *mit vier Jahren*.'
+  w11:
+    translation: I stayed at home because I had to study for the exam.
+    why: 'After *weil*, the modal verb goes to the very end: first the infinitive *lernen*, then *musste*.'
+  w12:
+    translation: I'm sorry I couldn't come.
+    why: 'After *dass*, the modal verb goes to the very end: first the infinitive *kommen*, then *konnte*. *nicht* comes before the infinitive.'
