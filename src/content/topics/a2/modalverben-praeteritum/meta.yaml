@@ -1,0 +1,49 @@
+level: a2
+category: verbs
+order: 4
+buildsOn: [a1/modalverben, a1/vergangenheit]
+sources:
+  - title: 'ÖIF: A2 Einstufungsmatrix modular (Modul A2++: Modalverben im Präteritum)'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A2_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'telc: Einfach gut A2, Grammatik (Modalverben können, dürfen, wollen, sollen im Präteritum: konnte, konntest, konnte, konnten, konntet, konnten)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a2/documents/pdf/Grammatik_Grammatik_A2.pdf
+  - title: 'Goethe-Institut: Goethe-Zertifikat A2, Prüfungsziele und Testbeschreibung, Inventar Grammatik (Präteritum der Modalverben, nur A2)'
+    url: https://www.goethe.de/pro/relaunch/prf/de/Pruefungsziele_Testbeschreibung_A2_SD2.pdf
+  - title: 'DVV: A2-Deutschkurs, Themen und Grammatik, Lektion 9 (Modalverben im Präteritum: wollen, können, müssen, sollen, dürfen; Nebensätze mit dass)'
+    url: https://deutsch.vhs-lernportal.de/wws/bin/4007530-4015506-2-dvv_grammatiklisten_a2.pdf
+  - title: 'Duden Sprachratgeber: Perfekt vs. Präteritum (gesprochene Sprache überwiegend Perfekt; bei mehrteiligem Prädikat mit Modalverb auch gesprochen Präteritum, das Perfekt wirkt umständlich)'
+    url: https://www.duden.de/sprachwissen/sprachratgeber/Perfekt-vs-Pr%C3%A4teritum
+  - title: 'André Meinunger: Sick of Sick? (2008), Auszug bei Klett (sein, haben und Modalverben auch in der gesprochenen Sprache sehr häufig im Präteritum: Ich musste noch etwas lesen; Satzklammer mit dem Infinitiv am Ende)'
+    url: https://www2.klett.de/sixcms/media.php/229/350470_0097_Meinunger_Sick.pdf
+  - title: 'grammis (IDS Mannheim): Präteritum versus Präsensperfekt (gesprochene Sprache eher Perfekt, geschriebene eher Präteritum)'
+    url: https://grammis.ids-mannheim.de/systematische-grammatik/1442
+  - title: 'University of Texas at Austin, Grimm Grammar: Modalverben, Präteritum (konnte, musste, durfte, wollte, sollte in allen Personen; modal verbs rarely in the Perfekt, even in speech; möchten is a form of mögen)'
+    url: https://coerll.utexas.edu/gg/gr/vm_02.html
+  - title: 'Variantengrammatik des Standarddeutschen: Präteritum vs. Perfekt (geschriebener Standard überall mehrheitlich Präteritum, in A-mitte und A-ost nur etwas mehr Perfekt; nichts Österreich-Spezifisches zu Modalverben)'
+    url: http://mediawiki.ids-mannheim.de/VarGra/index.php/Pr%C3%A4teritum_vs._Perfekt
+  - title: 'DWDS: mögen (mag, mochte; mochte = gern haben; möchte im Konjunktiv Präteritum, als Indikativ Präsens empfunden)'
+    url: https://www.dwds.de/wb/m%C3%B6gen
+  - title: 'Duden: Konjugation mögen (Indikativ Präteritum mochte, Konjunktiv II möchte)'
+    url: https://www.duden.de/konjugation/moegen
+  - title: 'Duden: Konjugation wollen (Präteritum wollte, wolltest)'
+    url: https://www.duden.de/konjugation/wollen_moechten_wuenschen
+  - title: 'DWDS: können (kann, konnte; Konjunktiv II könnte für eine Möglichkeit: du könntest Recht haben)'
+    url: https://www.dwds.de/wb/k%C3%B6nnen
+  - title: 'Duden: können (konnte, hat … können; könnte für eine Möglichkeit: dieser Einfall könnte von dir sein)'
+    url: https://www.duden.de/rechtschreibung/koennen
+  - title: 'DWDS: sollen (Präteritum für einen Auftrag: dass ich dir das ausrichten sollte; Konjunktiv II als Rat: in Zukunft solltest du vorsichtiger sein)'
+    url: https://www.dwds.de/wb/sollen
+  - title: 'Duden: sollen (sollte, hat … sollen; Auftrag einer anderen Person; sollte als Rat: das sollte man verbieten)'
+    url: https://www.duden.de/rechtschreibung/sollen
+  - title: 'DWDS: wollen (will, wollte, hat gewollt/wollen)'
+    url: https://www.dwds.de/wb/wollen
+  - title: 'Duden: mögen (mag, mochte, hat gemocht; Vollverb = gernhaben)'
+    url: https://www.duden.de/rechtschreibung/moegen
+  - title: 'Hueber: Kurzgrammatik Deutsch (2010), Leseprobe (Präteritum von möcht- mit den Formen von wollen gebildet; konnte, durfte, musste, sollte, wollte in allen Personen, ohne Umlaut; mögen als Vollverb = gern haben)'
+    url: https://shop.hueber.de/media/hueber_dateien/Internet_Muster/Red7/9783190095698_Muster.pdf
+  - title: 'Uniwersytet Ekonomiczny w Krakowie: Modalverben Präsens und Präteritum (Perfekt der Modalverben kompliziert, daher auch gesprochen Präteritum; möchten im Präteritum wollten)'
+    url: https://e-uczelnia.uek.krakow.pl/mod/resource/view.php?id=1400405
+  - title: 'Dartmouth College, German Studies: Simple Past (im Gespräch Perfekt, Ausnahmen vor allem sein, haben und die Modalverben; ich musste … ist üblicher als das Perfekt mit müssen)'
+    url: https://www.germanstudiesdepartmenaluser.host.dartmouth.edu/SimplePast/SimplePast.html
+  - title: 'PH Freiburg, Schreibzentrum: Modalverben (wollen = eigene Absicht; sollen = fremder Wille, im Konjunktiv II Empfehlung, Ratschlag)'
+    url: https://www.ph-freiburg.de/fileadmin/shares/Einrichtungen/Schreibzentrum/Dateien/PDF-Dateien/SZ/Aktuelle_Flyer__Selbstlernmaterial_/Modalverben_Kopie_.pdf
