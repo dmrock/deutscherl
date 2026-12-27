@@ -1,0 +1,93 @@
+level: a2
+category: verbs
+order: 5
+buildsOn: [a1/akkusativ]
+sources:
+  - title: 'ÖIF-Einstufungsmatrix A2: reflexive Verben in the A2 grammar list'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A2_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'telc, Einfach gut A2.1, Grammatik: Reflexive Verben (ich informiere mich … sie/Sie informieren sich; position in Aussage, Frage and Imperativ: Interessierst du dich …?, Beeilen Sie sich!)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a2/documents/pdf/Grammatik_Grammatik_A2.pdf
+  - title: 'Goethe-Zertifikat A2, Prüfungsziele, Inventare: Reflexivpronomen im Akkusativ (A2 only), Reziprokpronomen sich / uns'
+    url: https://www.goethe.de/pro/relaunch/prf/de/Pruefungsziele_Testbeschreibung_A2_SD2.pdf
+  - title: 'DVV, A2-Deutschkurs, Themen und Grammatik: Lektion 6 reflexive Verben (mit Präpositionen)'
+    url: https://deutsch.vhs-lernportal.de/wws/bin/4007530-4015506-2-dvv_grammatiklisten_a2.pdf
+  - title: 'grammis (IDS Mannheim): Reflexiv-Pronomen (sich has one form for all genders, singular and plural; mich, dich, uns, euch also reflexive; reciprocal reading with a plural subject)'
+    url: https://grammis.ids-mannheim.de/systematische-grammatik/403
+  - title: 'Duden: sich (in reziproker Bedeutung, einander; nur im Plural)'
+    url: https://www.duden.de/rechtschreibung/sich
+  - title: 'Duden: einander (sich/uns/euch gegenseitig)'
+    url: https://www.duden.de/rechtschreibung/einander
+  - title: 'Duden: beeilen (sich; hat; müssen wir uns beeilen)'
+    url: https://www.duden.de/rechtschreibung/beeilen
+  - title: 'DWDS: beeilen (reflexiv, no non-reflexive use; hat sich beeilt; er muss sich sehr beeilen; beeile dich!)'
+    url: https://www.dwds.de/wb/beeilen
+  - title: 'Duden: erholen (sich; hat; ich habe mich gut erholt)'
+    url: https://www.duden.de/rechtschreibung/erholen
+  - title: 'DWDS: erholen (only reflexive; hat sich erholt)'
+    url: https://www.dwds.de/wb/erholen
+  - title: 'Duden: verlieben (sich; hat; no non-reflexive use of the verb)'
+    url: https://www.duden.de/rechtschreibung/verlieben
+  - title: 'DWDS: verlieben (reflexiv; er hat sich schon oft verliebt)'
+    url: https://www.dwds.de/wb/verlieben
+  - title: 'Duden: waschen (das Auto waschen; sich waschen)'
+    url: https://www.duden.de/rechtschreibung/waschen
+  - title: 'DWDS: waschen (etw., jmdn., sich waschen)'
+    url: https://www.dwds.de/wb/waschen
+  - title: 'Duden: anziehen (jemandem, sich Kleidung anlegen; zieht euch an)'
+    url: https://www.duden.de/rechtschreibung/anziehen
+  - title: 'DWDS: anziehen (jmd. zieht jmdn., sich an)'
+    url: https://www.dwds.de/wb/anziehen
+  - title: 'DWDS: ärgern (sich ärgern; jmdn. ärgern)'
+    url: https://www.dwds.de/wb/%C3%A4rgern
+  - title: 'Duden: treffen (ich treffe mich heute mit meinen Freunden; die beiden treffen sich; hat)'
+    url: https://www.duden.de/rechtschreibung/treffen
+  - title: 'DWDS: treffen (sich mit jmdm. treffen; ich treffe mich morgen mit ihr; er hat sich mit ihr getroffen)'
+    url: https://www.dwds.de/wb/treffen
+  - title: 'Duden: kennen (wir kennen uns schon lange)'
+    url: https://www.duden.de/rechtschreibung/kennen
+  - title: 'DWDS: kennen (sich seit Jahren kennen: miteinander bekannt sein)'
+    url: https://www.dwds.de/wb/kennen
+  - title: 'Duden: setzen (sich setzen; jemanden irgendwohin setzen, ein Kind auf einen Stuhl setzen; hat)'
+    url: https://www.duden.de/rechtschreibung/setzen
+  - title: 'DWDS: setzen (sich setzen: setzen Sie sich bitte!; jmdn. setzen: seat someone somewhere; haben)'
+    url: https://www.dwds.de/wb/setzen
+  - title: 'Duden: freuen (sich freuen; das freut mich)'
+    url: https://www.duden.de/rechtschreibung/freuen
+  - title: 'DWDS: freuen (sich freuen; etw. freut jmdn.)'
+    url: https://www.dwds.de/wb/freuen
+  - title: 'Duden: ausgehen, Bedeutung 13 (besonders österreichisch: sich ausgehen, gerade ausreichen; das Geld, die Zeit geht sich aus; oft unpersönlich: es geht sich noch aus)'
+    url: https://www.duden.de/rechtschreibung/ausgehen
+  - title: 'DWDS: ausgehen, 6c (besonders A, gelegentlich D-Südost: etw. geht sich aus, often about money or time; etw. geht sich zeitlich aus; see gelingen, klappen)'
+    url: https://www.dwds.de/wb/ausgehen
+  - title: 'Wiktionary (second source): ausgehen, Bedeutung 8 (Österreich, reflexiv, meist unpersönlich: in genügender Menge zur Verfügung stehen; synonyms ausreichen, reichen)'
+    url: https://de.wiktionary.org/wiki/ausgehen
+  - title: 'Hueber, Ziel B2, Band 1, Arbeitsbuch, Lektion 4: position of the reflexive pronoun (after the verb when the subject comes first; always right after a subject pronoun; sich after haben in the Perfekt)'
+    url: https://legacy.hueber.de/media/36/ziel-ab-gram.pdf
+  - title: 'Amtliches Regelwerk der deutschen Rechtschreibung, § 65 and § 66 (Sie capitalized; the reflexive pronoun sich lowercase: Haben Sie sich schon angemeldet?)'
+    url: https://www.bmb.gv.at/dam/jcr:6f10952c-6d64-4b51-afe3-50a892abbaac/rs_regelwerk2010_13276.pdf
+  - title: 'Duden, Rechtschreibregeln D 84: Anredepronomen (Sie capitalized, sich lowercase)'
+    url: https://www.duden.de/sprachwissen/rechtschreibregeln/gross-und-kleinschreibung
+  - title: 'Duden: Konjugation beeilen (Imperativ beeil dich / beeile dich, beeilt euch; Perfekt ich habe mich beeilt … sie haben sich beeilt)'
+    url: https://www.duden.de/konjugation/beeilen
+  - title: 'Duden Ratgeber, Stolpersteine der Grammatik, Imperativ: the form without -e is preferred today for most verbs (Wasch deine Hände!)'
+    url: https://shop.duden.de/media/52/b0/d6/1687434110/Leseprobe_9783411750313_Duden_Ratgeber_–_Stolpersteine_der_Grammatik.pdf
+  - title: 'Duden: sehen (wann sehen wir uns?)'
+    url: https://www.duden.de/rechtschreibung/sehen
+  - title: 'DWDS: sehen (wir sehen uns doch nächste Woche? = sich treffen)'
+    url: https://www.dwds.de/wb/sehen
+  - title: 'Duden: hinsetzen (sich hinsetzen; setz dich gerade hin!)'
+    url: https://www.duden.de/rechtschreibung/hinsetzen
+  - title: 'DWDS: hinsetzen (sich hinsetzen, Platz nehmen; wollt ihr euch nicht hinsetzen?)'
+    url: https://www.dwds.de/wb/hinsetzen
+  - title: 'DWDS: umziehen, 2 (sich anders kleiden; Perfekt mit haben)'
+    url: https://www.dwds.de/wb/umziehen
+  - title: 'Wiktionary (second source): umziehen, 2 (sich umziehen: die Kleidung wechseln)'
+    url: https://de.wiktionary.org/wiki/umziehen
+  - title: 'Duden: Verspätung (der Zug hatte Verspätung)'
+    url: https://www.duden.de/rechtschreibung/Verspaetung
+  - title: 'DWDS: Verspätung (der Zug hat eine halbe Stunde Verspätung)'
+    url: https://www.dwds.de/wb/Versp%C3%A4tung
+  - title: 'Duden: interessieren (sich für etwas interessieren)'
+    url: https://www.duden.de/rechtschreibung/interessieren
+  - title: 'Duden: ärgern (jemanden ärgern; sich ärgern; hat)'
+    url: https://www.duden.de/rechtschreibung/aergern

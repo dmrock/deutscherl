@@ -1,0 +1,101 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: On Saturday, I wash the car.
+  e2: In the morning, I wash with cold water.
+  e3: First I dress the children.
+  e4: Then I get dressed.
+  e5: Grandma is always happy when we come.
+  e6: Where do you like to relax most?
+  e7: I'm hurrying, I'll be right there.
+  e8: Lena falls in love easily.
+  e9: My brother annoys me all the time.
+  e10: I'm annoyed because the train is late again.
+  e11: At the weekend, I relax in the garden.
+  e12: At the weekend, I relax in the garden.
+  e13: When are you meeting Jonas?
+  e14: Could you hurry up, please?
+  e15: Hurry up, the film is about to start!
+  e16: Dress warmly, it's cold!
+  e17: Please sit down!
+  e18: I still have to get changed.
+  e19: We had a good rest on holiday.
+  e20: See you on Monday!
+  e21: Anna and Paul have known each other since school.
+  e22: Do you already know each other?
+
+choice:
+  c1:
+    why: 'The subject is *ich*, so the reflexive pronoun is *mich*. *sich* is only for *er, sie, es*, *sie* and *Sie*, and *mir* is a dative form.'
+  c2:
+    why: '*sich beeilen* always has a reflexive pronoun. The subject is *du*, so it is *dich*. *dir* is a dative form.'
+  c3:
+    why: '*Tom* is *er*, so the pronoun is *sich*. *ihn* would mean another person, but *beeilen* is only used with a reflexive pronoun.'
+  c4:
+    why: 'The subject is *wir*, so the pronoun is *uns*. *sich* does not go with *wir*, and *euch* is for *ihr*.'
+  c5:
+    why: 'The subject is *ihr*, so the pronoun is *euch*. *ihr* itself is the subject form and cannot be the object.'
+  c6:
+    why: 'With polite *Sie*, the reflexive pronoun is *sich*, written with a small s. *euch* is for people you call *ihr*.'
+  c7:
+    why: 'The command *beeilt* is for several people (*ihr*), so the pronoun is *euch*. *sich* does not go with *ihr*.'
+  c8:
+    why: 'A command to one person you call *du*: the verb comes first, without *-st*: *beeil dich*. *beeilt* is the command for *ihr*, and *beeilst* is not a command.'
+  c9:
+    why: 'In a question, the reflexive pronoun follows the subject *du*: *triffst du dich*. *dir* is a dative form, and *du* is the subject form.'
+  c10:
+    why: '*sich verlieben* always has a reflexive pronoun. *Meine Schwester* is *sie* (one person), so the pronoun is *sich*.'
+  c11:
+    why: 'Polite *Sie* takes the reflexive pronoun *sich*, written with a small s, also in a command. *erholen* always needs a reflexive pronoun, and *Sie* and *Ihnen* are not reflexive. *euch* is for people you call *ihr*.'
+  c12:
+    why: 'Reflexive verbs like *sich beeilen* form the Perfekt with *haben*. The subject is *ich*, so the form is *habe*.'
+  c13:
+    why: '*sich verlieben* forms the Perfekt with *haben*. *Lena* is *sie* (one person), so the form is *hat*.'
+  c14:
+    why: '*Anna und ich* means *wir*, so the pronoun is *uns*: "Anna and I know each other". *sich* is for *sie* (they), not for *wir*.'
+  c15:
+    why: 'This is a statement with *du*, not a command, so the verb has the ending *-st*: *du beeilst dich*. *beeil* is the command form.'
+  c16:
+    why: '*Meine Eltern* is *sie* (they), so the pronoun is *sich*. *uns* is for *wir*, and *erholen* always needs a reflexive pronoun.'
+
+wordOrder:
+  w1:
+    translation: In summer, we relax by the sea.
+    why: 'The time comes first, so the verb *erholen* is in position 2, the subject *wir* follows, and *uns* comes right after *wir*. The sentence can also start with *wir* or with *am Meer*.'
+  w2:
+    translation: Tomorrow I'm meeting up with Lisa.
+    why: '*morgen* comes first, then the verb *treffe*, then *ich*. The reflexive pronoun *mich* follows right after *ich*.'
+  w3:
+    translation: Where are you meeting up tonight?
+    why: 'The question word *wo* comes first, then the verb *trefft* and the subject *ihr*. *euch* comes right after *ihr*.'
+  w4:
+    translation: Have you got dressed yet?
+    why: 'A yes/no question starts with the verb *hast*. Then come the subject *du* and the pronoun *dich*, then *schon*. The participle *angezogen* goes to the end.'
+  w5:
+    translation: Hurry up, please!
+    why: 'A command starts with the verb *beeil*, and *dich* comes right after it. *bitte* can go at the end or at the very start.'
+  w6:
+    translation: Sit down, please!
+    why: 'A command to *ihr* starts with the verb *setzt*, and *euch* comes right after it. The prefix *hin* goes to the very end, after *bitte*.'
+  w7:
+    translation: Please hurry up!
+    why: 'A polite command starts with the verb, then *Sie*, then *sich*. *bitte* can go at the end or at the very start.'
+  w8:
+    translation: You should dress warmly.
+    why: 'The modal verb *sollst* is in position 2, and *dich* comes right after it. The infinitive *anziehen* goes to the end.'
+  w9:
+    translation: We met at the cinema yesterday.
+    why: '*haben* is in position 2 and the participle *getroffen* is at the end. *uns* ("each other") comes right after the subject *wir*. The sentence can also start with *wir* or with *im Kino*.'
+  w10:
+    translation: Max and Sara see each other every day.
+    why: '*sich* means "each other" here. The subject *Max und Sara* comes first, the verb *sehen* is in position 2, and *sich* comes right after it.'
+  w11:
+    translation: Have you known each other for a long time?
+    why: 'A yes/no question starts with the verb *kennt*. Then come *ihr* and *euch* ("each other"), then *schon lange*.'
+  w12:
+    translation: My father gets dressed quickly.
+    why: 'The subject *mein Vater* comes first, the verb *zieht* is in position 2, and *sich* comes right after it. The prefix *an* goes to the very end.'
+
+austrianNotes:
+  at1: "Don't worry, there's still enough time."
