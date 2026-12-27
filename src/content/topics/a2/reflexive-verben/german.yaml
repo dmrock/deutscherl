@@ -1,0 +1,176 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the verb forms and reflexive pronouns that the page highlights.
+
+examples:
+  - id: e1
+    de: 'Am Samstag **wasche** ich das Auto.'
+  - id: e2
+    de: 'Morgens **wasche** ich **mich** mit kaltem Wasser.'
+  - id: e3
+    de: 'Zuerst **ziehe** ich die Kinder **an**.'
+  - id: e4
+    de: 'Dann **ziehe** ich **mich an**.'
+  - id: e5
+    de: 'Oma **freut sich** immer, wenn wir kommen.'
+  - id: e6
+    de: 'Wo **erholen** Sie **sich** am liebsten?'
+  - id: e7
+    de: 'Ich **beeile mich**, ich bin gleich da.'
+  - id: e8
+    de: 'Lena **verliebt sich** schnell.'
+  - id: e9
+    de: 'Mein Bruder **ärgert** mich ständig.'
+  - id: e10
+    de: 'Ich **ärgere mich**, weil der Zug schon wieder Verspätung hat.'
+  - id: e11
+    de: 'Ich **erhole mich** am Wochenende im Garten.'
+  - id: e12
+    de: 'Am Wochenende **erhole** ich **mich** im Garten.'
+  - id: e13
+    de: 'Wann **triffst** du **dich** mit Jonas?'
+  - id: e14
+    de: '**Beeilst** du **dich** bitte?'
+  - id: e15
+    de: '**Beeil dich**, der Film fängt gleich an!'
+  - id: e16
+    de: '**Zieht euch** warm **an**, es ist kalt!'
+  - id: e17
+    de: '**Setzen Sie sich** bitte!'
+  - id: e18
+    de: 'Ich **muss mich** noch **umziehen**.'
+  - id: e19
+    de: 'Wir **haben uns** im Urlaub gut **erholt**.'
+  - id: e20
+    de: 'Wir **sehen uns** am Montag!'
+  - id: e21
+    de: 'Anna und Paul **kennen sich** seit der Schule.'
+  - id: e22
+    de: '**Kennt** ihr **euch** schon?'
+
+choice:
+  - id: c1
+    text: Ich freue ___ sehr, dass du kommst.
+    answer: mich
+    options: [mich, mir, sich, dich]
+  - id: c2
+    text: Du musst ___ beeilen, der Zug fährt gleich.
+    answer: dich
+    options: [dich, dir, sich, mich]
+  - id: c3
+    text: Tom beeilt ___ nie.
+    answer: sich
+    options: [sich, ihn, ihm, mich]
+  - id: c4
+    text: Wir müssen ___ jetzt wirklich beeilen.
+    answer: uns
+    options: [uns, sich, euch, wir]
+  - id: c5
+    text: Habt ihr ___ im Urlaub gut erholt?
+    answer: euch
+    options: [euch, sich, uns, ihr]
+  - id: c6
+    text: Frau Berger, setzen Sie ___ doch!
+    answer: sich
+    options: [sich, Sich, Sie, euch]
+  - id: c7
+    text: Kinder, beeilt ___, der Bus kommt!
+    answer: euch
+    options: [euch, sich, dich, uns]
+  - id: c8
+    text: Lena, ___ dich, wir kommen zu spät!
+    answer: beeil
+    options: [beeil, beeilst, beeilt, beeilen]
+  - id: c9
+    text: Triffst du ___ am Wochenende mit Jonas?
+    answer: dich
+    options: [dich, dir, sich, du]
+  - id: c10
+    text: Meine Schwester verliebt ___ jeden Sommer in einen anderen Mann.
+    answer: sich
+    options: [sich, ihr, sie, ihn]
+  - id: c11
+    text: Herr Novak, erholen Sie ___ gut!
+    answer: sich
+    options: [sich, Sie, Ihnen, euch]
+  - id: c12
+    text: Ich ___ mich gestern sehr beeilt.
+    answer: habe
+    options: [habe, bin, hat, ist]
+  - id: c13
+    text: Lena ___ sich in einen Kollegen verliebt.
+    answer: hat
+    options: [hat, ist, haben, sind]
+  - id: c14
+    text: Anna und ich kennen ___ schon seit zehn Jahren.
+    answer: uns
+    options: [uns, sich, wir, mir]
+  - id: c15
+    text: Paul, du ___ dich ja gar nicht!
+    answer: beeilst
+    options: [beeilst, beeilt, beeil, beeilen]
+  - id: c16
+    text: Meine Eltern erholen ___ gerade am Meer.
+    answer: sich
+    options: [sich, ihnen, uns, sie]
+
+wordOrder:
+  - id: w1
+    parts: [im Sommer, erholen, wir, uns, am Meer]
+    accept:
+      - [wir, erholen, uns, im Sommer, am Meer]
+      - [am Meer, erholen, wir, uns, im Sommer]
+      - [wir, erholen, uns, am Meer, im Sommer]
+    punctuation: '.'
+  - id: w2
+    parts: [morgen, treffe, ich, mich, mit Lisa]
+    fixed: true
+    punctuation: '.'
+  - id: w3
+    parts: [wo, trefft, ihr, euch, heute Abend]
+    fixed: true
+    punctuation: '?'
+  - id: w4
+    parts: [hast, du, dich, schon, angezogen]
+    fixed: true
+    punctuation: '?'
+  - id: w5
+    parts: [beeil, dich, bitte]
+    accept:
+      - [bitte, beeil, dich]
+    punctuation: '!'
+  - id: w6
+    parts: [setzt, euch, bitte, hin]
+    fixed: true
+    punctuation: '!'
+  - id: w7
+    parts: [beeilen, Sie, sich, bitte]
+    accept:
+      - [bitte, beeilen, Sie, sich]
+    punctuation: '!'
+  - id: w8
+    parts: [du, sollst, dich, warm, anziehen]
+    fixed: true
+    punctuation: '.'
+  - id: w9
+    parts: [gestern, haben, wir, uns, im Kino, getroffen]
+    accept:
+      - [wir, haben, uns, gestern, im Kino, getroffen]
+      - [im Kino, haben, wir, uns, gestern, getroffen]
+      - [wir, haben, uns, im Kino, gestern, getroffen]
+    punctuation: '.'
+  - id: w10
+    parts: [Max und Sara, sehen, sich, jeden Tag]
+    fixed: true
+    punctuation: '.'
+  - id: w11
+    parts: [kennt, ihr, euch, schon, lange]
+    fixed: true
+    punctuation: '?'
+  - id: w12
+    parts: [mein Vater, zieht, sich, schnell, an]
+    fixed: true
+    punctuation: '.'
+
+austrianNotes:
+  - id: at1
+    de: 'Keine Sorge, das **geht sich** zeitlich noch **aus**.'
