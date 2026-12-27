@@ -119,6 +119,7 @@ wordOrder:
     accept:
       - [wir, erholen, uns, im Sommer, am Meer]
       - [am Meer, erholen, wir, uns, im Sommer]
+      - [wir, erholen, uns, am Meer, im Sommer]
     punctuation: '.'
   - id: w2
     parts: [morgen, treffe, ich, mich, mit Lisa]
@@ -155,6 +156,7 @@ wordOrder:
     accept:
       - [wir, haben, uns, gestern, im Kino, getroffen]
       - [im Kino, haben, wir, uns, gestern, getroffen]
+      - [wir, haben, uns, im Kino, gestern, getroffen]
     punctuation: '.'
   - id: w10
     parts: [Max und Sara, sehen, sich, jeden Tag]
