@@ -1,0 +1,190 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the preposition with its article or pronoun, and the question and answer words.
+
+examples:
+  # A verb and its preposition
+  - id: e1
+    de: 'Ich warte **auf den** Bus.'
+  - id: e2
+    de: 'Hast du Angst **vor dem** Hund?'
+  # The case: accusative | dative
+  - id: e3
+    de: 'Wir sprechen **über den** Film.'
+  - id: e4
+    de: 'Ich spreche morgen **mit meiner** Chefin.'
+  # sich freuen auf | sich freuen über
+  - id: e5
+    de: 'Ich freue mich schon **auf das** Wochenende.'
+  - id: e6
+    de: 'Sie hat sich sehr **über die** Blumen gefreut.'
+  # More verbs
+  - id: e7
+    de: 'Ich denke oft **an meine** Großeltern.'
+  - id: e8
+    de: 'Erinnerst du dich noch **an meinen** Bruder?'
+  - id: e9
+    de: 'Interessierst du dich **für** Musik?'
+  - id: e10
+    de: 'Mein Vater ärgert sich **über das** Wetter.'
+  - id: e11
+    de: 'Wer kümmert sich **um die** Kinder?'
+  - id: e12
+    de: 'Ich bewerbe mich **um eine** Stelle als Koch.'
+  - id: e13
+    de: 'Hast du Lust **auf ein** Eis?'
+  - id: e14
+    de: 'Am Samstag treffe ich mich **mit meiner** Schwester.'
+  - id: e15
+    de: 'Sie träumt **von einer** Reise nach Japan.'
+  # Questions: thing | person
+  - id: e16
+    de: '**Worauf** wartest du?'
+  - id: e17
+    de: '**Auf wen** wartest du?'
+  - id: e18
+    de: '**Wovor** hast du Angst?'
+  - id: e19
+    de: '**Mit wem** hast du gesprochen?'
+  # Answers: thing | person
+  - id: e20
+    de: 'Das Konzert ist am Samstag. Ich freue mich schon **darauf**.'
+  - id: e21
+    de: 'Mein Opa ist im Krankenhaus. Ich denke oft **an ihn**.'
+  - id: e22
+    de: 'Der Film war toll. Wir haben lange **darüber** gesprochen.'
+  - id: e23
+    de: 'Wir haben eine neue Kollegin. Hast du schon **mit ihr** gesprochen?'
+
+choice:
+  # The preposition
+  - id: c1
+    text: Wir warten schon seit einer Stunde ___ den Zug.
+    answer: auf
+    options: [auf, für, an, nach]
+  - id: c2
+    text: Denkst du manchmal ___ deine alte Schule?
+    answer: an
+    options: [an, auf, für, mit]
+  - id: c3
+    text: Meine Tochter interessiert sich sehr ___ Tiere.
+    answer: für
+    options: [für, an, über, auf]
+  - id: c4
+    text: Meine Schwester hat Angst ___ Spinnen.
+    answer: vor
+    options: [vor, von, für, über]
+  - id: c5
+    text: Hast du heute Abend Lust ___ einen Film?
+    answer: auf
+    options: [auf, für, über, mit]
+  - id: c6
+    text: Im Urlaub kümmert sich die Nachbarin ___ unsere Blumen.
+    answer: um
+    options: [um, für, an, über]
+  - id: c7
+    text: Kann ich kurz ___ dir sprechen?
+    answer: mit
+    options: [mit, an, über, für]
+  - id: c8
+    text: Wir haben lange ___ das Problem gesprochen.
+    answer: über
+    options: [über, an, mit, auf]
+  - id: c31
+    text: Lena hat die Prüfung bestanden und freut sich sehr ___ ihre gute Note.
+    answer: über
+    options: [über, auf, an, für]
+  # The case after the preposition
+  - id: c9
+    text: Ich warte auf ___ Anruf.
+    answer: deinen
+    options: [deinen, deinem, deiner, deine]
+  - id: c10
+    text: Hast du Angst vor ___ Prüfung?
+    answer: der
+    options: [der, die, dem, den]
+  - id: c11
+    text: Die Kinder freuen sich schon auf ___ Ferien.
+    answer: die
+    options: [die, den, der, dem]
+  - id: c12
+    text: Sie ärgert sich über ___ Chef.
+    answer: ihren
+    options: [ihren, ihrem, ihrer, ihre]
+  - id: c13
+    text: Am Abend treffe ich mich mit ___ Freunden.
+    answer: meinen
+    options: [meinen, meinem, meiner, meine]
+  - id: c14
+    text: Mein Sohn träumt von ___ Hund.
+    answer: einem
+    options: [einem, einen, einer, ein]
+  - id: c15
+    text: Erinnerst du dich an ___ Lehrerin aus der Schule?
+    answer: unsere
+    options: [unsere, unserer, unseren, unserem]
+  - id: c16
+    text: Mein Bruder bewirbt sich um ___ Job in Wien.
+    answer: einen
+    options: [einen, einem, einer, eine]
+  - id: c17
+    text: Ich muss mal mit ___ Vermieter sprechen.
+    answer: unserem
+    options: [unserem, unseren, unserer, unser]
+  # The question word
+  - id: c18
+    text: ___ freust du dich am meisten? – Auf den Urlaub am Meer.
+    answer: Worauf
+    options: [Worauf, Auf wen, Worüber, Wofür]
+  - id: c19
+    text: Ich ärgere mich gerade über jemanden. – ___ ärgerst du dich denn?
+    answer: Über wen
+    options: [Über wen, Worüber, Über wem, Mit wem]
+  - id: c20
+    text: ___ hat deine Mutter Angst? – Vor dem Fliegen.
+    answer: Wovor
+    options: [Wovor, Vor wem, Wofür, Worüber]
+  - id: c21
+    text: ___ sprecht ihr? – Über das Fußballspiel.
+    answer: Worüber
+    options: [Worüber, Über wen, Worum, Mit wem]
+  - id: c22
+    text: ___ triffst du dich heute Abend? – Mit Anna und Tom.
+    answer: Mit wem
+    options: [Mit wem, Womit, Mit wen, Über wen]
+  - id: c23
+    text: ___ interessiert sich dein Sohn? – Für Fußball.
+    answer: Wofür
+    options: [Wofür, Für wen, Worauf, Woran]
+  - id: c24
+    text: Ich muss oft an jemanden denken. – ___ denkst du denn?
+    answer: An wen
+    options: [An wen, Woran, An wem, Wovon]
+  # Answers: da(r)- or preposition + pronoun
+  - id: c25
+    text: Ist das Paket schon da? – Nein, ich warte noch ___.
+    answer: darauf
+    options: [darauf, auf es, daran, worauf]
+  - id: c26
+    text: Erinnerst du dich noch an Herrn Huber? – Ja, ich erinnere mich gut ___.
+    answer: an ihn
+    options: [an ihn, an ihm, daran, woran]
+  - id: c27
+    text: Hast du schon mit dem neuen Nachbarn gesprochen? – Ja, ich habe gestern ___ gesprochen.
+    answer: mit ihm
+    options: [mit ihm, mit ihn, damit, womit]
+  - id: c28
+    text: Hast du Angst vor der Prüfung? – Ja, ich habe ein bisschen Angst ___.
+    answer: davor
+    options: [davor, vor sie, darauf, wovor]
+  - id: c29
+    text: Interessiert sich Paul für deine Schwester? – Ja, er interessiert sich sehr ___.
+    answer: für sie
+    options: [für sie, für ihr, dafür, wofür]
+  - id: c30
+    text: Hast du Lust auf einen Spaziergang? – Nein, ich habe keine Lust ___.
+    answer: darauf
+    options: [darauf, dafür, darüber, worauf]
+
+austrianNotes:
+  - id: at1
+    de: 'Entschuldige, ich habe **auf** den Termin **vergessen**.'

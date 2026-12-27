@@ -1,0 +1,86 @@
+level: a2
+category: verbs
+order: 6
+sources:
+  - title: 'ÖIF: Einstufungsmatrix A2 (Grammatik: Verben mit Präpositionen; Fragesätze mit Präposition)'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A2_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'telc: Einfach gut A2.1, Grammatik (sich interessieren für, sich bewerben um, sich treffen mit, sich freuen über, auf)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a2/documents/pdf/Grammatik_Grammatik_A2.pdf
+  - title: 'DVV: A2-Deutschkurs, Themen und Grammatik, Lektion 12 (reflexive Verben mit Präpositionen)'
+    url: https://deutsch.vhs-lernportal.de/wws/bin/4007530-4015506-2-dvv_grammatiklisten_a2.pdf
+  - title: 'Goethe-Institut: Start Deutsch 2 (A2), Prüfungsziele, Wortliste (A2: denken an, sich erinnern an, sich interessieren für, träumen von, Lust auf; da(r)-: darauf, darüber)'
+    url: https://www.goethe.de/pro/relaunch/prf/de/Pruefungsziele_Testbeschreibung_A2_SD2.pdf
+  - title: 'Hueber: Menschen A2, Unterrichtsplan Lektion 18 (nach Sachen fragt man mit wo + (r) + Präposition, nach Personen mit Präposition + wen/wem; darauf, darüber)'
+    url: https://newsletter.hueber.de/media/36/msn-a2-1-unterrichtsplan_L18.pdf
+  - title: 'DWDS: für (Präposition mit Akkusativ); um (mit Akkusativ, Genitiv nur in um … willen); mit, von (Präposition mit Dativ)'
+    url: https://www.dwds.de/wb/f%C3%BCr
+  - title: 'University of Texas at Austin, Grimm Grammar: Verben mit Präpositionen (accusative prepositions always take the accusative, dative prepositions the dative; two-way prepositions in verbal phrases usually the accusative; da(r)- and wo(r)- compounds for things, dar-/wor- before a vowel)'
+    url: https://coerll.utexas.edu/gg/pd/vphr_01.html
+  - title: 'Duden: warten (auf jemanden, etwas warten)'
+    url: https://www.duden.de/rechtschreibung/warten
+  - title: 'DWDS: warten (auf jmdn., etw. warten)'
+    url: https://www.dwds.de/wb/warten
+  - title: 'Duden: freuen (sich auf den Ausflug freuen: ihn freudig erwarten; sich über etwas freuen)'
+    url: https://www.duden.de/rechtschreibung/freuen
+  - title: 'DWDS: freuen (sich auf etw., jmdn. freuen: zum Ausdruck von etwas Zukünftigem; sich über etw., jmdn. freuen)'
+    url: https://www.dwds.de/wb/freuen
+  - title: 'Duden: denken (an etwas denken)'
+    url: https://www.duden.de/rechtschreibung/denken
+  - title: 'DWDS: denken (an etw., jmdn. denken)'
+    url: https://www.dwds.de/wb/denken
+  - title: 'Duden: erinnern (sich an etwas erinnern, with the accusative; österreichisch, schweizerisch: sich auf jemanden erinnern)'
+    url: https://www.duden.de/rechtschreibung/erinnern
+  - title: 'DWDS: erinnern (sich an etw., jmdn. erinnern; landschaftlich, besonders österreichisch: sich auf etw., jmdn. erinnern)'
+    url: https://www.dwds.de/wb/erinnern
+  - title: 'Duden: interessieren (sich für etwas, jemanden interessieren)'
+    url: https://www.duden.de/rechtschreibung/interessieren
+  - title: 'DWDS: interessieren (sich für etw., jmdn. interessieren)'
+    url: https://www.dwds.de/wb/interessieren
+  - title: 'Duden: ärgern (sich über ihn, über den Fehler ärgern)'
+    url: https://www.duden.de/rechtschreibung/aergern
+  - title: 'DWDS: ärgern (Ärger über etw., jmdn. empfinden)'
+    url: https://www.dwds.de/wb/%C3%A4rgern
+  - title: 'Duden: sprechen (über jemanden, etwas sprechen; mit jemandem sprechen)'
+    url: https://www.duden.de/rechtschreibung/sprechen
+  - title: 'DWDS: sprechen (über jmdn., etw. sprechen; mit jmdm. sprechen)'
+    url: https://www.dwds.de/wb/sprechen
+  - title: 'Duden: kümmern (sich um die Gäste, den Haushalt kümmern)'
+    url: https://www.duden.de/rechtschreibung/kuemmern
+  - title: 'DWDS: kümmern (sich um jmdn., etw. kümmern)'
+    url: https://www.dwds.de/wb/k%C3%BCmmern
+  - title: 'Duden: bewerben (sich um etwas bewerben; auch auf eine Stelle)'
+    url: https://www.duden.de/rechtschreibung/bewerben
+  - title: 'DWDS: bewerben (sich um jmdn., etw. bewerben)'
+    url: https://www.dwds.de/wb/bewerben
+  - title: 'Duden: Lust (Lust auf ein Stück Torte haben)'
+    url: https://www.duden.de/rechtschreibung/Lust
+  - title: 'DWDS: Lust (Lust haben auf; Lust auf ein Glas Tee)'
+    url: https://www.dwds.de/wb/Lust
+  - title: 'Duden: Angst (Angst vor jemandem, etwas haben)'
+    url: https://www.duden.de/rechtschreibung/Angst
+  - title: 'DWDS: Angst (in Verbindung mit vor: Angst vor der Prüfung)'
+    url: https://www.dwds.de/wb/Angst
+  - title: 'Duden: treffen (sich mit jemandem treffen)'
+    url: https://www.duden.de/rechtschreibung/treffen
+  - title: 'DWDS: treffen (sich mit jmdm. treffen)'
+    url: https://www.dwds.de/wb/treffen
+  - title: 'Duden: träumen (von meinem Bruder, von einer großen Karriere träumen)'
+    url: https://www.duden.de/rechtschreibung/traeumen
+  - title: 'DWDS: träumen (von etw. träumen)'
+    url: https://www.dwds.de/wb/tr%C3%A4umen
+  - title: 'grammis (IDS Mannheim): Präpositionaladverb und W-Präpositionaladverb (da- und wo- + Präposition, -r- vor Vokal)'
+    url: https://grammis.ids-mannheim.de/progr@mm/5236
+  - title: 'DWDS: worauf (Pronominaladverb, wo|r|auf; auf welche Sache)'
+    url: https://www.dwds.de/wb/worauf
+  - title: 'DWDS: darauf (Pronominaladverb, da|r|auf)'
+    url: https://www.dwds.de/wb/darauf
+  - title: 'Duden: Pronominaladverbien (da-, wo[r]- + Präposition für Sachen; für Personen Präposition + Pronomen: mit ihm, nicht damit)'
+    url: https://www.duden.de/sprachwissen/sprachratgeber/Pronominaladverbien
+  - title: 'Duden: worauf (interrogativ: auf welche Sache)'
+    url: https://www.duden.de/rechtschreibung/worauf
+  - title: 'University of North Alabama, German 201 (Linam): da- and wo-compounds only for things; for people the preposition + pronoun, in questions the preposition + wen (accusative) or wem (dative)'
+    url: https://una.pressbooks.pub/gr-201/?p=45
+  - title: 'Duden: vergessen (auf etwas vergessen: landschaftlich, besonders süddeutsch und österreichisch für an etwas nicht rechtzeitig denken)'
+    url: https://www.duden.de/rechtschreibung/vergessen_Verb_nicht_erinnern
+  - title: 'DWDS: vergessen (vergessen auf etw., jmdn.: landschaftlich, besonders österreichisch, umgangssprachlich; nicht daran denken)'
+    url: https://www.dwds.de/wb/vergessen
