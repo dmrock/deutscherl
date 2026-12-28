@@ -1,0 +1,94 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: I'm waiting for the bus.
+  e2: Are you afraid of the dog?
+  e3: We're talking about the film.
+  e4: I'm talking to my boss tomorrow.
+  e5: I'm already looking forward to the weekend.
+  e6: She was very happy about the flowers.
+  e7: I often think of my grandparents.
+  e8: Do you still remember my brother?
+  e9: Are you interested in music?
+  e10: My father is annoyed about the weather.
+  e11: Who is looking after the children?
+  e12: I'm applying for a job as a cook.
+  e13: Do you feel like an ice cream?
+  e14: On Saturday I'm meeting my sister.
+  e15: She dreams of a trip to Japan.
+  e16: What are you waiting for?
+  e17: Who are you waiting for?
+  e18: What are you afraid of?
+  e19: Who did you talk to?
+  e20: The concert is on Saturday. I'm already looking forward to it.
+  e21: My grandpa is in hospital. I often think of him.
+  e22: The film was great. We talked about it for a long time.
+  e23: We have a new colleague. Have you talked to her yet?
+
+choice:
+  c1:
+    why: 'The verb is *warten auf*: to wait for. English says "for", but German uses *auf*, not *für*.'
+  c2:
+    why: 'The verb is *denken an*: to think of someone or something. *an* takes the accusative here: *an deine alte Schule*.'
+  c3:
+    why: 'The verb is *sich interessieren für*: to be interested in. German uses *für*, not *an* or *über*.'
+  c4:
+    why: '*Angst haben vor*: to be afraid of. English says "of", but German uses *vor*, with the dative: *vor Spinnen*.'
+  c5:
+    why: '*Lust haben auf*: to feel like something. German uses *auf*, with the accusative: *auf einen Film*.'
+  c6:
+    why: '*sich kümmern um*: to look after. German uses *um*, not *für*.'
+  c7:
+    why: '*sprechen mit*: to talk to someone. *mit* takes the dative: *mit dir*.'
+  c8:
+    why: '*sprechen über*: to talk about something. *über* takes the accusative here: *über das Problem*.'
+  c9:
+    why: '*warten auf* takes the accusative. *Anruf* is masculine: *auf deinen Anruf*.'
+  c10:
+    why: '*Angst haben vor* takes the dative. *Prüfung* is feminine: *vor der Prüfung*. *die* would be the accusative.'
+  c11:
+    why: '*sich freuen auf* takes the accusative. *Ferien* is plural: *auf die Ferien*. *den* would be the dative plural.'
+  c12:
+    why: '*sich ärgern über* takes the accusative. *Chef* is masculine: *über ihren Chef*. *ihrem* would be the dative.'
+  c13:
+    why: '*mit* always takes the dative. *Freunde* is plural, and the dative plural is *meinen*: *mit meinen Freunden*. *meinem* is the dative singular.'
+  c14:
+    why: '*von* always takes the dative. *Hund* is masculine: *von einem Hund*. *einen* would be the accusative.'
+  c15:
+    why: '*sich erinnern an* takes the accusative. *Lehrerin* is feminine: *an unsere Lehrerin*. *unserer* would be the dative.'
+  c16:
+    why: '*um* takes the accusative. *Job* is masculine: *um einen Job*. *einem* would be the dative.'
+  c17:
+    why: '*mit* always takes the dative. *Vermieter* is masculine: *mit unserem Vermieter*.'
+  c18:
+    why: 'The holiday is a thing, and the verb is *sich freuen auf*: *wo* + *auf*, with an r before the vowel, gives *worauf*. *auf wen* is for people.'
+  c19:
+    why: 'The other person said *jemanden* (someone), so you ask about a person: the preposition + *wen*. *sich ärgern über* takes the accusative: *über wen*. *worüber* is for things.'
+  c20:
+    why: 'Flying is a thing, and the verb is *Angst haben vor*: *wo* + *vor* gives *wovor*. *vor wem* is for people.'
+  c21:
+    why: 'The match is a thing, and the verb is *sprechen über*. *über* starts with a vowel, so you add an r: *worüber*.'
+  c22:
+    why: 'Anna and Tom are people, and *sich treffen mit* takes the dative: *mit wem*. *womit* is for things, and *wen* is the accusative.'
+  c23:
+    why: 'Football is a thing, and the verb is *sich interessieren für*: *wo* + *für* gives *wofür*. *für wen* is for people.'
+  c24:
+    why: 'The other person said *jemanden* (someone), so you ask about a person: *an wen*. *denken an* takes the accusative, so not *wem*. *woran* is for things.'
+  c25:
+    why: 'The parcel is a thing. Instead of repeating it, use *da* + *auf*, with an r before the vowel: *darauf*. German does not say *auf es*.'
+  c26:
+    why: 'Herr Huber is a person, so you use the preposition + a pronoun: *an ihn*. *sich erinnern an* takes the accusative, so not *ihm*. *daran* is for things.'
+  c27:
+    why: 'The neighbour is a person, so you use *mit* + a pronoun. *mit* takes the dative: *mit ihm*. *damit* is for things.'
+  c28:
+    why: 'The exam is a thing, and the verb is *Angst haben vor*: *da* + *vor* gives *davor*.'
+  c29:
+    why: 'Your sister is a person, so you use the preposition + a pronoun. *für* takes the accusative: *für sie*. *dafür* is for things.'
+  c30:
+    why: 'A walk is a thing, and the phrase is *Lust haben auf*: *da* + *auf*, with an r before the vowel, gives *darauf*.'
+  c31:
+    why: 'Lena already has the good grade, so she is happy about something that has happened. That is *sich freuen über*, with the accusative: *über ihre gute Note*.'
+
+austrianNotes:
+  at1: Sorry, I forgot about the appointment.
