@@ -92,7 +92,7 @@ choice:
   - id: c31
     text: Lena hat die Prüfung bestanden und freut sich sehr ___ ihre gute Note.
     answer: über
-    options: [über, auf, an, für]
+    options: [über, an, für, mit]
   # The case after the preposition
   - id: c9
     text: Ich warte auf ___ Anruf.
