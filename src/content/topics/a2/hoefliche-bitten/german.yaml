@@ -1,0 +1,203 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the conjugated verb and the infinitive at the end. The verb is a
+# Konjunktiv II form, except in e1 and e19, which show the present tense for comparison.
+
+examples:
+  # What the Konjunktiv II is for: direct and polite request
+  - id: e1
+    de: '**Kannst** du das Fenster **aufmachen**?'
+  - id: e2
+    de: '**Könntest** du bitte das Fenster **aufmachen**?'
+  # hätte: one example per cell of the forms table
+  - id: e3
+    de: 'Ich **hätte** gern ein Kilo Tomaten.'
+  - id: e4
+    de: 'Wir **hätten** gern die Rechnung.'
+  - id: e5
+    de: '**Hättest** du heute Abend Zeit?'
+  - id: e6
+    de: '**Hättet** ihr Lust auf ein Eis?'
+  - id: e7
+    de: 'Mein Sohn **hätte** gern einen Hund.'
+  - id: e8
+    de: '**Hätten** Sie einen Moment Zeit?'
+  # wäre
+  - id: e9
+    de: 'Morgen **wäre** besser für mich.'
+  - id: e10
+    de: 'Das **wäre** sehr nett von Ihnen.'
+  # Polite requests
+  - id: e11
+    de: '**Könnten** Sie mir bitte **helfen**?'
+  - id: e12
+    de: '**Würden** Sie bitte langsamer **sprechen**?'
+  - id: e13
+    de: '**Könntest** du mich morgen vom Bahnhof **abholen**?'
+  - id: e14
+    de: '**Würdest** du bitte die Musik leiser **machen**?'
+  # Wishes: hätte gern + noun, würde gern + infinitive
+  - id: e15
+    de: 'Ich **hätte** gern einen Termin für nächste Woche.'
+  - id: e16
+    de: 'Was **hätten** Sie gern?'
+  - id: e17
+    de: 'Ich **würde** gern Spanisch **lernen**.'
+  - id: e18
+    de: 'Wir **würden** am Wochenende gern ans Meer **fahren**.'
+  # Advice: sollen or sollte
+  - id: e19
+    de: 'Der Arzt sagt, ich **soll** weniger Kaffee **trinken**.'
+  - id: e20
+    de: 'Du **solltest** weniger Kaffee **trinken**.'
+  - id: e21
+    de: 'Sie **sollten** heute einen Regenschirm **mitnehmen**.'
+  - id: e22
+    de: 'Ihr **solltet** früher ins Bett **gehen**.'
+  # Suggestions: könnte
+  - id: e23
+    de: 'Wir **könnten** am Samstag ins Kino **gehen**.'
+  - id: e24
+    de: 'Du **könntest** deine Schwester **fragen**.'
+
+choice:
+  # Forms
+  - id: c1
+    text: Ich ___ gern ein Kilo Äpfel.
+    answer: hätte
+    options: [hätte, hättest, hätten, hättet]
+  - id: c2
+    text: ___ du mir kurz dein Handy geben?
+    answer: Könntest
+    options: [Könntest, Könnte, Könntet, Könnten]
+  - id: c3
+    text: Kinder, ___ ihr bitte leise sein?
+    answer: könntet
+    options: [könntet, könntest, könnten, könnte]
+  - id: c4
+    text: Frau Berger, ___ Sie bitte kurz warten?
+    answer: würden
+    options: [würden, würde, würdest, würdet]
+  - id: c5
+    text: Mein Mann ___ gern ein Glas Wasser.
+    answer: hätte
+    options: [hätte, hättest, hätten, hättet]
+  - id: c6
+    text: Ein Tisch am Fenster ___ schön.
+    answer: wäre
+    options: [wäre, wären, wärst, wärt]
+  - id: c7
+    text: ___ du morgen Zeit für einen Kaffee?
+    answer: Hättest
+    options: [Hättest, Hätte, Hättet, Hätten]
+  - id: c8
+    text: Du ___ nicht so viel arbeiten.
+    answer: solltest
+    options: [solltest, sollte, solltet, sollten]
+  - id: c9
+    text: Ihr ___ eine Jacke mitnehmen. Am Abend wird es kalt.
+    answer: solltet
+    options: [solltet, solltest, sollten, sollte]
+  - id: c10
+    text: Du ___ Max anrufen. Er hat ein Auto.
+    answer: könntest
+    options: [könntest, könnte, könntet, könnten]
+  - id: c11
+    text: ___ ihr uns am Samstag beim Umzug helfen?
+    answer: Würdet
+    options: [Würdet, Würdest, Würden, Würde]
+  - id: c12
+    text: Meine Eltern ___ gern ein Haus am See.
+    answer: hätten
+    options: [hätten, hätte, hättet, hättest]
+  - id: c13
+    text: Paul hustet seit Tagen. Er ___ zum Arzt gehen.
+    answer: sollte
+    options: [sollte, solltest, sollten, solltet]
+  # Which verb
+  - id: c14
+    text: Ich ___ gern einmal nach Island reisen.
+    answer: würde
+    options: [würde, würdest, hätte, hättest]
+  - id: c15
+    text: Entschuldigung, ___ Sie mir sagen, wo der Bahnhof ist?
+    answer: könnten
+    options: [könnten, könnte, hätten, hätte]
+  - id: c16
+    text: ___ Sie vielleicht einen Stift für mich?
+    answer: Hätten
+    options: [Hätten, Hätte, Würden, Würde]
+  - id: c17
+    text: Du hast Zahnschmerzen? Dann ___ du zum Zahnarzt gehen.
+    answer: solltest
+    options: [solltest, solltet, hättest, hättet]
+  - id: c18
+    text: Zehn Uhr ___ für mich perfekt.
+    answer: wäre
+    options: [wäre, wären, hätte, hätten]
+  - id: c19
+    text: Es regnet. Wir ___ ins Museum gehen.
+    answer: könnten
+    options: [könnten, könntet, hätten, hättet]
+  - id: c20
+    text: ___ Sie mir bitte das Salz geben?
+    answer: Würden
+    options: [Würden, Würdest, Wären, Wärst]
+
+wordOrder:
+  - id: w1
+    parts: [könnten, Sie, mir, helfen]
+    fixed: true
+    punctuation: '?'
+  - id: w2
+    parts: [würden, Sie, bitte, das Fenster, schließen]
+    fixed: true
+    accept:
+      - [würden, Sie, das Fenster, bitte, schließen]
+    punctuation: '?'
+  - id: w3
+    parts: [ich, hätte, gern, zwei Brötchen]
+    fixed: true
+    punctuation: '.'
+  - id: w4
+    parts: [wir, würden, gern, ein Haus, kaufen]
+    fixed: true
+    punctuation: '.'
+  - id: w5
+    parts: [du, solltest, mehr Wasser, trinken]
+    fixed: true
+    punctuation: '.'
+  - id: w6
+    parts: [Sie, sollten, am Wochenende, mehr, schlafen]
+    accept:
+      - [am Wochenende, sollten, Sie, mehr, schlafen]
+    punctuation: '.'
+  - id: w7
+    parts: [wir, könnten, heute Abend, Pizza, bestellen]
+    accept:
+      - [heute Abend, könnten, wir, Pizza, bestellen]
+    punctuation: '.'
+  - id: w8
+    parts: [könntest, du, mich, morgen, anrufen]
+    fixed: true
+    punctuation: '?'
+  - id: w9
+    parts: [hättet, ihr, am Freitag, Zeit]
+    fixed: true
+    punctuation: '?'
+  - id: w10
+    parts: [was, hätten, Sie, gern]
+    fixed: true
+    punctuation: '?'
+  - id: w11
+    parts: [würdet, ihr, mir, beim Umzug, helfen]
+    fixed: true
+    punctuation: '?'
+  - id: w12
+    parts: [ihr, könntet, morgen, mit dem Zug, fahren]
+    accept:
+      - [morgen, könntet, ihr, mit dem Zug, fahren]
+    punctuation: '.'
+  - id: w13
+    parts: [könnten, Sie, bitte, langsamer, sprechen]
+    fixed: true
+    punctuation: '?'

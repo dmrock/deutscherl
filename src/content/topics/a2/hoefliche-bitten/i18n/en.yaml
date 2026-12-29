@@ -1,0 +1,111 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: Can you open the window?
+  e2: Could you open the window, please?
+  e3: I'd like a kilo of tomatoes, please.
+  e4: We'd like the bill, please.
+  e5: Would you have time this evening?
+  e6: Would you like an ice cream?
+  e7: My son would like a dog.
+  e8: Would you have a moment?
+  e9: Tomorrow would be better for me.
+  e10: That would be very kind of you.
+  e11: Could you help me, please?
+  e12: Would you speak more slowly, please?
+  e13: Could you pick me up from the station tomorrow?
+  e14: Would you turn the music down, please?
+  e15: I'd like an appointment for next week.
+  e16: What would you like?
+  e17: I'd like to learn Spanish.
+  e18: We'd like to go to the seaside at the weekend.
+  e19: The doctor says I'm supposed to drink less coffee.
+  e20: You should drink less coffee.
+  e21: You should take an umbrella today.
+  e22: You should go to bed earlier.
+  e23: We could go to the cinema on Saturday.
+  e24: You could ask your sister.
+
+choice:
+  c1:
+    why: 'With *ich*, the form is *hätte*, with the ending *-e*. *Ich hätte gern …* is the polite way to ask for something in a shop.'
+  c2:
+    why: 'A polite request to someone you call *du*: *Könntest du …?* The ending for *du* is *-est*. *Könntet* is the form for *ihr*.'
+  c3:
+    why: 'You talk to several children (*ihr*), so the ending is *-et*: *könntet*. *könntest* is the form for *du*.'
+  c4:
+    why: 'Polite *Sie* takes the ending *-en*: *würden Sie*. *würde* is the form for *ich* and *er / sie / es*, *würdet* the form for *ihr*.'
+  c5:
+    why: '*mein Mann* is *er*, and *er* has the same form as *ich*, with no *-t*: *er hätte*. *hättet* is the form for *ihr*.'
+  c6:
+    why: '*ein Tisch* is one thing (*er*), so the form of *sein* is *wäre*. *wärst* is the short form for *du*, *wärt* the short form for *ihr*.'
+  c7:
+    why: 'A yes/no question to someone you call *du* starts with the verb: *Hättest du …?* The ending for *du* is *-est*.'
+  c8:
+    why: 'Advice to someone you call *du*: *du solltest*. *sollte* is the form for *ich* and *er / sie / es*, *solltet* the form for *ihr*.'
+  c9:
+    why: 'Advice to several people (*ihr*): *ihr solltet*, with the ending *-et*. *solltest* is the form for *du*.'
+  c10:
+    why: 'A suggestion to someone you call *du*: *du könntest*. *könnte* is the form for *ich* and *er / sie / es*, *könntet* the form for *ihr*.'
+  c11:
+    why: 'A polite request to several people you call *ihr*: *Würdet ihr …?* The ending for *ihr* is *-et*. *Würden* is the form for *wir* and *Sie*.'
+  c12:
+    why: '*meine Eltern* are several people (*sie*), so the ending is *-en*: *sie hätten*. *hättet* is the form for *ihr*.'
+  c13:
+    why: 'Advice about another person: *er sollte*. *er* has the same form as *ich*, with no *-t*. *solltest* is the form for *du*, *solltet* the form for *ihr*.'
+  c14:
+    why: 'Here *gern* goes with an action, *reisen*, so you need *würde gern* + infinitive. *hätte gern* goes with a noun alone. With *ich*, the form is *würde*.'
+  c15:
+    why: 'A polite question to someone you call *Sie*: *Könnten Sie mir sagen …?* *hätten* does not go with an infinitive like *sagen*. *könnte* is the form for *ich* and *er / sie / es*.'
+  c16:
+    why: 'You ask politely for a thing (*einen Stift*), and there is no second verb, so you need *Hätten Sie …?* *Würden* needs an infinitive at the end.'
+  c17:
+    why: 'This is advice for someone you call *du*: *du solltest*. *hättest* does not go with an infinitive like *gehen*. *solltet* is the form for *ihr*.'
+  c18:
+    why: '*Zehn Uhr wäre perfekt* means "ten o''clock would be perfect": this is *sein*, not *haben*. *Zehn Uhr* is one time, so the form is *wäre*, not the plural *wären*.'
+  c19:
+    why: 'A suggestion for something to do together: *wir könnten*. *hätten* does not go with an infinitive like *gehen*. *könntet* is the form for *ihr*.'
+  c20:
+    why: 'A polite request with an action (*geben*): *Würden Sie …?* *Wären* does not go with an infinitive like *geben*. *Würdest* is the form for *du*.'
+
+wordOrder:
+  w1:
+    translation: Could you help me?
+    why: 'A polite request starts with *könnten*, then *Sie*. The infinitive *helfen* goes to the end, and *mir* stays right after *Sie*.'
+  w2:
+    translation: Would you close the window, please?
+    why: 'The request starts with *würden*, then *Sie*. The infinitive *schließen* goes to the end. *bitte* can stand before or after *das Fenster*.'
+  w3:
+    translation: I'd like two bread rolls, please.
+    why: '*ich* is in position 1 and *hätte* in position 2. *gern* comes right after the verb, and what you want comes last.'
+  w4:
+    translation: We'd like to buy a house.
+    why: '*würden* is in position 2 and *gern* right after it. The infinitive *kaufen* goes to the end.'
+  w5:
+    translation: You should drink more water.
+    why: '*solltest* is in position 2, and the infinitive *trinken* goes to the end.'
+  w6:
+    translation: You should sleep more at the weekend.
+    why: '*sollten* is in position 2 and the infinitive *schlafen* goes to the end. *am Wochenende* can also come first; then *Sie* moves after the verb.'
+  w7:
+    translation: We could order pizza this evening.
+    why: '*könnten* is in position 2 and the infinitive *bestellen* goes to the end. *heute Abend* can also come first; then *wir* moves after the verb.'
+  w8:
+    translation: Could you call me tomorrow?
+    why: 'A polite request starts with *könntest*, then *du*. *mich* comes before *morgen*, and the infinitive *anrufen* goes to the end in one piece.'
+  w9:
+    translation: Would you have time on Friday?
+    why: 'A yes/no question to several people starts with *hättet*, then *ihr*. Here *hättet* is the only verb, so there is no infinitive at the end.'
+  w10:
+    translation: What would you like?
+    why: 'The question word *was* comes first, then *hätten* and *Sie*. *gern* comes last.'
+  w11:
+    translation: Would you help me with the move?
+    why: 'A request to several people starts with *würdet*, then *ihr*. *mir* comes right after *ihr*, and the infinitive *helfen* goes to the end.'
+  w12:
+    translation: You could take the train tomorrow.
+    why: '*könntet* is in position 2 and the infinitive *fahren* goes to the end. *morgen* can also come first; then *ihr* moves after the verb.'
+  w13:
+    translation: Could you speak more slowly, please?
+    why: 'The request starts with *könnten*, then *Sie* and *bitte*. The infinitive *sprechen* goes to the end.'
