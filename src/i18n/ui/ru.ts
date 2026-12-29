@@ -30,7 +30,7 @@ export const ru = {
     'Грамматика немецкого языка для уровня {level}: короткие объяснения, примеры с переводом и упражнения.',
   'level.planned': 'Темы в планах',
   'planned.praeteritum': 'Простое прошедшее время (*Präteritum*)',
-  'planned.konjunktiv-ii': 'Желания и вежливые просьбы (*Konjunktiv II*)',
+  'planned.konjunktiv-ii': 'Нереальные желания и условия (*Konjunktiv II*)',
   'planned.passiv': 'Страдательный залог (*Passiv*)',
   'planned.passiv-modalverben': 'Страдательный залог с модальными глаголами',
   'planned.n-deklination': 'Слабое склонение существительных (*n-Deklination*)',

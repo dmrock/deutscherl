@@ -1,0 +1,51 @@
+level: a2
+category: verbs
+order: 7
+buildsOn: [a1/modalverben]
+sources:
+  - title: 'ÖIF: A2 Einstufungsmatrix modular (Konjunktiv II: werden, haben, sein, Modalverben)'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A2_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'telc: Einfach gut A2, Grammatik (Konjunktiv II of werden, haben, sein, sollen, können in all persons, du wärst, ihr wärt; Ratschläge: du solltest …, Vorschläge: wir könnten …, höfliche Bitte: Würden Sie …? Könnten Sie …?)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a2/documents/pdf/Grammatik_Grammatik_A2.pdf
+  - title: 'DVV: A2-Deutschkurs, Themen und Grammatik (L7 Konjunktiv II: Ich hätte gern …; L8 Konjunktiv II: Ratschläge mit sollen, Bitten mit können und der würde-Form)'
+    url: https://deutsch.vhs-lernportal.de/wws/bin/4007530-4015506-2-dvv_grammatiklisten_a2.pdf
+  - title: 'Duden Sprachratgeber: Konjunktiv I oder II (Konjunktiv II and the würde form as an expression of politeness)'
+    url: https://www.duden.de/sprachwissen/sprachratgeber/konjunktiv-1-oder-2
+  - title: 'DWDS: werden (würde + Infinitiv as a paraphrase of the Konjunktiv; würden Sie mir bitte das Salz reichen?)'
+    url: https://www.dwds.de/wb/werden
+  - title: 'DWDS: sollen (often in the Konjunktiv Präteritum to recommend something: in Zukunft solltest du vorsichtiger sein)'
+    url: https://www.dwds.de/wb/sollen
+  - title: 'DWDS: mögen (möchte höflich in Bitten; Konjunktiv Präteritum felt as present tense; ich möchte (gern) einen Apfel (haben))'
+    url: https://www.dwds.de/wb/m%C3%B6gen
+  - title: 'Wiktionary: Flexion mögen (Konjunktiv II ich möchte, er möchte)'
+    url: https://de.wiktionary.org/wiki/Flexion:m%C3%B6gen
+  - title: 'Duden: gern, also gerne, especially in the south (ich hätte gern ein Kilo Trauben as a polite wish)'
+    url: https://www.duden.de/rechtschreibung/gern
+  - title: 'DWDS: gern, gerne (both spellings of one adverb; Ich hätte gern ein Stück Apfelkuchen = bitte geben Sie mir …)'
+    url: https://www.dwds.de/wb/gern
+  - title: 'Duden: Konjugation können (Konjunktiv II ich könnte, du könntest, ihr könntet)'
+    url: https://www.duden.de/konjugation/koennen
+  - title: 'Duden: Konjugation sollen (Konjunktiv II ich sollte, du solltest, ihr solltet, the same forms as the Präteritum, no umlaut)'
+    url: https://www.duden.de/konjugation/sollen
+  - title: 'Boise State University, Deutsch im Blick grammar: Der Konjunktiv II im Präsens (hätte, wäre, würde, könnte, sollte, möchte; polite requests and wishes; Ich hätte gern einen Kaffee)'
+    url: https://boisestate.pressbooks.pub/grammardeutschimblickgerm101/chapter/der-konjunktiv-ii-im-prasens/
+  - title: 'Wiktionary: Flexion sein (Konjunktiv II ich wäre, du wärst or wärest, ihr wärt or wäret)'
+    url: https://de.wiktionary.org/wiki/Flexion:sein
+  - title: 'Wiktionary: Flexion haben (Konjunktiv II ich hätte, du hättest, ihr hättet)'
+    url: https://de.wiktionary.org/wiki/Flexion:haben
+  - title: 'Wiktionary: Flexion werden (Konjunktiv II ich würde, du würdest, ihr würdet)'
+    url: https://de.wiktionary.org/wiki/Flexion:werden
+  - title: 'Gymglish, German grammar: Forming and using the Konjunktiv II (politeness: könntest du bitte …?; advice: du solltest …; suggestion: wir könnten …; wish: wir würden gerne … = wir möchten gerne …)'
+    url: https://www.gymglish.com/en/wunderbla/german-grammar/forming-and-using-the-konjunktiv-ii
+  - title: 'Duden: Konjugation sein (Konjunktiv II ich wäre, du wärest or wärst, wir wären, ihr wäret or wärt)'
+    url: https://www.duden.de/konjugation/sein_Verb_Vollverb
+  - title: 'Duden: Konjugation haben (Konjunktiv II ich hätte, du hättest, wir hätten, ihr hättet)'
+    url: https://www.duden.de/konjugation/haben_Vollverb
+  - title: 'Duden: Konjugation werden (Konjunktiv II ich würde, du würdest, wir würden, ihr würdet)'
+    url: https://www.duden.de/konjugation/werden_Vollverb
+  - title: 'Gymglish, German grammar: Using the subjunctive II as a polite form (Können Sie mir helfen? → Könnten Sie mir helfen? more polite; Würden Sie …?; Hätten Sie vielleicht Feuer?; Ich will ein Glas Wasser → Ich hätte gerne ein Glas Wasser; Tim möchte / hätte gern einen Whisky)'
+    url: https://www.gymglish.com/en/wunderbla/german-grammar/using-the-subjunctive-ii-as-a-polite-form
+  - title: 'Rutgers University, The Subjunctive II (present-time vs. past-time subjunctive II; politeness subjunctive makes a request sound more polite: Könnten Sie mir bitte helfen?; Ich hätte gern …)'
+    url: https://crab.rutgers.edu/users/rushing/subjunctive_for_Intermediate.html
+  - title: 'University of Texas at Austin, Grimm Grammar: Subjunctive II (present or past forms; present subjunctive = würde + infinitive; politeness, especially with modal verbs: Könnten Sie … bitte …?)'
+    url: https://coerll.utexas.edu/gg/gr/vsub_01.html

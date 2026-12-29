@@ -32,7 +32,7 @@ export const en = {
     'German grammar for level {level}: short explanations, examples with translations and exercises.',
   'level.planned': 'Planned topics',
   'planned.praeteritum': 'Simple past (*Präteritum*)',
-  'planned.konjunktiv-ii': 'Wishes and polite requests (*Konjunktiv II*)',
+  'planned.konjunktiv-ii': 'Unreal wishes and conditions (*Konjunktiv II*)',
   'planned.passiv': 'The passive (*Passiv*)',
   'planned.passiv-modalverben': 'The passive with modal verbs',
   'planned.n-deklination': 'Weak nouns (*n-Deklination*)',
