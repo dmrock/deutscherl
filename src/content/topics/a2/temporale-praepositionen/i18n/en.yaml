@@ -1,0 +1,91 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: I've lived in Vienna for two years.
+  e2: From today the café is open on Sundays too.
+  e3: I'm in Salzburg until Friday.
+  e4: We're going to Carinthia for three days.
+  e5: I've been learning German since October.
+  e6: It's been raining since last night.
+  e7: My father has worked at the post office for twenty years.
+  e8: How long have you been waiting? – For half an hour.
+  e9: Since when have you known each other? – Since university.
+  e10: My phone has been broken for a week.
+  e11: We moved to Graz three years ago.
+  e12: We've lived in Graz for three years.
+  e13: I started yoga a month ago.
+  e14: I've been doing yoga for a month.
+  e15: From tomorrow I'm cycling to work.
+  e16: Breakfast is served from seven o'clock.
+  e17: From the 1st of July the ticket costs more.
+  e18: I've had a new job since Monday.
+  e19: From Monday I have a new job.
+  e20: Bye, see you tomorrow!
+  e21: Can you send me the photos by Wednesday?
+  e22: I'm staying with my parents until the weekend.
+  e23: The offer is only valid until the 15th of March.
+  e24: There are ten minutes left until the break.
+  e25: Can you lend me your bike for a day?
+  e26: We've rented the flat for a year.
+  e27: I've been in Vienna for a week.
+  e28: I'm in Vienna for a week.
+  e29: I was in Italy for three weeks.
+
+choice:
+  c1:
+    why: 'You still live in Linz, so you need *seit* with the present tense. *vor* would need a past tense, and *für* takes the accusative (*für fünf Jahre*).'
+  c2:
+    why: 'The move happened two months ago and is over. With a past tense (*ist gezogen*), "ago" is *vor*: *vor zwei Monaten*.'
+  c3:
+    why: 'You started in October and you are still learning, so it is *seit Oktober*. *ab Oktober* would mean you start in October.'
+  c4:
+    why: 'The course starts next week, so the lessons begin on Monday: *ab Montag*. *seit* would mean Monday is already in the past.'
+  c5:
+    why: 'The trip is still to come, and it will last two weeks: *für zwei Wochen*. *seit* is for something that is already going on.'
+  c6:
+    why: 'After seven o''clock you are free, so work ends then: *bis 19 Uhr*. *ab* would mean that work starts at seven.'
+  c7:
+    why: '*Bis morgen!* means "see you tomorrow". *bis* says when the time apart ends.'
+  c8:
+    why: 'You need the car until midday, and then the other person can have it: *bis Mittag*. *ab Mittag* would mean you need it from midday on.'
+  c9:
+    why: 'You came a week ago and you are still in Vienna, so it is *seit einer Woche*. *für* would need the accusative: *für eine Woche*.'
+  c10:
+    why: 'The stay is next month, and it will last a week: *für eine Woche*. *eine* is the accusative, which comes after *für*.'
+  c11:
+    why: 'The question asks how long you have been learning up to now, so the answer is *seit einem Jahr*.'
+  c12:
+    why: 'The question asks when you came, at one point in the past. That is *vor einem Jahr*: a year ago.'
+  c13:
+    why: 'With an article, *ab* takes the dative. A date takes *der* (*der 1. März*), so it is *ab dem 1. März*.'
+  c14:
+    why: 'You stay at your grandma''s, and on Sunday the stay ends: *bis Sonntag*.'
+  c15:
+    why: '*die Prüfung* needs an article, so *bis* needs *zu*: *bis zu der Prüfung* becomes *bis zur Prüfung*. *bis die Prüfung* and *bis der Prüfung* are wrong.'
+  c16:
+    why: '*das Mittagessen* needs an article, so *bis* needs *zu*: *bis zu dem Mittagessen* becomes *bis zum Mittagessen*.'
+  c17:
+    why: 'A date with an article takes *bis zum*: *bis zum 30. April*. A date takes *der* (*der 30. April*), so *zur* is wrong.'
+  c18:
+    why: 'After *seit* comes the dative. *die Woche* is feminine, so it is *seit einer Woche*.'
+  c19:
+    why: 'After *seit* comes the dative. *das Jahr* is neuter, so it is *seit einem Jahr*.'
+  c20:
+    why: 'After *seit* comes the dative, and in the dative plural the noun gets an extra *-n*: *seit drei Jahren*.'
+  c21:
+    why: 'After *seit* comes the dative. *der Sommer* is masculine, so it is *seit dem Sommer*.'
+  c22:
+    why: 'After *für* comes the accusative. *der Monat* is masculine, so it is *für einen Monat*.'
+  c23:
+    why: 'After *für* comes the accusative, so the plural stays *Tage*, with no extra *-n*. *Tagen* is the dative.'
+  c24:
+    why: 'The question is about now (*wohnst*), and you still live in Graz. With *seit*, German uses the present tense: *Ich wohne seit drei Jahren hier*.'
+  c25:
+    why: 'The question is about today, and Lisa is still ill. With *seit*, German uses the present tense: *Sie ist seit Montag krank*.'
+  c26:
+    why: 'The pool opens in June, and now it is still closed: *ab Juni*. *seit Juni* would mean it is already open.'
+  c27:
+    why: 'You met once, a year ago, and the verb is in the Perfekt (*haben … kennengelernt*). That is *vor einem Jahr*.'
+  c28:
+    why: 'The course started a month ago and is still going on, so it is *seit einem Monat* with the present tense.'

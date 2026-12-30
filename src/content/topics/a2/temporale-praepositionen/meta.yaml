@@ -1,0 +1,43 @@
+level: a2
+category: cases
+order: 3
+buildsOn: [a1/zeitangaben]
+sources:
+  - title: 'ÖIF: A2-Einstufungsmatrix modular (Präpositionen: temporal, lokal)'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A2_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'telc: Einfach gut A2.1, Grammatik (Temporale Präpositionen bis, ab, für, seit, nach, vor; seit + Dativ with the present tense: Ich arbeite seit einem Jahr …; vor einem Jahr with the Perfekt; bis Juni as a deadline; für sechs Monate)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a2/documents/pdf/Grammatik_Grammatik_A2.pdf
+  - title: 'Goethe-Institut: Goethe-Zertifikat A2, Prüfungsziele und Testbeschreibung, Inventare (Präposition temporal: ab, bis + Akkusativ, für + Akkusativ, seit + Dativ, vor + Dativ; ab Februar, bis morgen, für die nächsten drei Wochen, seit einer Woche; word list: Ich wohne seit drei Jahren in …)'
+    url: https://www.goethe.de/pro/relaunch/prf/de/Pruefungsziele_Testbeschreibung_A2_SD2.pdf
+  - title: 'DVV: A2-Deutschkurs, Themen und Grammatik (2019) (L5 Präpositionen temporal: vor, seit; L6 temporal: von … bis, ab, für)'
+    url: https://deutsch.vhs-lernportal.de/wws/bin/4007530-4015506-2-dvv_grammatiklisten_a2.pdf
+  - title: 'DWDS: seit (mit Dativ; von einem bestimmten Zeitpunkt, Zeitraum an bis zur Gegenwart des Sprechers andauernd; seit gestern, seit Montag, seit drei Jahren, seit wann wartest du schon?)'
+    url: https://www.dwds.de/wb/seit
+  - title: 'Oak National Academy: Since when and for how long: seit with present, vor with perfect tense (seit + dative with the present tense means since or for; vor + dative with the perfect tense means ago; no preposition for a length of time in the past)'
+    url: https://www.thenational.academy/teachers/lessons/since-when-and-for-how-long-seit-with-present-vor-with-perfect-tense
+  - title: 'Duke University, Ingeborg Walther: Expressing time, overview (Ich wohne seit einem Monat hier = I have been living here for a month; vor einer Woche = ago; Ich fahre für ein Jahr nach Afrika; Ich habe einen Monat hier gewohnt = I lived here for a month; time expressions without a preposition in the accusative: den ganzen Tag)'
+    url: https://people.duke.edu/~waltheri/Grammar%20Overviews/time.html
+  - title: 'DWDS: vor (mit Dativ, zeitlich: vor einem Jahr, vor drei Tagen)'
+    url: https://www.dwds.de/wb/vor
+  - title: 'Duden: ab (Präposition mit Dativ; zeitlich von … an: ab Mai, ab heute, ab dem 35. Lebensjahr; accusative only occasionally, with article-less nouns with an adjective)'
+    url: https://www.duden.de/rechtschreibung/ab_Praeposition
+  - title: 'DWDS: ab (vor Zeitbestimmungen: ab heute, morgen, sofort, sechs Uhr; mit Dativ: ab diesem Termin)'
+    url: https://www.dwds.de/wb/ab
+  - title: 'Duden: bis (Präposition mit Akkusativ; Beendigung eines Zeitabschnitts: bis heute, Freitag, Oktober; with a second preposition that sets the case: bis zum Jahresende, bis zum nächsten Wochenende; deadline: bis zum 31. Oktober entscheiden)'
+    url: https://www.duden.de/rechtschreibung/bis_Praeposition
+  - title: 'DWDS: bis (mit Akkusativ eines artikellosen Nomens oder mit einer weiteren Präposition: bis zum Abend, bis zur letzten Straßenbahn, bis zum zehnten Mai; deadline: bis zu unserem nächsten Wiedersehen werde ich alles erledigen; umgangssprachlich as a goodbye: bis morgen!, bis Montag!)'
+    url: https://www.dwds.de/wb/bis
+  - title: 'DWDS: für (mit Akkusativ; bezeichnet die Zeitspanne: für zehn Tage verreisen, für zwei Jahre arbeiten)'
+    url: https://www.dwds.de/wb/f%C3%BCr
+  - title: 'Duden: vor (Präposition, zeitlich mit Dativ: das war schon vor Jahren, heute vor vierzig Jahren)'
+    url: https://www.duden.de/rechtschreibung/vor_bevor_aus_gegen_heraus
+  - title: 'Wiktionary: bis (Präposition mit Akkusativ; Endzeitpunkt; deadline: Bis nächsten Monat muss die Präsentation fertig sein; farewells: Bis nachher!, bis später!, bis bald)'
+    url: https://de.wiktionary.org/wiki/bis
+  - title: 'Grimm Grammar (University of Texas at Austin): accusative for time phrases without a preposition (die ganze Nacht getanzt, den ganzen Tag gesucht)'
+    url: https://coerll.utexas.edu/gg/gr/cas_03.html
+  - title: 'Grimm Grammar (University of Texas at Austin): dative plural -n, not after plurals in -n (den Eltern)'
+    url: https://www.coerll.utexas.edu/gg/pr/cas_07.html
+  - title: 'DWDS: Woche (Nominativ Plural: Wochen, already ending in -n)'
+    url: https://www.dwds.de/wb/Woche
+  - title: 'Duden: auf (zeitlich mit Akkusativ, auf ein paar Tage verreisen, with no regional label: no Austria vs Germany difference for a planned length of time)'
+    url: https://www.duden.de/rechtschreibung/auf_Praeposition
