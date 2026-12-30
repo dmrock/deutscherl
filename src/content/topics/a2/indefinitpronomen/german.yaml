@@ -1,0 +1,217 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the pronouns (and with man, its verb) that the page highlights.
+
+examples:
+  # A word for a noun you already named
+  - id: e1
+    de: 'Brauchst du einen Stift? – Danke, ich habe schon **einen**.'
+  - id: e2
+    de: 'Gibt es hier eine Apotheke? – Ja, da vorne ist **eine**.'
+  # einer, eine, eins: nominative | accusative, masculine, feminine, neuter
+  - id: e3
+    de: 'Ist hier noch ein Platz frei? – Ja, da hinten ist noch **einer**.'
+  - id: e4
+    de: 'Ich habe keinen Regenschirm. Hast du **einen**?'
+  - id: e5
+    de: 'Gibt es hier eine Toilette? – Ja, im ersten Stock ist **eine**.'
+  - id: e6
+    de: 'Ich brauche eine Briefmarke. – Warte, ich habe **eine**.'
+  - id: e7
+    de: 'Gibt es hier in der Nähe ein Café? – Ja, gleich um die Ecke ist **eins**.'
+  - id: e8
+    de: 'Wir brauchen ein Taxi. – Kein Problem, ich rufe **eins**.'
+  # keiner, keine, keins
+  - id: e9
+    de: 'Fährt heute noch ein Bus nach Linz? – Nein, heute fährt **keiner** mehr.'
+  - id: e10
+    de: 'Hast du ein Auto? – Nein, ich habe **keins**.'
+  - id: e11
+    de: 'Ich wollte eine Zeitung kaufen, aber es war **keine** mehr da.'
+  - id: e12
+    de: 'Hast du Kinder? – Nein, ich habe **keine**.'
+  # welche: plural, then nouns without a plural
+  - id: e13
+    de: 'Wir haben keine Eier mehr. – Ich kaufe heute **welche**.'
+  - id: e14
+    de: 'Ich brauche Briefmarken. – In der Schublade sind noch **welche**.'
+  - id: e15
+    de: 'Ist noch Milch da? – Ja, im Kühlschrank ist noch **welche**.'
+  - id: e16
+    de: 'Ich mache Kaffee. Möchtest du auch **welchen**?'
+  # der, die, das without a noun
+  - id: e17
+    de: 'Wo ist mein Schlüssel? – **Der** liegt auf dem Tisch.'
+  - id: e18
+    de: 'Dein Rucksack ist schön! – Danke, **den** habe ich in Graz gekauft.'
+  - id: e19
+    de: 'Kennst du Frau Berger? – Ja, **die** kenne ich gut.'
+  - id: e20
+    de: 'Nimmst du die Schuhe? – Nein, **die** sind mir zu klein.'
+  # jemand, niemand, etwas, nichts, alles
+  - id: e21
+    de: 'Kann mir **jemand** helfen?'
+  - id: e22
+    de: 'Ich habe geklingelt, aber **niemand** hat aufgemacht.'
+  - id: e23
+    de: 'Ich kenne in Wien noch **niemanden**.'
+  - id: e24
+    de: 'Ich habe Hunger. Gibt es **etwas** zu essen?'
+  - id: e25
+    de: 'Danke, ich brauche **nichts**.'
+  - id: e26
+    de: 'Hast du **alles** eingepackt? – Ja, wir können los.'
+  # man
+  - id: e27
+    de: 'Wie **sagt man** das auf Deutsch?'
+  - id: e28
+    de: 'Hier **darf man** nicht parken.'
+  - id: e29
+    de: 'Wo **bekommt man** hier gutes Brot?'
+
+choice:
+  # einer, eine, eins
+  - id: c1
+    text: Hast du einen Stift für mich? – Ja, hier ist ___.
+    answer: einer
+    options: [einer, einen, eins, eine]
+  - id: c2
+    text: Ich brauche einen Kuli. Hast du ___?
+    answer: einen
+    options: [einen, einer, eins, eine]
+  - id: c3
+    text: Gibt es hier eine Bank? – Ja, am Hauptplatz ist ___.
+    answer: eine
+    options: [eine, einer, eins, einen]
+  - id: c4
+    text: Ich habe keine Tasche dabei. Kannst du mir ___ geben?
+    answer: eine
+    options: [eine, einer, einen, eins]
+  - id: c5
+    text: Gibt es hier ein Kino? – Ja, in der Innenstadt ist ___.
+    answer: eins
+    options: [eins, ein, einer, keins]
+  - id: c6
+    text: Wir brauchen ein Wörterbuch. – Kein Problem, ich kaufe morgen ___.
+    answer: eins
+    options: [eins, ein, einen, keins]
+  - id: c7
+    text: Fährt hier ein Bus zum Bahnhof? – Ja, gleich kommt ___.
+    answer: einer
+    options: [einer, ein, einen, eins]
+  - id: c8
+    text: Ich habe zwei Regenschirme. Du kannst ___ haben.
+    answer: einen
+    options: [einen, einer, ein, eins]
+  - id: c9
+    text: Ich habe einen Hund. Hast du auch ___?
+    answer: einen
+    options: [einen, einer, ein, eins]
+  # keiner, keine, keins
+  - id: c10
+    text: Hast du einen Termin? – Nein, ich habe ___.
+    answer: keinen
+    options: [keinen, keiner, keins, kein]
+  - id: c11
+    text: Ist noch ein Zimmer frei? – Nein, leider ist ___ mehr frei.
+    answer: keins
+    options: [keins, kein, keiner, eins]
+  - id: c12
+    text: Gibt es hier eine Post? – Nein, hier gibt es ___.
+    answer: keine
+    options: [keine, keiner, keins, keinen]
+  - id: c13
+    text: Kommt heute noch ein Zug? – Nein, heute kommt ___ mehr.
+    answer: keiner
+    options: [keiner, keinen, kein, keins]
+  - id: c14
+    text: Hast du Geschwister? – Nein, ich habe ___.
+    answer: keine
+    options: [keine, keinen, keins, welche]
+  - id: c15
+    text: Brauchst du ein Handtuch? – Nein danke, ich habe schon ___.
+    answer: eins
+    options: [eins, keins, einen, ein]
+  # welche
+  - id: c16
+    text: Wir haben keine Äpfel mehr. – Kein Problem, ich kaufe ___.
+    answer: welche
+    options: [welche, eins, eine, keine]
+  - id: c17
+    text: Hast du Briefmarken? – Ja, ich habe noch ___.
+    answer: welche
+    options: [welche, einer, keine, eins]
+  - id: c18
+    text: Haben wir noch Tomaten? – Ja, im Kühlschrank sind noch ___.
+    answer: welche
+    options: [welche, eine, einer, keine]
+  - id: c19
+    text: Haben wir noch Zucker? – Nein, aber ich kaufe morgen ___.
+    answer: welchen
+    options: [welchen, welcher, welche, welches]
+  - id: c20
+    text: Möchtest du noch Suppe? – Nein danke, ich habe noch ___.
+    answer: welche
+    options: [welche, welchen, welches, welcher]
+  # der, die, das without a noun
+  - id: c21
+    text: Ist der Mantel neu? – Ja, ___ habe ich gestern gekauft.
+    answer: den
+    options: [den, der, dem, die]
+  - id: c22
+    text: Kennst du die Frau dort? – Ja, ___ wohnt neben uns.
+    answer: die
+    options: [die, der, den, das]
+  - id: c23
+    text: Wo ist der Schlüssel? – ___ liegt im Auto.
+    answer: Der
+    options: [Der, Den, Dem, Die]
+  - id: c24
+    text: Gefällt dir das Kleid? – Ja, ___ kaufe ich.
+    answer: das
+    options: [das, den, der, die]
+  - id: c25
+    text: Wie sind die neuen Nachbarn? – ___ sind sehr nett.
+    answer: Die
+    options: [Die, Der, Den, Das]
+  # jemand, niemand, etwas, nichts, alles
+  - id: c26
+    text: Ich habe angerufen, aber ___ war zu Hause.
+    answer: niemand
+    options: [niemand, jemand, nichts, etwas]
+  - id: c27
+    text: Es klingelt. Kannst du bitte aufmachen? Da ist ___ an der Tür.
+    answer: jemand
+    options: [jemand, niemand, man, nichts]
+  - id: c28
+    text: Ich habe Hunger, aber im Kühlschrank ist ___.
+    answer: nichts
+    options: [nichts, nicht, etwas, niemand]
+  - id: c29
+    text: Ich habe Durst. Ich hole mir schnell ___ zu trinken.
+    answer: etwas
+    options: [etwas, nichts, alles, jemand]
+  - id: c30
+    text: ___ ist fertig. Wir können essen.
+    answer: Alles
+    options: [Alles, Alle, Nichts, Niemand]
+  # man
+  - id: c31
+    text: Wie ___ man dieses Wort?
+    answer: schreibt
+    options: [schreibt, schreiben, schreibst, schreibe]
+  - id: c32
+    text: Im Zug ___ man nicht rauchen.
+    answer: darf
+    options: [darf, dürfen, darfst, dürft]
+  - id: c33
+    text: Am Wochenende ___ man oft länger.
+    answer: schläft
+    options: [schläft, schlafen, schläfst, schlafe]
+  - id: c34
+    text: Wo ___ man hier eine Fahrkarte?
+    answer: kauft
+    options: [kauft, kaufen, kaufst, kaufe]
+
+austrianNotes:
+  - id: at1
+    de: 'Ich habe dir gestern ein E-Mail geschickt. – Ich habe **keins** bekommen.'
