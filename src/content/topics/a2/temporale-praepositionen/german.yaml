@@ -1,0 +1,188 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the time phrase the page talks about.
+
+examples:
+  # One example per preposition
+  - id: e1
+    de: 'Ich wohne **seit zwei Jahren** in Wien.'
+  - id: e2
+    de: '**Ab heute** ist das Café auch am Sonntag offen.'
+  - id: e3
+    de: 'Ich bin **bis Freitag** in Salzburg.'
+  - id: e4
+    de: 'Wir fahren **für drei Tage** nach Kärnten.'
+  # seit: since a point in time
+  - id: e5
+    de: 'Ich lerne **seit Oktober** Deutsch.'
+  - id: e6
+    de: 'Es regnet **seit gestern Abend**.'
+  # seit: for a length of time
+  - id: e7
+    de: 'Mein Vater arbeitet **seit zwanzig Jahren** bei der Post.'
+  - id: e8
+    de: 'Wie lange wartest du schon? – **Seit einer halben Stunde**.'
+  # seit + dative
+  - id: e9
+    de: '**Seit wann** kennt ihr euch? – **Seit dem Studium**.'
+  - id: e10
+    de: 'Mein Handy ist **seit einer Woche** kaputt.'
+  # vor (finished) | seit (still going on)
+  - id: e11
+    de: 'Wir sind **vor drei Jahren** nach Graz gezogen.'
+  - id: e12
+    de: 'Wir wohnen **seit drei Jahren** in Graz.'
+  - id: e13
+    de: 'Ich habe **vor einem Monat** mit Yoga angefangen.'
+  - id: e14
+    de: 'Ich mache **seit einem Monat** Yoga.'
+  # ab
+  - id: e15
+    de: '**Ab morgen** fahre ich mit dem Rad zur Arbeit.'
+  - id: e16
+    de: 'Frühstück gibt es **ab sieben Uhr**.'
+  - id: e17
+    de: '**Ab dem 1. Juli** wird das Ticket teurer.'
+  # seit or ab
+  - id: e18
+    de: '**Seit Montag** habe ich eine neue Arbeit.'
+  - id: e19
+    de: '**Ab Montag** habe ich eine neue Arbeit.'
+  # bis
+  - id: e20
+    de: 'Tschüss, **bis morgen**!'
+  - id: e21
+    de: 'Kannst du mir die Fotos **bis Mittwoch** schicken?'
+  # bis zum, bis zur
+  - id: e22
+    de: 'Ich bleibe **bis zum Wochenende** bei meinen Eltern.'
+  - id: e23
+    de: 'Das Angebot gilt nur **bis zum 15. März**.'
+  - id: e24
+    de: 'Es sind noch zehn Minuten **bis zur Pause**.'
+  # für
+  - id: e25
+    de: 'Kannst du mir dein Fahrrad **für einen Tag** leihen?'
+  - id: e26
+    de: 'Wir haben die Wohnung **für ein Jahr** gemietet.'
+  # seit or für
+  - id: e27
+    de: 'Ich bin **seit einer Woche** in Wien.'
+  - id: e28
+    de: 'Ich bin **für eine Woche** in Wien.'
+  # no preposition
+  - id: e29
+    de: 'Ich war **drei Wochen** in Italien.'
+
+choice:
+  - id: c1
+    text: Wir wohnen ___ fünf Jahren in Linz.
+    answer: seit
+    options: [seit, vor, für, ab]
+  - id: c2
+    text: Mein Bruder ist ___ zwei Monaten nach Berlin gezogen.
+    answer: vor
+    options: [vor, seit, für, ab]
+  - id: c3
+    text: Ich lerne ___ Oktober Deutsch, also schon drei Monate.
+    answer: seit
+    options: [seit, ab, vor, für]
+  - id: c4
+    text: Der Kurs fängt nächste Woche an. ___ Montag habe ich jeden Abend Unterricht.
+    answer: Ab
+    options: [Ab, Seit, Für, Im]
+  - id: c5
+    text: Wir fahren im Sommer ___ zwei Wochen ans Meer.
+    answer: für
+    options: [für, seit, vor, ab]
+  - id: c6
+    text: Ich muss heute ___ 19 Uhr arbeiten, dann habe ich frei.
+    answer: bis
+    options: [bis, ab, seit, für]
+  - id: c7
+    text: Tschüss, ___ morgen!
+    answer: bis
+    options: [bis, ab, seit, für]
+  - id: c8
+    text: Ich brauche das Auto nur ___ Mittag, dann kannst du es haben.
+    answer: bis
+    options: [bis, ab, seit, von]
+  - id: c9
+    text: Ich bin ___ einer Woche in Wien und fahre morgen wieder nach Hause.
+    answer: seit
+    options: [seit, für, vor, ab]
+  - id: c10
+    text: Ich bin nächsten Monat ___ eine Woche in Wien.
+    answer: für
+    options: [für, seit, vor, ab]
+  - id: c11
+    text: Wie lange lernst du schon Deutsch? – ___ einem Jahr.
+    answer: Seit
+    options: [Seit, Vor, Für, Ab]
+  - id: c12
+    text: Wann bist du nach Österreich gekommen? – ___ einem Jahr.
+    answer: Vor
+    options: [Vor, Seit, Für, Ab]
+  - id: c13
+    text: Ab ___ 1. März wohne ich in einer neuen Wohnung.
+    answer: dem
+    options: [dem, den, der, das]
+  - id: c14
+    text: Ich bleibe noch ___ Sonntag bei meiner Oma.
+    answer: bis
+    options: [bis, seit, vor, ab]
+  - id: c15
+    text: ___ Prüfung lerne ich jeden Abend.
+    answer: Bis zur
+    options: [Bis zur, Bis zum, Bis die, Bis der]
+  - id: c16
+    text: Am Sonntag schlafe ich oft ___ Mittagessen.
+    answer: bis zum
+    options: [bis zum, bis zur, bis das, bis dem]
+  - id: c17
+    text: Die Ausstellung ist noch ___ 30. April zu sehen.
+    answer: bis zum
+    options: [bis zum, bis den, bis zur, bis dem]
+  - id: c18
+    text: Ich habe seit ___ Woche Kopfschmerzen.
+    answer: einer
+    options: [einer, eine, einem, einen]
+  - id: c19
+    text: Er arbeitet seit ___ Jahr bei uns.
+    answer: einem
+    options: [einem, ein, einen, einer]
+  - id: c20
+    text: Wir kennen uns seit drei ___.
+    answer: Jahren
+    options: [Jahren, Jahre, Jahr, Jahres]
+  - id: c21
+    text: Seit ___ Sommer spiele ich Tennis.
+    answer: dem
+    options: [dem, den, der, das]
+  - id: c22
+    text: Ich fahre für ___ Monat nach Spanien.
+    answer: einen
+    options: [einen, einem, ein, einer]
+  - id: c23
+    text: Wir mieten die Ferienwohnung für drei ___.
+    answer: Tage
+    options: [Tage, Tagen, Tag, Tages]
+  - id: c24
+    text: Ich ___ seit drei Jahren in Graz, und es gefällt mir hier sehr gut.
+    answer: wohne
+    options: [wohne, wohnte, habe gewohnt, werde wohnen]
+  - id: c25
+    text: Lisa ___ seit Montag krank und kommt heute wieder nicht zur Arbeit.
+    answer: ist
+    options: [ist, war, wird, wurde]
+  - id: c26
+    text: Jetzt ist das Freibad noch geschlossen, aber ___ Juni ist es wieder offen.
+    answer: ab
+    options: [ab, seit, für, um]
+  - id: c27
+    text: Wir haben uns ___ einem Jahr auf einer Party kennengelernt.
+    answer: vor
+    options: [vor, seit, für, ab]
+  - id: c28
+    text: Ich mache ___ einem Monat einen Deutschkurs.
+    answer: seit
+    options: [seit, vor, für, ab]
