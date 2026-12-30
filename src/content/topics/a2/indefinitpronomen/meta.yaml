@@ -1,0 +1,61 @@
+level: a2
+category: nouns
+order: 1
+buildsOn: [a1/negation, a1/welcher-dieser]
+sources:
+  - title: 'telc: Einfach gut A2.1 and A2.2, Grammatik (Indefinitpronomen einer, eine, eins, welche, keiner, keine, keins im Nominativ und Akkusativ; alles, etwas, nichts; man + Verb in der 3. Person Singular; Demonstrativpronomen der, die, das ohne Nomen)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a2/documents/pdf/Grammatik_Grammatik_A2.pdf
+  - title: 'Goethe-Institut: Goethe-Zertifikat A2, Prüfungsziele, Inventar Grammatik (Indefinit: man, jemand, niemand, etwas, nichts, alles, welch-; welche für ein Nomen ohne Plural: keine Milch mehr, hast du welche?)'
+    url: https://www.goethe.de/pro/relaunch/prf/de/Pruefungsziele_Testbeschreibung_A2_SD2.pdf
+  - title: 'DVV: A2-Deutschkurs, Themen und Grammatik (Pronomen man; Indefinitpronomen ein- im Nominativ und Akkusativ; alles, etwas, nichts; Demonstrativpronomen der, das, die)'
+    url: https://deutsch.vhs-lernportal.de/wws/bin/4007530-4015506-2-dvv_grammatiklisten_a2.pdf
+  - title: 'Duden: ein (Indefinitpronomen, betont; einer, eine, ein[e]s)'
+    url: https://www.duden.de/rechtschreibung/ein_Pronomen
+  - title: 'Duden: eins (Indefinitpronomen, = ein)'
+    url: https://www.duden.de/rechtschreibung/eins_etwas_irgendeines
+  - title: 'DWDS: einer, eine (Indefinitpronomen)'
+    url: https://www.dwds.de/wb/einer
+  - title: 'Wiktionary: einer (Nominativ Singular Maskulinum der starken Flexion des Indefinitpronomens ein)'
+    url: https://de.wiktionary.org/wiki/einer
+  - title: 'Duden: kein (allein stehend: keiner, keine, kein[e]s)'
+    url: https://www.duden.de/rechtschreibung/kein
+  - title: 'Duden: keiner (Indefinitpronomen, allein stehend)'
+    url: https://www.duden.de/rechtschreibung/keiner
+  - title: 'Duden: welcher (Indefinitpronomen, steht für ein vorher genanntes Substantiv, unbestimmte Menge: Geld → welches, Zigaretten → welche)'
+    url: https://www.duden.de/rechtschreibung/welcher_Indefinitpronomen
+  - title: 'DWDS: welcher (Indefinitpronomen, unbestimmte Menge: Salz → welches, Kaffee → welchen, Zigaretten → welche)'
+    url: https://www.dwds.de/wb/welcher
+  - title: 'Duden: der, die, das (Demonstrativpronomen, selbstständig statt des Personalpronomens, umgangssprachlich: suchst du deinen Bruder? Der kommt gleich)'
+    url: https://www.duden.de/rechtschreibung/der_Demonstrativpronomen
+  - title: 'DWDS: der, die, das (Demonstrativpronomen, substantivisch, verweist auf eine vorher genannte Person oder Sache; umgangssprachlich, besonders mit Bezug auf Personen)'
+    url: https://www.dwds.de/wb/der
+  - title: 'Duden: jemand (Akkusativ jemanden, auch jemand)'
+    url: https://www.duden.de/rechtschreibung/jemand
+  - title: 'DWDS: jemand (Indefinitpronomen; ich warte auf jemand, jemanden)'
+    url: https://www.dwds.de/wb/jemand
+  - title: 'Duden: niemand (Akkusativ niemanden oder niemand)'
+    url: https://www.duden.de/rechtschreibung/niemand
+  - title: 'DWDS: niemand (Indefinitpronomen)'
+    url: https://www.dwds.de/wb/niemand
+  - title: 'Duden: etwas (Indefinitpronomen)'
+    url: https://www.duden.de/rechtschreibung/etwas
+  - title: 'DWDS: etwas (Indefinitpronomen)'
+    url: https://www.dwds.de/wb/etwas
+  - title: 'Duden: nichts (Indefinitpronomen)'
+    url: https://www.duden.de/rechtschreibung/nichts
+  - title: 'DWDS: nichts (Indefinitpronomen, indeklinabel)'
+    url: https://www.dwds.de/wb/nichts
+  - title: 'Duden: all (allein stehend: alles in Ordnung, das ist alles)'
+    url: https://www.duden.de/rechtschreibung/all
+  - title: 'DWDS: all (alles, alle)'
+    url: https://www.dwds.de/wb/all
+  - title: 'Duden: man (Indefinitpronomen im Nominativ; zu den gebeugten Fällen ein)'
+    url: https://www.duden.de/rechtschreibung/man_jemand
+  - title: 'DWDS: man (Indefinitpronomen, im Nominativ; die Leute, irgendjemand)'
+    url: https://www.dwds.de/wb/man
+  - title: 'Duden: E-Mail (die, auch, besonders süddeutsch, österreichisch, schweizerisch: das E-Mail)'
+    url: https://www.duden.de/rechtschreibung/E_Mail
+  - title: 'DWDS: E-Mail (Femininum; Nebenform besonders A, CH: Neutrum)'
+    url: https://www.dwds.de/wb/E-Mail
+  - title: 'Atlas zur deutschen Alltagssprache, Runde 4, Genus: E-Mail in Deutschland fast ausschließlich die, in Österreich die und das'
+    url: https://www.atlas-alltagssprache.de/runde-4/f24a-g/

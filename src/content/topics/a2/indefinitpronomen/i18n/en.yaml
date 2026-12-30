@@ -1,0 +1,106 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: Do you need a pen? – Thanks, I've already got one.
+  e2: Is there a chemist's here? – Yes, there's one just ahead.
+  e3: Is there a free seat here? – Yes, there's still one at the back.
+  e4: I haven't got an umbrella. Have you got one?
+  e5: Is there a toilet here? – Yes, there's one on the first floor.
+  e6: I need a stamp. – Wait, I've got one.
+  e7: Is there a café near here? – Yes, there's one just round the corner.
+  e8: We need a taxi. – No problem, I'll call one.
+  e9: Is there another bus to Linz today? – No, there are no more today.
+  e10: Have you got a car? – No, I haven't got one.
+  e11: I wanted to buy a newspaper, but there were none left.
+  e12: Have you got children? – No, I haven't got any.
+  e13: We haven't got any eggs left. – I'll buy some today.
+  e14: I need stamps. – There are still some in the drawer.
+  e15: Is there any milk left? – Yes, there's still some in the fridge.
+  e16: I'm making coffee. Would you like some too?
+  e17: Where's my key? – It's on the table.
+  e18: Your rucksack is nice! – Thanks, I bought it in Graz.
+  e19: Do you know Ms Berger? – Yes, I know her well.
+  e20: Are you taking the shoes? – No, they're too small for me.
+  e21: Can someone help me?
+  e22: I rang the bell, but no one opened the door.
+  e23: I don't know anyone in Vienna yet.
+  e24: I'm hungry. Is there anything to eat?
+  e25: Thanks, I don't need anything.
+  e26: Have you packed everything? – Yes, we can go.
+  e27: How do you say that in German?
+  e28: You can't park here.
+  e29: Where can you get good bread around here?
+
+choice:
+  c1:
+    why: '*Stift* is masculine (*der Stift*), and the pronoun is the subject of *ist*. Where the article is *ein*, the masculine pronoun takes the ending of *der*: *einer*.'
+  c2:
+    why: '*Kuli* (pen) is masculine, and it is what *du* has, so it is the object. Masculine accusative: *einen*, as with the article.'
+  c3:
+    why: '*Bank* is feminine (*die Bank*). The feminine pronoun is *eine*, the same as the article.'
+  c4:
+    why: '*Tasche* is feminine (*die Tasche*), and it is what you give, the object. Feminine forms do not change in the accusative: *eine*.'
+  c5:
+    why: '*Kino* is neuter (*das Kino*). Where the article is *ein*, the neuter pronoun takes the ending of *das*: *eins*. *ein* alone cannot stand for a noun.'
+  c6:
+    why: '*Wörterbuch* is neuter (*das Wörterbuch*). Neuter forms do not change in the accusative, so the pronoun is *eins*, not *ein*.'
+  c7:
+    why: '*Bus* is masculine (*der Bus*), and the bus is what comes, the subject. Masculine nominative pronoun: *einer*. *einen* is only for the object.'
+  c8:
+    why: '*Regenschirm* is masculine, and you can have one of the two, so it is the object of *haben*. Masculine accusative: *einen*.'
+  c9:
+    why: '*Hund* is masculine (*der Hund*), and it is what *du* has, the object. Masculine accusative: *einen*.'
+  c10:
+    why: '*Termin* (appointment) is masculine, and it is the object of *haben*. *keiner* has the endings of *einer*, so the masculine accusative is *keinen*.'
+  c11:
+    why: '*Zimmer* is neuter (*das Zimmer*), and it is the subject of *ist*. The neuter pronoun is *keins*. *kein* alone cannot stand for a noun.'
+  c12:
+    why: '*Post* is feminine (*die Post*). After *es gibt* comes the accusative, and feminine forms do not change: *keine*.'
+  c13:
+    why: '*Zug* is masculine (*der Zug*), and the train is what comes, the subject. Masculine nominative: *keiner*.'
+  c14:
+    why: '*Geschwister* (brothers and sisters) is plural, and the answer starts with *Nein*. The plural of *keiner* is *keine*. *welche* would mean you have some.'
+  c15:
+    why: '*Handtuch* (towel) is neuter, and you already have one, so the answer is positive: *eins*. *keins* means you have none, which does not fit *schon* (already).'
+  c16:
+    why: '*Äpfel* is plural, and *ein* has no plural. So the pronoun for "some apples" is *welche*. *keine* would mean you buy none.'
+  c17:
+    why: '*Briefmarken* is plural, and the answer is *Ja*. The plural pronoun for "some" is *welche*. *keine* would mean you have none.'
+  c18:
+    why: '*sind* shows that the pronoun is plural, and the answer is *Ja*: there are some tomatoes. Plural "some": *welche*.'
+  c19:
+    why: '*Zucker* (sugar) is masculine (*der Zucker*) and has no plural here, and it is what you buy, the object. *welch-* then takes the ending of *den*: *welchen*.'
+  c20:
+    why: '*Suppe* (soup) is feminine (*die Suppe*). *noch Suppe* has no article, so it means an amount of soup. *welch-* takes the ending of *die*: *welche*.'
+  c21:
+    why: 'The pronoun stands for *der Mantel* (coat). *ich* is the subject, so the coat is what you bought, the object. Masculine accusative: *den*, although the question has *der*.'
+  c22:
+    why: 'The pronoun stands for *die Frau*, and she is the one who lives next door, the subject. Feminine: *die*.'
+  c23:
+    why: 'The pronoun stands for *der Schlüssel*, and the key is what lies in the car, the subject. Masculine nominative: *der*.'
+  c24:
+    why: 'The pronoun stands for *das Kleid* (dress). *ich* is the subject, so the dress is the object. Neuter does not change in the accusative: *das*.'
+  c25:
+    why: 'The pronoun stands for *die Nachbarn*, which is plural, and it is the subject of *sind*. Plural: *die*.'
+  c26:
+    why: 'The phone call did not reach anyone: *aber* shows that nobody was there. So it is *niemand* (no one). *nichts* and *etwas* are for things, not people.'
+  c27:
+    why: 'The bell rings, so a person is at the door: *jemand* (someone). *niemand* would mean nobody is there, and *man* means people in general.'
+  c28:
+    why: 'You are hungry, *aber* (but) the fridge has nothing in it: *nichts*. *nicht* means "not" and cannot stand for a thing.'
+  c29:
+    why: 'You are thirsty, so you get yourself something to drink: *etwas*. *nichts* would mean you get nothing, and *jemand* is for people, not things.'
+  c30:
+    why: 'Everything is ready, so you can eat: *alles*. *alles* takes a singular verb (*ist*). *alle* means everyone and takes a plural verb (*sind*).'
+  c31:
+    why: '*man* takes the verb form of *er*, *sie* and *es*: *er schreibt*, so *man schreibt*.'
+  c32:
+    why: '*man* takes the verb form of *er*. For the modal verb *dürfen*, that form is *darf*, with no *-t*.'
+  c33:
+    why: '*man* takes the verb form of *er*. *schlafen* has a vowel change with *er*: *er schläft*, so *man schläft*.'
+  c34:
+    why: '*man* takes the verb form of *er*, *sie* and *es*: *er kauft*, so *man kauft*.'
+
+austrianNotes:
+  at1: I sent you an e-mail yesterday. – I haven't received one.
