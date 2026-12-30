@@ -42,9 +42,9 @@ choice:
   c4:
     why: '*Tasche* is feminine (*die Tasche*), and it is what you give, the object. Feminine forms do not change in the accusative: *eine*.'
   c5:
-    why: '*Kino* is neuter (*das Kino*). Where the article is *ein*, the neuter pronoun takes the ending of *das*: *eins*. *ein* alone cannot stand for a noun.'
+    why: '*Kino* is neuter (*das Kino*). Where the article is *ein*, the neuter pronoun takes the ending of *das*: *eins*. *ein* alone cannot stand for a noun, and *keins* (none) does not fit after *Ja*.'
   c6:
-    why: '*Wörterbuch* is neuter (*das Wörterbuch*). Neuter forms do not change in the accusative, so the pronoun is *eins*, not *ein*.'
+    why: '*Wörterbuch* is neuter (*das Wörterbuch*). Neuter forms do not change in the accusative, so the pronoun is *eins*, not *ein*. *keins* (none) does not fit after *Kein Problem*.'
   c7:
     why: '*Bus* is masculine (*der Bus*), and the bus is what comes, the subject. Masculine nominative pronoun: *einer*. *einen* is only for the object.'
   c8:
@@ -54,7 +54,7 @@ choice:
   c10:
     why: '*Termin* (appointment) is masculine, and it is the object of *haben*. *keiner* has the endings of *einer*, so the masculine accusative is *keinen*.'
   c11:
-    why: '*Zimmer* is neuter (*das Zimmer*), and it is the subject of *ist*. The neuter pronoun is *keins*. *kein* alone cannot stand for a noun.'
+    why: '*Zimmer* is neuter (*das Zimmer*), and it is the subject of *ist*. The neuter pronoun is *keins*. *kein* alone cannot stand for a noun, and *eins* (one) does not fit after *Nein*.'
   c12:
     why: '*Post* is feminine (*die Post*). After *es gibt* comes the accusative, and feminine forms do not change: *keine*.'
   c13:
