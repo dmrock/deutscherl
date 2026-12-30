@@ -80,9 +80,9 @@ choice:
   c23:
     why: 'After *für* comes the accusative, so the plural stays *Tage*, with no extra *-n*. *Tagen* is the dative.'
   c24:
-    why: 'You still live in Graz, so with *seit* German uses the present tense: *Ich wohne seit drei Jahren in Graz*.'
+    why: 'The question is about now (*wohnst*), and you still live in Graz. With *seit*, German uses the present tense: *Ich wohne seit drei Jahren hier*.'
   c25:
-    why: 'Lisa is still ill today, so with *seit* German uses the present tense: *Lisa ist seit Montag krank*.'
+    why: 'The question is about today, and Lisa is still ill. With *seit*, German uses the present tense: *Sie ist seit Montag krank*.'
   c26:
     why: 'The pool opens in June, and now it is still closed: *ab Juni*. *seit Juni* would mean it is already open.'
   c27:

@@ -167,11 +167,11 @@ choice:
     answer: Tage
     options: [Tage, Tagen, Tag, Tages]
   - id: c24
-    text: Ich ___ seit drei Jahren in Graz, und es gefällt mir hier sehr gut.
+    text: Wie lange wohnst du schon in Graz? – Ich ___ seit drei Jahren hier.
     answer: wohne
     options: [wohne, wohnte, habe gewohnt, werde wohnen]
   - id: c25
-    text: Lisa ___ seit Montag krank und kommt heute wieder nicht zur Arbeit.
+    text: Wo ist Lisa heute? – Sie ___ seit Montag krank.
     answer: ist
     options: [ist, war, wird, wurde]
   - id: c26
