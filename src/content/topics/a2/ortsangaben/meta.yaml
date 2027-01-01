@@ -1,0 +1,101 @@
+level: a2
+category: cases
+order: 4
+buildsOn: [a1/dativ]
+sources:
+  - title: 'Goethe-Institut: Goethe-Zertifikat A2, Prüfungsziele und Testbeschreibung (Inventare, Präposition lokal: an, auf, aus, bei, in, nach, von, von … nach, zu, gegenüber + Dativ as A2 only; am Meer / an den See fahren, auf dem Marktplatz, aus Italien, bei Familie Müller, nach Paris / nach Deutschland fahren, von der Arbeit / vom Arzt kommen; Notionen: Woher? Aus der Ukraine / Aus Prag / Vom Arzt; Wohin? Nach Hause / Zur Arbeit / In die Schule / Zu Susi / Auf die Bank / Ans Meer / Nach Österreich; Wo wohnst du? In Köln; Wortliste: vorbei (an einer Kirche vorbei) and gegenüber (genau gegenüber) as A2 only, durch die Breite Straße)'
+    url: https://www.goethe.de/pro/relaunch/prf/de/Pruefungsziele_Testbeschreibung_A2_SD2.pdf
+  - title: 'ÖIF: A2-Einstufungsmatrix modular (Präpositionen: temporal, lokal)'
+    url: https://www.integrationsfonds.at/fileadmin/user_upload/A2_OEIF-Einstufungsmatrix_modular.pdf
+  - title: 'DVV: A2-Deutschkurs, Themen und Grammatik (2019) (L2 Unterwegs: Weg- und Lagebeschreibung; Präpositionen lokal: bei, zu, nach und Wechselpräpositionen mit Dativ)'
+    url: https://deutsch.vhs-lernportal.de/wws/bin/4007530-4015506-2-dvv_grammatiklisten_a2.pdf
+  - title: 'Hueber: Menschen A2.2 Kursbuch (2020), Muster Modul 6 (lokale Präpositionen gegenüber von, an … vorbei + Dativ, durch + Akkusativ; am Frühstücksraum vorbei, durch die Empfangshalle, gegenüber vom Schwimmbad)'
+    url: https://shop.hueber.de/media/hueber_dateien/Internet_Muster/Red1/9783195619028_Muster.pdf
+  - title: 'telc: Einfach gut A2.1, Grammatik (lokale Präpositionen: Wechselpräpositionen with Wohin? + Akkusativ and Wo? + Dativ; ins Wohnzimmer, im Flur)'
+    url: https://www.telc.net/ebook/demo/einfach-gut-digital/a2/documents/pdf/Grammatik_Grammatik_A2.pdf
+  - title: 'Lingoda: Wo, wohin, woher (Wohin fliegt ihr? In die USA; Nach München; Woher? aus for a place, von for a person or a general direction, both with the dative)'
+    url: https://www.lingoda.com/blog/en/woher-wo-wohin/
+  - title: 'Studyflix: Lokale Präpositionen (nach for goals without an article, cities and countries: nach Berlin, nach Italien; never nach with an article: in die Schweiz; zu for people and institutions: zum Arzt, zu meiner Freundin; Woher? always with the dative)'
+    url: https://studyflix.de/deutsch/lokale-prapositionen-7448
+  - title: 'DWDS: nach (Richtung, with place names and with country names used without an article: nach Berlin, nach Italien fahren; landschaftlich also before an article and with people: nach der Post gehen, nach der Schwester fahren)'
+    url: https://www.dwds.de/wb/nach
+  - title: 'Duden: nach (Präposition: Ziel, nach Amerika fliegen, nach Hause gehen; landschaftlich nach (zur) Oma gehen)'
+    url: https://www.duden.de/rechtschreibung/nach_zu_hin_entsprechend
+  - title: 'Goethe-Institut: Deutsch online A1, Redemittel und Grammatik 17 (nach with cities and countries without an article; in den Iran, in die Schweiz, in die USA for countries with an article)'
+    url: https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_17.pdf
+  - title: 'Duden: in (mit Dativ: sie wohnt in Berlin; mit Akkusativ, Ziel im Innern: in die Stadt fahren)'
+    url: https://www.duden.de/rechtschreibung/in_innen
+  - title: 'DWDS: in (mit Dativ: Lage; mit Akkusativ: Richtung)'
+    url: https://www.dwds.de/wb/in
+  - title: 'Duden: aus (Richtung von innen nach außen: aus dem Haus gehen; Herkunft: sie kommt aus Hamburg)'
+    url: https://www.duden.de/rechtschreibung/aus_Praeposition
+  - title: 'DWDS: aus (Richtung von innen nach außen; Herkunft)'
+    url: https://www.dwds.de/wb/aus
+  - title: 'Duden: zu (Richtung auf ein Ziel: das Kind läuft zu seiner Mutter, er kommt morgen zu mir; zu before place names for in is veraltet)'
+    url: https://www.duden.de/rechtschreibung/zu_Praeposition
+  - title: 'DWDS: zu (Ziel einer Bewegung, not before geographical names; der Weg zum Bahnhof; a person or a shop as the goal; visiting an institution)'
+    url: https://www.dwds.de/wb/zu
+  - title: 'Duden: bei (im Wohn- oder Lebensbereich von jemandem; in der Nähe von: Bernau bei Berlin)'
+    url: https://www.duden.de/rechtschreibung/bei
+  - title: 'DWDS: bei (räumlich: bei jmdm. wohnen, schlafen; beim Arzt lange warten müssen; beim Bäcker Brötchen holen)'
+    url: https://www.dwds.de/wb/bei
+  - title: 'Duden: von (räumlicher Ausgangspunkt: der Zug kommt von Berlin; von hier bis zum Bahnhof)'
+    url: https://www.duden.de/rechtschreibung/von_aus_ab_durch_per_seitens
+  - title: 'DWDS: von (ein Ort, eine Person als Ausgangspunkt einer Bewegung; vom Bahnhof bis zum Stadtzentrum)'
+    url: https://www.dwds.de/wb/von
+  - title: 'Duden: an (mit Akkusativ: Richtung; mit Dativ: Lage, Nähe: Trier liegt an der Mosel)'
+    url: https://www.duden.de/rechtschreibung/an_Praeposition
+  - title: 'DWDS: Meer (am Meer sein, wohnen; ans Meer fahren, reisen)'
+    url: https://www.dwds.de/wb/Meer
+  - title: 'Duden: Markt (die Bauern bringen ihr Gemüse auf den Markt; auf dem Markt herrscht großes Gedränge; auf den, zum Markt gehen; also short for Supermarkt)'
+    url: https://www.duden.de/rechtschreibung/Markt
+  - title: 'DWDS: Markt (sie gingen auf den Markt, zum Markt; etw. auf dem Markt kaufen, vom Markt mitbringen)'
+    url: https://www.dwds.de/wb/Markt
+  - title: 'Duden: Arzt (zum Arzt gehen)'
+    url: https://www.duden.de/rechtschreibung/Arzt
+  - title: 'DWDS: Arzt (zum Arzt gehen)'
+    url: https://www.dwds.de/wb/Arzt
+  - title: 'Duden: Bahnhof (jemanden am Bahnhof abholen)'
+    url: https://www.duden.de/rechtschreibung/Bahnhof
+  - title: 'DWDS: Bahnhof (am Bahnhof sein, jmdn. am Bahnhof erwarten, vom Bahnhof abholen, zum Bahnhof bringen)'
+    url: https://www.dwds.de/wb/Bahnhof
+  - title: 'Duden: Friseur (der; zum Friseur gehen)'
+    url: https://www.duden.de/rechtschreibung/Friseur
+  - title: 'DWDS: Friseur (Maskulinum; zum Friseur gehen; beim Friseur die Haare schneiden lassen)'
+    url: https://www.dwds.de/wb/Friseur
+  - title: 'Duden: Schweiz (die Schweiz; Genitiv: der Schweiz)'
+    url: https://www.duden.de/rechtschreibung/Schweiz
+  - title: 'Duden: Türkei (die Türkei; Genitiv: der Türkei)'
+    url: https://www.duden.de/rechtschreibung/Tuerkei
+  - title: 'Duden: USA (Pluralwort, nur im Plural)'
+    url: https://www.duden.de/rechtschreibung/USA
+  - title: 'Duden: Haus (zu Haus[e], nach Haus[e], von zu Haus[e])'
+    url: https://www.duden.de/rechtschreibung/Haus
+  - title: 'DWDS: Haus (zu Hause, nach Hause; von zu Hause weggegangen)'
+    url: https://www.dwds.de/wb/Haus
+  - title: 'Duden: durch (Präposition mit Akkusativ: durch die Tür gehen, durch den Park bummeln)'
+    url: https://www.duden.de/rechtschreibung/durch_mittels
+  - title: 'DWDS: durch (Präposition mit Akkusativ)'
+    url: https://www.dwds.de/wb/durch
+  - title: 'Duden: vorbei (sind wir schon an Karlsruhe vorbei?)'
+    url: https://www.duden.de/rechtschreibung/vorbei
+  - title: 'DWDS: vorbei (an, bei diesem Haus vorbei; an seinem Vater vorbei)'
+    url: https://www.dwds.de/wb/vorbei
+  - title: 'Duden: gegenüber (Präposition mit Dativ: gegenüber dem Rathaus, auch dem Rathaus gegenüber)'
+    url: https://www.duden.de/rechtschreibung/gegenueber_Praeposition
+  - title: 'Duden: gegenüber (Adverb) (Ludwigshafen liegt gegenüber von Mannheim; seine Eltern wohnen schräg gegenüber)'
+    url: https://www.duden.de/rechtschreibung/gegenueber_Adverb
+  - title: 'DWDS: gegenüber (mit Dativ, meist nachgestellt, gelegentlich vorangestellt; gegenüber von is standard before names without an article and colloquial with nouns that take an article; as an adverb: auf der anderen Seite)'
+    url: https://www.dwds.de/wb/gegen%C3%BCber
+  - title: 'Variantengrammatik des Standarddeutschen: Auf / in (den) Urlaub gehen / fahren (auf Urlaub is the majority form in A-mitte, A-ost and A-südost and common in A-west; in D in den Urlaub, also in Urlaub)'
+    url: https://mediawiki.ids-mannheim.de/VarGra/index.php?title=Auf_/_in_(den)_Urlaub_gehen_/_fahren
+  - title: 'Variantengrammatik des Standarddeutschen: Auf / im / in Urlaub sein (in A mostly auf Urlaub sein; in D im Urlaub sein)'
+    url: https://mediawiki.ids-mannheim.de/VarGra/index.php?title=Auf_/_im_/_in_Urlaub_sein
+  - title: 'Duden: Urlaub (in Urlaub gehen, fahren; auf, in, im Urlaub sein)'
+    url: https://www.duden.de/rechtschreibung/Urlaub
+  - title: 'APA Science: "Auf" statt "in Urlaub": Wie sich Sprachen in Österreich beeinflussen (interview with Stephan Elspaß, Universität Salzburg, and Stefan Michael Newerkla, Universität Wien: many people in Austria go auf Urlaub, not in Urlaub)'
+    url: https://science.apa.at/power-search/15835992166538776748
+  - title: 'Variantengrammatik des Standarddeutschen: Am / auf dem Markt (in A mostly am Markt; elsewhere auf dem Markt)'
+    url: https://mediawiki.ids-mannheim.de/VarGra/index.php?title=Am_/_auf_dem_Markt
+  - title: 'DiÖ (SFB Deutsch in Österreich, Universität Wien): Kontraktion von Präposition und definitem Artikel (am / auf dem Markt; am for auf dem with the dative counts as Austrian standard, citing Ebner 2008; rejected with the accusative)'
+    url: https://wiki.dioe.at/books/kontaktph%C3%A4nomene/page/kontraktion-von-pr%C3%A4position-und-definitem-artikel
