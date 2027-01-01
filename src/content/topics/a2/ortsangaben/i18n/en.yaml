@@ -57,7 +57,7 @@ choice:
   c11:
     why: 'The station is the goal of the drive, so it is *zu*: *zu dem* becomes *zum*. *nach* is for cities and countries without an article.'
   c12:
-    why: 'You meet somewhere (*Wo?*). For the station that is *am Bahnhof*. *zum Bahnhof* and *ans* are for going there.'
+    why: 'You meet somewhere (*Wo?*). For the station that is *am Bahnhof*. *zum Bahnhof* is for going there. *ans* is *an das*, which does not fit *der Bahnhof*: it is masculine.'
   c13:
     why: 'You come from the station (*Woher?*). For the station, that is *von*: *von dem* becomes *vom*. *am* and *im* answer *Wo?*.'
   c14:
@@ -91,7 +91,7 @@ choice:
   c28:
     why: '*gegenüber* takes the dative. *der Bahnhof* is masculine: *gegenüber dem Bahnhof*.'
   c29:
-    why: '*gegenüber* takes the dative. *die Post* is feminine: *gegenüber der Post*. *die* is the accusative.'
+    why: '*gegenüber* takes the dative. *die Post* is feminine: *gegenüber der Post*. *die* is the accusative, and *den* and *das* are not feminine.'
 
 austrianNotes:
   at1: I always buy my vegetables at the market.

@@ -188,7 +188,7 @@ choice:
   - id: c29
     text: Wo ist die Bushaltestelle? – Direkt ___ Post.
     answer: gegenüber der
-    options: [gegenüber der, gegenüber die, durch die, an die]
+    options: [gegenüber der, gegenüber die, gegenüber den, gegenüber das]
 
 austrianNotes:
   - id: at1
