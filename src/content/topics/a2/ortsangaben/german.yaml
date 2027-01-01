@@ -1,0 +1,197 @@
+# German content of the topic, shared by every locale (`.claude/rules/content.md`).
+# In examples, **…** marks the place phrase the page talks about.
+
+examples:
+  # Wohin? | Wo? | Woher?
+  - id: e1
+    de: 'Wohin fährst du am Wochenende? – **Nach Graz**.'
+  - id: e2
+    de: 'Wo wohnt deine Schwester? – **In Graz**.'
+  - id: e3
+    de: 'Woher kommt deine Kollegin? – **Aus Graz**.'
+  # Cities and countries without an article: nach, in, aus
+  - id: e4
+    de: 'Nächste Woche fliegen wir **nach Spanien**.'
+  - id: e5
+    de: 'Mein Mann kommt **aus Polen**.'
+  # Countries with an article
+  - id: e6
+    de: 'Im Sommer fahren wir **in die Schweiz**.'
+  - id: e7
+    de: 'Meine Cousine studiert **in den USA**.'
+  # Going inside: in, in, aus
+  - id: e8
+    de: 'Gehen wir heute Abend **ins Kino**?'
+  - id: e9
+    de: 'Ich war gestern **im Kino**.'
+  - id: e10
+    de: 'Die Leute kommen gerade **aus dem Kino**.'
+  # The place as a goal: zu, an, von
+  - id: e11
+    de: 'Ich bringe dich **zum Bahnhof**.'
+  - id: e12
+    de: 'Ich warte **am Bahnhof** auf dich.'
+  - id: e13
+    de: 'Ich komme gerade **vom Bahnhof**.'
+  # People: zu, bei, von
+  - id: e14
+    de: 'Ich muss morgen **zum Zahnarzt**.'
+  - id: e15
+    de: 'Lena ist gerade **beim Friseur**.'
+  - id: e16
+    de: 'Um fünf kommt Jonas **vom Arzt** zurück.'
+  - id: e17
+    de: 'Am Sonntag fahren wir **zu meinen Eltern**.'
+  - id: e18
+    de: 'Ich wohne noch **bei meinen Eltern**.'
+  - id: e19
+    de: 'Ich komme gerade **von Anna**.'
+  # Water: an, an, von
+  - id: e20
+    de: 'Im August fahren wir **ans Meer**.'
+  - id: e21
+    de: 'Meine Großeltern wohnen **am Meer**.'
+  - id: e22
+    de: 'Kommst du mit **an den See**?'
+  # The market: auf, auf, von
+  - id: e23
+    de: 'Am Samstag gehe ich **auf den Markt**.'
+  - id: e24
+    de: 'Ich kaufe Obst und Gemüse **auf dem Markt**.'
+  - id: e25
+    de: 'Die Äpfel hier sind **vom Markt**.'
+  # On the way: durch, an … vorbei, gegenüber
+  - id: e26
+    de: 'Wir gehen **durch den Park** nach Hause.'
+  - id: e27
+    de: 'Der Zug fährt **durch einen langen Tunnel**.'
+  - id: e28
+    de: 'Gehen Sie **an der Kirche vorbei** und dann links.'
+  - id: e29
+    de: 'Die Apotheke ist **gegenüber dem Bahnhof**.'
+  - id: e30
+    de: 'Wo ist die Post? – Gleich **gegenüber**.'
+
+choice:
+  - id: c1
+    text: Morgen fliegt meine Freundin ___ Berlin. Sie besucht dort ihre Eltern.
+    answer: nach
+    options: [nach, zu, in, aus]
+  - id: c2
+    text: Ich wohne seit drei Jahren ___ Linz.
+    answer: in
+    options: [in, nach, im, aus]
+  - id: c3
+    text: Woher kommt dein Kollege? – ___ Kroatien. Er ist in Zagreb geboren.
+    answer: Aus
+    options: [Aus, Nach, In, Zu]
+  - id: c4
+    text: Im Juli fahren wir ___ Schweiz.
+    answer: in die
+    options: [in die, nach, in den, zur]
+  - id: c5
+    text: Mein Cousin studiert ___ USA.
+    answer: in den
+    options: [in den, in die, nach, aus den]
+  - id: c6
+    text: Mein Nachbar ist in Ankara geboren. Er kommt ___ Türkei.
+    answer: aus der
+    options: [aus der, aus, aus die, in der]
+  - id: c7
+    text: Ich lebe seit einem Jahr ___ Schweiz.
+    answer: in der
+    options: [in der, in die, nach der, aus der]
+  - id: c8
+    text: Heute Abend gehen wir ___ Kino. Kommst du mit?
+    answer: ins
+    options: [ins, im, in den, in die]
+  - id: c9
+    text: Ich war gestern Abend ___ Theater.
+    answer: im
+    options: [im, ins, in den, in der]
+  - id: c10
+    text: Wann kommst du endlich ___ Bad? Ich will auch duschen.
+    answer: aus dem
+    options: [aus dem, aus das, aus der, im]
+  - id: c11
+    text: Ich bringe dich mit dem Auto ___ Bahnhof.
+    answer: zum
+    options: [zum, nach, am, beim]
+  - id: c12
+    text: Wir treffen uns um acht ___ Bahnhof.
+    answer: am
+    options: [am, zum, ans, nach]
+  - id: c13
+    text: Ich komme gerade ___ Bahnhof und bin in fünf Minuten bei dir.
+    answer: vom
+    options: [vom, am, im, nach]
+  - id: c14
+    text: Ich habe Fieber und gehe heute noch ___ Ärztin.
+    answer: zur
+    options: [zur, zum, bei der, nach]
+  - id: c15
+    text: Wo ist Paul? – Er ist gerade ___ Friseur.
+    answer: beim
+    options: [beim, bei, vom, im]
+  - id: c16
+    text: Woher kommst du? – ___ Arzt. Ich hatte einen Termin.
+    answer: Vom
+    options: [Vom, Aus dem, Beim, Zum]
+  - id: c17
+    text: Am Wochenende fahre ich ___ meiner Oma.
+    answer: zu
+    options: [zu, bei, zur, von]
+  - id: c18
+    text: Ich schlafe heute ___ Anna. Ihre Wohnung ist näher.
+    answer: bei
+    options: [bei, zu, beim, zum]
+  - id: c19
+    text: Ich komme gerade ___ Lukas. Wir haben zusammen gelernt.
+    answer: von
+    options: [von, aus, bei, in]
+  - id: c20
+    text: Willst du am Wochenende mit uns ___ See fahren?
+    answer: an den
+    options: [an den, ans, nach, beim]
+  - id: c21
+    text: Meine Eltern haben ein kleines Haus ___ Meer.
+    answer: am
+    options: [am, ans, an der, nach]
+  - id: c22
+    text: Ich muss noch schnell ___ Markt. Soll ich dir Obst mitbringen?
+    answer: auf den
+    options: [auf den, auf dem, auf das, nach]
+  - id: c23
+    text: Woher kommst du mit der großen Tasche? – ___ Markt.
+    answer: Vom
+    options: [Vom, Auf den, Auf dem, Zum]
+  - id: c24
+    text: Wann kommst du heute ___ Hause?
+    answer: nach
+    options: [nach, zu, bei, in]
+  - id: c25
+    text: Der kürzeste Weg zum Bahnhof führt ___ Park.
+    answer: durch den
+    options: [durch den, durch dem, im, durch die]
+  - id: c26
+    text: Gehen Sie hier geradeaus und dann ___ Rathaus vorbei.
+    answer: am
+    options: [am, ans, zum, durch das]
+  - id: c27
+    text: Jeden Morgen fahre ich an ___ Schule vorbei.
+    answer: der
+    options: [der, die, dem, den]
+  - id: c28
+    text: Unser Hotel liegt gleich gegenüber ___ Bahnhof.
+    answer: dem
+    options: [dem, den, das, der]
+  - id: c29
+    text: Wo ist die Bushaltestelle? – Direkt ___ Post.
+    answer: gegenüber der
+    options: [gegenüber der, gegenüber die, durch die, an die]
+
+austrianNotes:
+  - id: at1
+    de: 'Ich kaufe mein Gemüse immer **am Markt**.'
+  - id: at2
+    de: 'Nächste Woche fahren wir **auf Urlaub**.'

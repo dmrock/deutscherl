@@ -1,0 +1,98 @@
+# English translations and explanations for german.yaml, keyed by item id.
+# *word* marks a German word inside the text.
+
+examples:
+  e1: Where are you going at the weekend? – To Graz.
+  e2: Where does your sister live? – In Graz.
+  e3: Where is your colleague from? – From Graz.
+  e4: Next week we're flying to Spain.
+  e5: My husband is from Poland.
+  e6: In the summer we're going to Switzerland.
+  e7: My cousin is studying in the USA.
+  e8: Shall we go to the cinema tonight?
+  e9: I was at the cinema yesterday.
+  e10: People are just coming out of the cinema.
+  e11: I'll take you to the station.
+  e12: I'll wait for you at the station.
+  e13: I've just come from the station.
+  e14: I have to go to the dentist tomorrow.
+  e15: Lena is at the hairdresser's right now.
+  e16: Jonas is coming back from the doctor's at five.
+  e17: On Sunday we're going to my parents'.
+  e18: I still live with my parents.
+  e19: I've just come from Anna's.
+  e20: In August we're going to the seaside.
+  e21: My grandparents live by the sea.
+  e22: Are you coming to the lake with us?
+  e23: On Saturday I'm going to the market.
+  e24: I buy fruit and vegetables at the market.
+  e25: These apples are from the market.
+  e26: We walk home through the park.
+  e27: The train goes through a long tunnel.
+  e28: Go past the church and then turn left.
+  e29: The chemist's is opposite the station.
+  e30: Where is the post office? – Just across the street.
+
+choice:
+  c1:
+    why: 'Berlin is a city, and cities have no article. Going there is *nach Berlin*. *in Berlin* answers *Wo?*, and *aus Berlin* answers *Woher?*.'
+  c2:
+    why: 'You live somewhere (*Wo?*), and Linz is a city: *in Linz*. A city has no article, so there is no *im*. *nach Linz* is for going there.'
+  c3:
+    why: 'The question is *Woher?*, and Kroatien has no article: *aus Kroatien*. *nach Kroatien* answers *Wohin?*, and *in Kroatien* answers *Wo?*.'
+  c4:
+    why: '*die Schweiz* always has an article, and countries with an article do not take *nach*. Going there works like going into a room: *in* + accusative. *die Schweiz* is feminine, so it is *in die Schweiz*, not *in den*.'
+  c5:
+    why: 'He studies there (*Wo?*). *die USA* is plural and has an article, so it is *in* + dative plural: *in den USA*. *in die USA* is for going there.'
+  c6:
+    why: 'He comes from there (*Woher?*). *die Türkei* has an article, so *aus* needs it too, in the dative: *aus der Türkei*.'
+  c7:
+    why: 'You live there (*Wo?*): *in* + dative. *die Schweiz* is feminine: *in der Schweiz*. *in die Schweiz* is for going there.'
+  c8:
+    why: 'You go into the cinema (*Wohin?*): *in* + accusative. *das Kino* is neuter, and *in das* becomes *ins*. *im* is the dative, for *Wo?*.'
+  c9:
+    why: 'You were inside the theatre (*Wo?*): *in* + dative. *das Theater* is neuter, and *in dem* becomes *im*. *ins* is for going there.'
+  c10:
+    why: 'The person is inside the bathroom and comes out: *aus* + dative. *das Bad* is neuter: *aus dem Bad*.'
+  c11:
+    why: 'The station is the goal of the drive, so it is *zu*: *zu dem* becomes *zum*. *nach* is for cities and countries without an article.'
+  c12:
+    why: 'You meet somewhere (*Wo?*). For the station that is *am Bahnhof*. *zum Bahnhof* and *ans* are for going there.'
+  c13:
+    why: 'You come from the station (*Woher?*). For the station, that is *von*: *von dem* becomes *vom*. *am* and *im* answer *Wo?*.'
+  c14:
+    why: 'You go to a doctor (*Wohin?*), so it is *zu*. *die Ärztin* is feminine, and *zu der* becomes *zur*. *bei der Ärztin* would mean you are already there.'
+  c15:
+    why: 'Paul is at the hairdresser''s (*Wo?*), and with people that is *bei*. *der Friseur* needs its article: *bei dem* becomes *beim*. *vom* answers *Woher?*.'
+  c16:
+    why: 'With people, *Woher?* is *von*, not *aus*: *von dem Arzt* becomes *vom Arzt*. *beim* answers *Wo?*, and *zum* answers *Wohin?*.'
+  c17:
+    why: 'You go to a person (*Wohin?*), so it is *zu*: *zu meiner Oma*. *bei* would mean you are already there. *zur* is *zu der*, but *meiner* is already the article.'
+  c18:
+    why: 'You sleep at someone''s place (*Wo?*), so it is *bei*: *bei Anna*. *zu Anna* is for going there. A name has no article, so there is no short form like *beim* or *zum*.'
+  c19:
+    why: 'You come from a person (*Woher?*), so it is *von*: *von Lukas*. *aus* is not used with people, and *bei* answers *Wo?*.'
+  c20:
+    why: 'You go to the lake (*Wohin?*), so it is *an* + accusative. *der See* (the lake) is masculine: *an den See*. *ans* is *an das*, which is for neuter nouns.'
+  c21:
+    why: 'The house is somewhere (*Wo?*), so it is *an* + dative. *das Meer* is neuter, and *an dem* becomes *am*. *an der* would be feminine, and *ans* is for going there.'
+  c22:
+    why: 'You go to the market (*Wohin?*), so it is *auf* + accusative. *der Markt* is masculine: *auf den Markt*. *auf dem Markt* answers *Wo?*.'
+  c23:
+    why: 'You come from the market (*Woher?*), and with the market that is *von*: *von dem* becomes *vom*. *Auf dem Markt* answers *Wo?*, and *auf den Markt* and *zum Markt* answer *Wohin?*.'
+  c24:
+    why: 'Going or coming home is *nach Hause*. *zu Hause* means "at home" (*Wo?*).'
+  c25:
+    why: '*durch* (through) takes the accusative. *der Park* is masculine: *durch den Park*. *dem* is the dative.'
+  c26:
+    why: 'In *an … vorbei*, *an* takes the dative. *das Rathaus* is neuter, and *an dem* becomes *am*: *am Rathaus vorbei*. *ans* is the accusative.'
+  c27:
+    why: 'In *an … vorbei*, *an* takes the dative. *die Schule* is feminine, so the article is *der*.'
+  c28:
+    why: '*gegenüber* takes the dative. *der Bahnhof* is masculine: *gegenüber dem Bahnhof*.'
+  c29:
+    why: '*gegenüber* takes the dative. *die Post* is feminine: *gegenüber der Post*. *die* is the accusative.'
+
+austrianNotes:
+  at1: I always buy my vegetables at the market.
+  at2: Next week we're going on holiday.
